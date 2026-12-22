@@ -1,0 +1,73 @@
+"metric","spectra","model","Plant-available phosphorus","Total Carbon","Total Nitrogen","pH (water)"
+"RPIQ","1st derivative, no transfer","Cubist",0.331,3.346,2.339,1.124
+"RPIQ","ASD NIR (No pre-processing)","Cubist",0.512,5.893,4.66,1.322
+"RPIQ","ASD NIR (Savitzky-Golay)","Cubist",0.493,5.685,4.481,1.357
+"RPIQ","Index 1 – DS (No pre-processing)","Cubist",0.468,3.877,2.722,1.215
+"RPIQ","Index 1 – DS (Savitzky-Golay)","Cubist",0.485,3.639,2.655,1.203
+"RPIQ","Index 2 – CF global (No pre-processing)","Cubist",0.268,2.925,2.248,1.212
+"RPIQ","Index 2 – CF global (Savitzky-Golay)","Cubist",0.45,2.865,2.053,1.025
+"RPIQ","Index 3 – CF band-wise (No pre-processing)","Cubist",0.264,2.849,2.32,1.1
+"RPIQ","Index 3 – CF band-wise (Savitzky-Golay)","Cubist",0.475,2.837,2.19,1.182
+"RPIQ","Index 4 – PDS (No pre-processing)","Cubist",0.236,1.488,0.994,0.706
+"RPIQ","Index 4 – PDS (Savitzky-Golay)","Cubist",0.293,1.523,1.202,0.621
+"RPIQ","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist",0.456,3.023,3.087,1.122
+"RPIQ","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist",0.474,3.266,3.172,1.139
+"RPIQ","Index 6 – RBR (No pre-processing)","Cubist",0.385,2.801,2.37,1.184
+"RPIQ","Index 6 – RBR (Savitzky-Golay)","Cubist",0.481,3.238,2.161,1.047
+"RPIQ","NIRVascan NIR (No pre-processing)","Cubist",0.46,4.807,3.021,1.315
+"RPIQ","NIRVascan NIR (Savitzky-Golay)","Cubist",0.464,4.771,3.047,1.29
+"RPIQ","SNV, no transfer","Cubist",0.134,2.563,1.396,1.071
+"CCC","1st derivative, no transfer","Cubist",-0.063,0.789,0.712,0.237
+"CCC","ASD NIR (No pre-processing)","Cubist",0.342,0.914,0.911,0.324
+"CCC","ASD NIR (Savitzky-Golay)","Cubist",0.274,0.91,0.905,0.367
+"CCC","Index 1 – DS (No pre-processing)","Cubist",0.203,0.802,0.769,0.167
+"CCC","Index 1 – DS (Savitzky-Golay)","Cubist",0.255,0.787,0.76,0.164
+"CCC","Index 2 – CF global (No pre-processing)","Cubist",-0.102,0.763,0.71,0.425
+"CCC","Index 2 – CF global (Savitzky-Golay)","Cubist",0.178,0.757,0.65,0.337
+"CCC","Index 3 – CF band-wise (No pre-processing)","Cubist",-0.097,0.741,0.719,0.412
+"CCC","Index 3 – CF band-wise (Savitzky-Golay)","Cubist",0.248,0.738,0.676,0.418
+"CCC","Index 4 – PDS (No pre-processing)","Cubist",0.07,0,0.266,-0.011
+"CCC","Index 4 – PDS (Savitzky-Golay)","Cubist",0.204,-0.091,0.335,-0.061
+"CCC","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist",0.147,0.752,0.844,0.15
+"CCC","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist",0.202,0.767,0.836,0.09
+"CCC","Index 6 – RBR (No pre-processing)","Cubist",0.05,0.729,0.728,0.376
+"CCC","Index 6 – RBR (Savitzky-Golay)","Cubist",0.271,0.784,0.682,0.252
+"CCC","NIRVascan NIR (No pre-processing)","Cubist",0.152,0.876,0.815,0.334
+"CCC","NIRVascan NIR (Savitzky-Golay)","Cubist",0.167,0.873,0.817,0.293
+"CCC","SNV, no transfer","Cubist",-0.01,0.663,0.4,0.396
+"RMSE","1st derivative, no transfer","Cubist",3.719,13.63,0.693,1.361
+"RMSE","ASD NIR (No pre-processing)","Cubist",2.406,7.74,0.348,1.158
+"RMSE","ASD NIR (Savitzky-Golay)","Cubist",2.497,8.023,0.362,1.128
+"RMSE","Index 1 – DS (No pre-processing)","Cubist",2.628,11.764,0.595,1.259
+"RMSE","Index 1 – DS (Savitzky-Golay)","Cubist",2.538,12.534,0.61,1.272
+"RMSE","Index 2 – CF global (No pre-processing)","Cubist",4.592,15.595,0.721,1.262
+"RMSE","Index 2 – CF global (Savitzky-Golay)","Cubist",2.737,15.92,0.789,1.492
+"RMSE","Index 3 – CF band-wise (No pre-processing)","Cubist",4.67,16.009,0.698,1.391
+"RMSE","Index 3 – CF band-wise (Savitzky-Golay)","Cubist",2.59,16.079,0.74,1.295
+"RMSE","Index 4 – PDS (No pre-processing)","Cubist",5.207,30.661,1.629,2.166
+"RMSE","Index 4 – PDS (Savitzky-Golay)","Cubist",4.202,29.946,1.347,2.465
+"RMSE","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist",2.699,15.09,0.525,1.364
+"RMSE","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist",2.599,13.966,0.511,1.344
+"RMSE","Index 6 – RBR (No pre-processing)","Cubist",3.2,16.284,0.684,1.293
+"RMSE","Index 6 – RBR (Savitzky-Golay)","Cubist",2.557,14.084,0.749,1.461
+"RMSE","NIRVascan NIR (No pre-processing)","Cubist",2.678,9.487,0.536,1.164
+"RMSE","NIRVascan NIR (Savitzky-Golay)","Cubist",2.654,9.561,0.532,1.186
+"RMSE","SNV, no transfer","Cubist",9.162,17.797,1.16,1.429
+"MEC","1st derivative, no transfer","Cubist",-0.016,0.687,0.556,0.082
+"MEC","ASD NIR (No pre-processing)","Cubist",0.27,0.886,0.894,0.225
+"MEC","ASD NIR (Savitzky-Golay)","Cubist",0.205,0.88,0.885,0.282
+"MEC","Index 1 – DS (No pre-processing)","Cubist",0.1,0.709,0.641,0.038
+"MEC","Index 1 – DS (Savitzky-Golay)","Cubist",0.168,0.662,0.622,0.039
+"MEC","Index 2 – CF global (No pre-processing)","Cubist",-0.008,0.701,0.548,0.179
+"MEC","Index 2 – CF global (Savitzky-Golay)","Cubist",0.058,0.7,0.438,0.1
+"MEC","Index 3 – CF band-wise (No pre-processing)","Cubist",-0.01,0.621,0.547,0.193
+"MEC","Index 3 – CF band-wise (Savitzky-Golay)","Cubist",0.137,0.615,0.475,0.166
+"MEC","Index 4 – PDS (No pre-processing)","Cubist",0.009,-0.021,0.302,-0.02
+"MEC","Index 4 – PDS (Savitzky-Golay)","Cubist",0.084,-0.003,0.28,0.003
+"MEC","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist",0.05,0.624,0.759,0.049
+"MEC","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist",0.123,0.618,0.746,0.001
+"MEC","Index 6 – RBR (No pre-processing)","Cubist",-0.018,0.634,0.567,0.165
+"MEC","Index 6 – RBR (Savitzky-Golay)","Cubist",0.145,0.699,0.489,0.063
+"MEC","NIRVascan NIR (No pre-processing)","Cubist",0.064,0.819,0.724,0.253
+"MEC","NIRVascan NIR (Savitzky-Golay)","Cubist",0.079,0.815,0.727,0.211
+"MEC","SNV, no transfer","Cubist",-0.021,0.561,0.204,0.245

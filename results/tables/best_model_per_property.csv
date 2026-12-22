@@ -1,0 +1,5 @@
+"property","spectra","model","MEC","CCC","RMSE","bias","RPD","RPIQ"
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist",0.27,0.342,2.406,0.044,1.174,0.512
+"Total Carbon","ASD NIR (No pre-processing)","Cubist",0.886,0.914,7.74,2.603,2.846,5.893
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist",0.894,0.911,0.348,0.068,2.914,4.66
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist",0.282,0.367,1.128,-0.391,1.122,1.357

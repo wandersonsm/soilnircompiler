@@ -1,0 +1,7 @@
+"Index","Method","RMSE_cal","Reduction_cal_pct","RMSE_val","Reduction_val_pct","Effective_val_ge50","Overfit_val_lt0","Cal_to_val_gap_pts"
+"Index 5","Affine + PLS-DS",0.0327,43.7,0.0355,45.4,FALSE,FALSE,-1.7
+"Index 4","Piecewise DS",0.033,43.2,0.0357,45,FALSE,FALSE,-1.8
+"Index 6","RBR (novel)",0.0331,43,0.036,44.6,FALSE,FALSE,-1.6
+"Index 2","CF global",0.039,33,0.0386,40.5,FALSE,FALSE,-7.5
+"Index 3","CF band-wise (LB)",0.0606,-4.2,0.0542,16.6,FALSE,FALSE,-20.8
+"Index 1","DS",0.0168,71.1,0.0622,4.2,FALSE,FALSE,66.9

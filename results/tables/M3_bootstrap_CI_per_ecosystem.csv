@@ -1,0 +1,1729 @@
+"property","spectra","model","ecosystem","metric","estimate","lower","upper","n"
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Grassland","MEC",-0.04,-0.055,0.093,20
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Grassland","CCC",-0.093,-0.202,0.127,20
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Grassland","RMSE",4.401,2.186,6.307,20
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Grassland","bias",1.687,-0.063,3.589,20
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Grassland","RPD",0.543,0.131,0.995,20
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Grassland","RPIQ",0.301,0.126,0.79,20
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Peatland","MEC",-0.035,-0.037,0.152,29
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Peatland","CCC",0.027,-0.143,0.255,29
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Peatland","RMSE",3.164,1.427,4.75,29
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Peatland","bias",0.076,-1.213,1.115,29
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Peatland","RPD",0.98,0.484,1.106,29
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","Peatland","RPIQ",0.369,0.214,0.887,29
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Grassland","MEC",0.271,-0.05,0.643,20
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Grassland","CCC",0.292,-0.062,0.52,20
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Grassland","RMSE",2.05,1.131,3.025,20
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Grassland","bias",0.34,-0.702,1.103,20
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Grassland","RPD",1.167,0.468,1.369,20
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Grassland","RPIQ",0.646,0.327,1.331,20
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Peatland","MEC",-0.028,-0.037,0.247,29
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Peatland","CCC",0.049,-0.131,0.279,29
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Peatland","RMSE",3.145,1.625,4.616,29
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Peatland","bias",0.526,-0.753,1.516,29
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Peatland","RPD",0.986,0.42,1.127,29
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","Peatland","RPIQ",0.371,0.214,0.846,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Grassland","MEC",0.344,-0.016,0.824,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Grassland","CCC",0.308,0.123,0.642,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Grassland","RMSE",2.017,0.622,3.263,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Grassland","bias",-0.349,-1.375,0.368,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Grassland","RPD",1.186,0.825,1.626,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Grassland","RPIQ",0.657,0.342,1.893,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Peatland","MEC",0.318,0.147,0.552,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Peatland","CCC",0.305,0.204,0.422,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Peatland","RMSE",2.641,1.259,3.913,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Peatland","bias",0.314,-0.748,1.14,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Peatland","RPD",1.174,0.572,1.254,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","Peatland","RPIQ",0.442,0.261,1.026,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Grassland","MEC",0.178,-0.049,0.741,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Grassland","CCC",0.265,0.001,0.655,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Grassland","RMSE",2.087,0.779,3.324,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Grassland","bias",-0.128,-1.174,0.615,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Grassland","RPD",1.146,0.631,1.635,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Grassland","RPIQ",0.634,0.329,1.687,20
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Peatland","MEC",0.018,-0.037,0.389,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Peatland","CCC",0.137,-0.09,0.402,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Peatland","RMSE",3.064,1.678,4.465,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Peatland","bias",0.671,-0.567,1.604,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Peatland","RPD",1.012,0.402,1.213,29
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","Peatland","RPIQ",0.381,0.219,0.839,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Grassland","MEC",0.403,0.012,0.847,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Grassland","CCC",0.32,0.154,0.634,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RMSE",1.992,0.59,3.23,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Grassland","bias",-0.342,-1.361,0.36,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RPD",1.2,0.868,1.616,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.665,0.348,1.985,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Peatland","MEC",0.171,-0.016,0.537,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Peatland","CCC",0.204,0.049,0.404,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RMSE",2.793,1.175,4.266,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Peatland","bias",0.163,-0.966,1.038,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RPD",1.11,0.606,1.248,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RPIQ",0.418,0.243,1.085,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Grassland","MEC",0.047,-0.053,0.452,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Grassland","CCC",0.187,0.018,0.528,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RMSE",2.218,0.906,3.473,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Grassland","bias",0.036,-1.073,0.838,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RPD",1.078,0.567,1.32,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.597,0.312,1.502,20
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Peatland","MEC",-0.035,-0.037,0.284,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Peatland","CCC",-0.022,-0.248,0.272,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RMSE",3.24,1.512,4.892,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Peatland","bias",0.261,-1.089,1.296,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RPD",0.957,0.465,1.117,29
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RPIQ",0.36,0.209,0.871,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Grassland","MEC",0.226,-0.036,0.923,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Grassland","CCC",0.27,0.042,0.725,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Grassland","RMSE",2.098,0.513,3.473,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Grassland","bias",-0.429,-1.501,0.274,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Grassland","RPD",1.14,0.946,1.869,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Grassland","RPIQ",0.631,0.321,2.348,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Peatland","MEC",0.035,-0.036,0.316,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Peatland","CCC",0.122,-0.002,0.358,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Peatland","RMSE",2.938,1.152,4.465,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Peatland","bias",0.056,-1.131,0.989,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Peatland","RPD",1.055,0.598,1.152,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","Peatland","RPIQ",0.397,0.232,1.048,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Grassland","MEC",0.183,-0.046,0.792,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Grassland","CCC",0.298,0.037,0.738,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Grassland","RMSE",2.068,0.709,3.335,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Grassland","bias",-0.143,-1.212,0.597,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Grassland","RPD",1.157,0.661,1.866,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Grassland","RPIQ",0.64,0.324,1.831,20
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Peatland","MEC",-0.008,-0.037,0.345,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Peatland","CCC",0.109,-0.143,0.409,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Peatland","RMSE",3.133,1.669,4.601,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Peatland","bias",0.548,-0.741,1.527,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Peatland","RPD",0.989,0.395,1.206,29
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","Peatland","RPIQ",0.372,0.212,0.831,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","MEC",0.246,-0.032,0.878,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","CCC",0.245,0.046,0.644,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RMSE",2.122,0.592,3.485,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","bias",-0.489,-1.568,0.242,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RPD",1.127,0.935,1.632,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.624,0.32,2.019,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","MEC",0.176,0.017,0.438,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","CCC",0.204,0.105,0.368,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RMSE",2.789,1.162,4.141,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","bias",0.133,-1.002,1.019,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RPD",1.111,0.599,1.166,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RPIQ",0.418,0.25,1.068,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","MEC",0.142,-0.054,0.754,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","CCC",0.279,0.005,0.719,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RMSE",2.105,0.775,3.365,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","bias",-0.086,-1.183,0.677,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RPD",1.136,0.603,1.787,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.629,0.319,1.726,20
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","MEC",0.024,-0.037,0.342,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","CCC",0.154,-0.052,0.403,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RMSE",3.044,1.635,4.433,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","bias",0.577,-0.674,1.517,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RPD",1.018,0.395,1.202,29
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RPIQ",0.383,0.219,0.848,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Grassland","MEC",-0.007,-0.054,0.142,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Grassland","CCC",-0.135,-0.269,-0.002,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RMSE",6.078,3.561,8.222,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Grassland","bias",2.486,0.106,5.011,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RPD",0.393,0.094,0.706,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RPIQ",0.218,0.096,0.555,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Peatland","MEC",-0.029,-0.037,0.296,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Peatland","CCC",0.059,-0.07,0.406,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RMSE",3.187,1.31,4.705,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Peatland","bias",0.166,-1.117,1.185,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RPD",0.973,0.472,1.069,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RPIQ",0.366,0.218,0.929,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Grassland","MEC",0.136,-0.053,0.717,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Grassland","CCC",0.235,0.012,0.636,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RMSE",2.137,0.715,3.434,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Grassland","bias",-0.252,-1.318,0.519,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RPD",1.119,0.678,1.579,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RPIQ",0.62,0.32,1.724,20
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Peatland","MEC",-0.007,-0.037,0.352,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Peatland","CCC",0.106,-0.134,0.398,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RMSE",3.123,1.612,4.596,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Peatland","bias",0.559,-0.725,1.521,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RPD",0.993,0.412,1.2,29
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RPIQ",0.374,0.212,0.837,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","MEC",0.035,-0.055,0.871,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","CCC",0.158,0,0.469,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RMSE",2.329,0.677,3.689,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","bias",-0.667,-1.818,0.203,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RPD",1.027,0.601,1.329,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.569,0.3,1.67,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","MEC",0.024,-0.025,0.298,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","CCC",0.142,0.053,0.468,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RMSE",2.987,1.064,4.544,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","bias",-0.306,-1.518,0.649,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RPD",1.038,0.652,1.107,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RPIQ",0.391,0.231,1.129,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","MEC",0.008,-0.055,0.436,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","CCC",0.157,-0.014,0.517,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RMSE",2.285,0.936,3.558,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","bias",0.036,-1.106,0.868,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RPD",1.047,0.535,1.273,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.58,0.303,1.463,20
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","MEC",-0.032,-0.037,0.28,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","CCC",-0.039,-0.272,0.273,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RMSE",3.292,1.545,4.971,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","bias",0.285,-1.08,1.338,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RPD",0.942,0.448,1.105,29
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RPIQ",0.354,0.205,0.85,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","MEC",-0.006,-0.054,0.147,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","CCC",-0.134,-0.266,-0.004,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RMSE",6.231,3.683,8.43,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","bias",2.576,0.139,5.163,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RPD",0.384,0.091,0.695,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RPIQ",0.212,0.094,0.542,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","MEC",-0.024,-0.037,0.295,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","CCC",0.078,-0.043,0.415,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RMSE",3.174,1.325,4.641,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","bias",0.171,-1.104,1.193,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RPD",0.977,0.461,1.066,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RPIQ",0.368,0.22,0.911,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","MEC",0.006,-0.055,0.442,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","CCC",0.154,-0.019,0.542,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RMSE",2.288,0.851,3.602,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","bias",-0.097,-1.242,0.734,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RPD",1.045,0.579,1.282,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RPIQ",0.579,0.301,1.53,20
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","MEC",-0.033,-0.037,0.276,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","CCC",-0.037,-0.273,0.283,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RMSE",3.284,1.479,4.993,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","bias",0.165,-1.206,1.219,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RPD",0.944,0.474,1.109,29
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RPIQ",0.355,0.205,0.865,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","MEC",0.188,-0.054,0.792,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","CCC",0.196,-0.01,0.49,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RMSE",2.224,0.71,3.575,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","bias",-0.681,-1.785,0.109,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RPD",1.075,0.799,1.353,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.595,0.316,1.637,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","MEC",0.12,0.035,0.403,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","CCC",0.217,0.129,0.519,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RMSE",2.815,1.026,4.276,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","bias",-0.08,-1.24,0.807,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RPD",1.101,0.667,1.181,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RPIQ",0.414,0.245,1.18,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","MEC",0.137,-0.053,0.728,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","CCC",0.226,0.009,0.626,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RMSE",2.167,0.667,3.504,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","bias",-0.431,-1.502,0.331,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RPD",1.104,0.733,1.557,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.611,0.317,1.78,20
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","MEC",-0.007,-0.037,0.354,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","CCC",0.109,-0.138,0.415,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RMSE",3.097,1.494,4.634,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","bias",0.379,-0.906,1.344,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RPD",1.001,0.445,1.216,29
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RPIQ",0.377,0.212,0.892,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Grassland","MEC",-0.032,-0.055,0.323,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Grassland","CCC",-0.065,-0.198,0.107,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RMSE",4.458,3.392,5.516,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Grassland","bias",3.165,1.64,4.47,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RPD",0.536,0.131,0.83,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RPIQ",0.297,0.13,0.701,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Peatland","MEC",0.044,-0.037,0.412,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Peatland","CCC",0.088,-0.018,0.233,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RMSE",5.666,4.969,6.371,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Peatland","bias",4.751,3.535,5.796,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RPD",0.547,0.128,0.822,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RPIQ",0.206,0.122,0.393,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Grassland","MEC",0.009,-0.055,0.43,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Grassland","CCC",0.153,-0.01,0.494,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RMSE",2.281,0.983,3.528,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Grassland","bias",0.123,-1.014,0.953,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RPD",1.048,0.516,1.258,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RPIQ",0.58,0.302,1.414,20
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Peatland","MEC",-0.032,-0.037,0.28,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Peatland","CCC",-0.038,-0.257,0.258,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RMSE",3.273,1.536,4.932,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Peatland","bias",0.31,-1.049,1.355,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RPD",0.947,0.453,1.1,29
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RPIQ",0.356,0.207,0.849,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","MEC",-0.051,-0.056,0.492,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","CCC",0.045,-0.095,0.333,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RMSE",3.282,1.907,4.55,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","bias",1.683,0.37,2.937,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RPD",0.729,0.186,1.155,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.403,0.185,0.919,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","MEC",0.123,-0.037,0.605,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","CCC",0.21,-0.036,0.477,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RMSE",4.734,3.815,5.587,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","bias",3.567,2.353,4.656,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RPD",0.655,0.156,0.949,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RPIQ",0.246,0.141,0.475,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","MEC",0.124,-0.052,0.673,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","CCC",0.225,0.016,0.595,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RMSE",2.135,0.835,3.373,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","bias",0.001,-1.062,0.775,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RPD",1.12,0.588,1.514,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.62,0.322,1.593,20
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","MEC",0.001,-0.037,0.339,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","CCC",0.111,-0.095,0.361,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RMSE",3.111,1.676,4.518,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","bias",0.707,-0.546,1.653,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RPD",0.996,0.394,1.17,29
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RPIQ",0.375,0.215,0.818,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","MEC",0.123,-0.053,0.691,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","CCC",0.173,0.009,0.498,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RMSE",2.179,0.695,3.498,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","bias",-0.262,-1.348,0.522,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RPD",1.097,0.722,1.384,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RPIQ",0.608,0.321,1.74,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","MEC",-0.002,-0.037,0.346,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","CCC",0.086,-0.086,0.339,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RMSE",3.006,1.237,4.595,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","bias",0.142,-1.097,1.083,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RPD",1.031,0.562,1.165,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RPIQ",0.388,0.224,1.004,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","MEC",0.01,-0.055,0.434,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","CCC",0.154,-0.012,0.501,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RMSE",2.277,0.952,3.536,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","bias",0.086,-1.049,0.914,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RPD",1.05,0.529,1.267,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RPIQ",0.582,0.303,1.44,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","MEC",-0.032,-0.037,0.281,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","CCC",-0.037,-0.259,0.261,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RMSE",3.271,1.527,4.936,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","bias",0.295,-1.063,1.339,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RPD",0.948,0.455,1.101,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RPIQ",0.357,0.207,0.851,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","MEC",0.281,-0.038,0.747,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","CCC",0.254,0.08,0.549,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RMSE",2.079,0.67,3.336,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","bias",-0.323,-1.398,0.426,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RPD",1.15,0.773,1.457,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.637,0.337,1.799,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","MEC",0.077,-0.026,0.377,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","CCC",0.126,0.032,0.339,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RMSE",2.904,1.189,4.389,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","bias",0.178,-0.997,1.087,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RPD",1.067,0.597,1.142,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RPIQ",0.402,0.237,1.039,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","MEC",0.124,-0.052,0.672,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","CCC",0.226,0.013,0.599,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RMSE",2.135,0.814,3.385,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","bias",-0.055,-1.119,0.726,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RPD",1.12,0.604,1.512,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.62,0.322,1.641,20
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","MEC",0.017,-0.037,0.354,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","CCC",0.132,-0.063,0.371,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RMSE",3.067,1.646,4.451,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","bias",0.683,-0.545,1.614,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RPD",1.011,0.402,1.178,29
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RPIQ",0.38,0.218,0.831,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Grassland","MEC",-0.046,-0.055,0.124,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Grassland","CCC",-0.086,-0.277,0.243,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RMSE",3.005,1.505,4.29,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Grassland","bias",0.336,-1.124,1.584,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RPD",0.796,0.252,1.034,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RPIQ",0.441,0.207,0.962,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Peatland","MEC",-0.026,-0.037,0.315,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Peatland","CCC",0.079,-0.164,0.422,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RMSE",3.328,1.688,4.822,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Peatland","bias",0.556,-0.754,1.617,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RPD",0.932,0.374,1.15,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RPIQ",0.351,0.203,0.796,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Grassland","MEC",0.134,-0.052,0.697,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Grassland","CCC",0.232,0.013,0.609,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RMSE",2.126,0.812,3.368,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Grassland","bias",-0.043,-1.105,0.728,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RPD",1.125,0.599,1.539,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RPIQ",0.623,0.322,1.631,20
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Peatland","MEC",-0.005,-0.037,0.347,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Peatland","CCC",0.103,-0.118,0.369,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RMSE",3.129,1.691,4.553,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Peatland","bias",0.699,-0.566,1.654,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RPD",0.991,0.392,1.179,29
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RPIQ",0.373,0.213,0.82,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","MEC",0.224,-0.05,0.787,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","CCC",0.253,0.025,0.571,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RMSE",2.104,0.731,3.354,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","bias",-0.39,-1.457,0.388,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RPD",1.136,0.717,1.49,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.629,0.331,1.702,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","MEC",0.118,0.027,0.397,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","CCC",0.224,0.128,0.442,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RMSE",2.827,1.255,4.169,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","bias",0.281,-0.872,1.175,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RPD",1.097,0.525,1.176,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RPIQ",0.413,0.245,1.017,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","MEC",0.134,-0.052,0.697,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","CCC",0.232,0.013,0.609,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RMSE",2.126,0.812,3.368,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","bias",-0.043,-1.105,0.728,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RPD",1.125,0.6,1.539,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.623,0.322,1.631,20
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","MEC",-0.005,-0.037,0.347,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","CCC",0.103,-0.118,0.369,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RMSE",3.129,1.691,4.553,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","bias",0.699,-0.566,1.654,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RPD",0.991,0.393,1.179,29
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RPIQ",0.373,0.213,0.82,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Grassland","MEC",0.091,-0.055,0.709,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Grassland","CCC",0.155,-0.005,0.515,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RMSE",2.215,0.632,3.591,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Grassland","bias",-0.355,-1.485,0.418,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RPD",1.08,0.799,1.404,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RPIQ",0.598,0.314,1.858,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Peatland","MEC",0.025,-0.036,0.316,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Peatland","CCC",0.1,-0.021,0.36,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RMSE",2.955,1.143,4.513,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Peatland","bias",0.057,-1.153,0.979,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RPD",1.049,0.626,1.136,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RPIQ",0.395,0.232,1.062,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Grassland","MEC",0.009,-0.055,0.432,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Grassland","CCC",0.153,-0.011,0.499,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RMSE",2.278,0.961,3.535,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Grassland","bias",0.093,-1.043,0.923,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RPD",1.05,0.526,1.262,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RPIQ",0.581,0.303,1.429,20
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Peatland","MEC",-0.032,-0.037,0.283,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Peatland","CCC",-0.038,-0.26,0.261,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RMSE",3.272,1.523,4.941,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Peatland","bias",0.286,-1.073,1.331,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RPD",0.947,0.456,1.101,29
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RPIQ",0.356,0.207,0.854,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","MEC",0.225,-0.034,0.735,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","CCC",0.216,0.062,0.52,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RMSE",2.122,0.664,3.413,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","bias",-0.302,-1.395,0.445,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RPD",1.127,0.78,1.418,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.624,0.328,1.794,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","MEC",0.019,-0.037,0.365,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","CCC",0.094,-0.045,0.316,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RMSE",2.967,1.216,4.518,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","bias",0.162,-1.065,1.082,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RPD",1.045,0.582,1.151,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RPIQ",0.393,0.229,1.024,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","MEC",0.009,-0.055,0.432,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","CCC",0.153,-0.011,0.499,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RMSE",2.278,0.961,3.535,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","bias",0.093,-1.043,0.923,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RPD",1.05,0.526,1.262,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.581,0.303,1.429,20
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","MEC",-0.032,-0.037,0.283,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","CCC",-0.038,-0.26,0.261,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RMSE",3.272,1.523,4.941,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","bias",0.286,-1.073,1.331,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RPD",0.947,0.456,1.101,29
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RPIQ",0.356,0.207,0.854,29
+"Plant-available phosphorus","SNV, no transfer","Cubist","Grassland","MEC",0.027,-0.043,0.191,20
+"Plant-available phosphorus","SNV, no transfer","Cubist","Grassland","CCC",-0.085,-0.193,-0.01,20
+"Plant-available phosphorus","SNV, no transfer","Cubist","Grassland","RMSE",12.563,7.175,17.052,20
+"Plant-available phosphorus","SNV, no transfer","Cubist","Grassland","bias",6.579,2.084,11.553,20
+"Plant-available phosphorus","SNV, no transfer","Cubist","Grassland","RPD",0.19,0.044,0.384,20
+"Plant-available phosphorus","SNV, no transfer","Cubist","Grassland","RPIQ",0.105,0.046,0.296,20
+"Plant-available phosphorus","SNV, no transfer","Cubist","Peatland","MEC",0.078,-0.037,0.538,29
+"Plant-available phosphorus","SNV, no transfer","Cubist","Peatland","CCC",0.201,-0.087,0.526,29
+"Plant-available phosphorus","SNV, no transfer","Cubist","Peatland","RMSE",5.742,4.053,7.317,29
+"Plant-available phosphorus","SNV, no transfer","Cubist","Peatland","bias",3.8,2.323,5.403,29
+"Plant-available phosphorus","SNV, no transfer","Cubist","Peatland","RPD",0.54,0.135,0.903,29
+"Plant-available phosphorus","SNV, no transfer","Cubist","Peatland","RPIQ",0.203,0.113,0.408,29
+"Plant-available phosphorus","SNV, no transfer","PLSR","Grassland","MEC",0.087,-0.047,0.331,20
+"Plant-available phosphorus","SNV, no transfer","PLSR","Grassland","CCC",0.158,0.038,0.402,20
+"Plant-available phosphorus","SNV, no transfer","PLSR","Grassland","RMSE",2.193,0.774,3.43,20
+"Plant-available phosphorus","SNV, no transfer","PLSR","Grassland","bias",-0.15,-1.245,0.656,20
+"Plant-available phosphorus","SNV, no transfer","PLSR","Grassland","RPD",1.09,0.694,1.14,20
+"Plant-available phosphorus","SNV, no transfer","PLSR","Grassland","RPIQ",0.604,0.329,1.634,20
+"Plant-available phosphorus","SNV, no transfer","PLSR","Peatland","MEC",0.257,-0.037,0.804,29
+"Plant-available phosphorus","SNV, no transfer","PLSR","Peatland","CCC",0.427,-0.041,0.736,29
+"Plant-available phosphorus","SNV, no transfer","PLSR","Peatland","RMSE",2.579,1.213,3.897,29
+"Plant-available phosphorus","SNV, no transfer","PLSR","Peatland","bias",0.049,-1.004,0.866,29
+"Plant-available phosphorus","SNV, no transfer","PLSR","Peatland","RPD",1.202,0.603,1.812,29
+"Plant-available phosphorus","SNV, no transfer","PLSR","Peatland","RPIQ",0.452,0.271,0.964,29
+"Total Carbon","1st derivative, no transfer","Cubist","Grassland","MEC",-0.055,-0.055,0.22,20
+"Total Carbon","1st derivative, no transfer","Cubist","Grassland","CCC",-0.011,-0.19,0.212,20
+"Total Carbon","1st derivative, no transfer","Cubist","Grassland","RMSE",5.605,3.033,7.876,20
+"Total Carbon","1st derivative, no transfer","Cubist","Grassland","bias",3.314,1.511,5.481,20
+"Total Carbon","1st derivative, no transfer","Cubist","Grassland","RPD",0.289,0.183,0.531,20
+"Total Carbon","1st derivative, no transfer","Cubist","Grassland","RPIQ",0.467,0.185,0.902,20
+"Total Carbon","1st derivative, no transfer","Cubist","Peatland","MEC",0.228,-0.001,0.632,29
+"Total Carbon","1st derivative, no transfer","Cubist","Peatland","CCC",0.405,0.122,0.708,29
+"Total Carbon","1st derivative, no transfer","Cubist","Peatland","RMSE",17.094,10,24.548,29
+"Total Carbon","1st derivative, no transfer","Cubist","Peatland","bias",7.173,2.108,13.684,29
+"Total Carbon","1st derivative, no transfer","Cubist","Peatland","RPD",1.054,0.811,1.522,29
+"Total Carbon","1st derivative, no transfer","Cubist","Peatland","RPIQ",1.368,0.923,2.478,29
+"Total Carbon","1st derivative, no transfer","PLSR","Grassland","MEC",0.178,-0.047,0.567,20
+"Total Carbon","1st derivative, no transfer","PLSR","Grassland","CCC",0.079,0.008,0.151,20
+"Total Carbon","1st derivative, no transfer","PLSR","Grassland","RMSE",12.346,9.263,15.173,20
+"Total Carbon","1st derivative, no transfer","PLSR","Grassland","bias",9.052,5.324,12.567,20
+"Total Carbon","1st derivative, no transfer","PLSR","Grassland","RPD",0.131,0.094,0.178,20
+"Total Carbon","1st derivative, no transfer","PLSR","Grassland","RPIQ",0.212,0.095,0.331,20
+"Total Carbon","1st derivative, no transfer","PLSR","Peatland","MEC",0.01,-0.037,0.173,29
+"Total Carbon","1st derivative, no transfer","PLSR","Peatland","CCC",0.197,-0.075,0.4,29
+"Total Carbon","1st derivative, no transfer","PLSR","Peatland","RMSE",19.599,15.276,24.44,29
+"Total Carbon","1st derivative, no transfer","PLSR","Peatland","bias",-0.166,-7.096,7.692,29
+"Total Carbon","1st derivative, no transfer","PLSR","Peatland","RPD",0.919,0.748,1.072,29
+"Total Carbon","1st derivative, no transfer","PLSR","Peatland","RPIQ",1.193,0.781,2.026,29
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Grassland","MEC",0.462,0.153,0.813,20
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Grassland","CCC",0.215,0.145,0.389,20
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Grassland","RMSE",7.521,2.803,11.105,20
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Grassland","bias",3.956,1.479,7.139,20
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Grassland","RPD",0.215,0.149,0.499,20
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Grassland","RPIQ",0.348,0.189,0.739,20
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Peatland","MEC",0.807,0.691,0.906,29
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Peatland","CCC",0.854,0.746,0.915,29
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Peatland","RMSE",7.887,5.541,10.228,29
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Peatland","bias",1.67,-1.092,4.793,29
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Peatland","RPD",2.284,1.71,3.237,29
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","Peatland","RPIQ",2.966,2.029,5.545,29
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Grassland","MEC",0.108,-0.054,0.5,20
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Grassland","CCC",0.088,-0.032,0.155,20
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Grassland","RMSE",10.968,7.147,15.317,20
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Grassland","bias",5.973,2.142,10.184,20
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Grassland","RPD",0.148,0.099,0.229,20
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Grassland","RPIQ",0.239,0.113,0.408,20
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Peatland","MEC",0.542,0.322,0.736,29
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Peatland","CCC",0.635,0.338,0.785,29
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Peatland","RMSE",12.059,9.169,14.997,29
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Peatland","bias",0.364,-4.079,5.035,29
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Peatland","RPD",1.493,1.177,1.871,29
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","Peatland","RPIQ",1.94,1.373,3.3,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Grassland","MEC",0.435,0.142,0.776,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Grassland","CCC",0.202,0.135,0.42,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RMSE",7.991,2.671,11.986,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Grassland","bias",3.938,1.211,7.4,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RPD",0.203,0.137,0.531,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.328,0.174,0.794,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Peatland","MEC",0.804,0.681,0.907,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Peatland","CCC",0.852,0.736,0.917,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RMSE",8.045,5.423,10.536,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Peatland","bias",2.212,-0.511,5.24,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RPD",2.239,1.648,3.293,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RPIQ",2.907,1.989,5.52,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Grassland","MEC",0.108,-0.054,0.5,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Grassland","CCC",0.088,-0.032,0.155,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RMSE",10.966,7.148,15.314,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Grassland","bias",5.973,2.145,10.184,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RPD",0.148,0.099,0.229,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.239,0.113,0.408,20
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Peatland","MEC",0.542,0.322,0.736,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Peatland","CCC",0.635,0.338,0.785,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RMSE",12.059,9.168,14.997,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Peatland","bias",0.365,-4.078,5.037,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RPD",1.493,1.177,1.871,29
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.94,1.373,3.3,29
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Grassland","MEC",0.252,0.012,0.816,20
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Grassland","CCC",0.175,0.093,0.316,20
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Grassland","RMSE",7.447,3.379,10.95,20
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Grassland","bias",3.555,0.98,6.468,20
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Grassland","RPD",0.217,0.14,0.464,20
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Grassland","RPIQ",0.352,0.184,0.741,20
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Peatland","MEC",0.411,0.089,0.752,29
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Peatland","CCC",0.577,0.261,0.766,29
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Peatland","RMSE",13.985,10.225,17.494,29
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Peatland","bias",-4.115,-8.931,1.116,29
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Peatland","RPD",1.288,0.994,1.68,29
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","Peatland","RPIQ",1.672,1.109,3.048,29
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Grassland","MEC",0.103,-0.054,0.516,20
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Grassland","CCC",0.083,-0.014,0.156,20
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Grassland","RMSE",12.819,7.757,17.693,20
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Grassland","bias",3.952,-1.04,9.247,20
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Grassland","RPD",0.126,0.084,0.212,20
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Grassland","RPIQ",0.204,0.1,0.358,20
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Peatland","MEC",0.286,-0.017,0.629,29
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Peatland","CCC",0.504,0.05,0.724,29
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Peatland","RMSE",15.42,11.646,18.837,29
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Peatland","bias",-3.39,-8.725,2.614,29
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Peatland","RPD",1.168,0.931,1.452,29
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","Peatland","RPIQ",1.517,1.051,2.619,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","MEC",0.194,-0.026,0.691,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","CCC",0.135,0.058,0.239,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RMSE",8.883,4.004,13.399,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","bias",4.301,1.376,7.949,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RPD",0.182,0.115,0.396,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.295,0.148,0.64,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","MEC",0.366,0.089,0.652,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","CCC",0.577,0.288,0.759,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RMSE",14.527,11.05,17.661,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","bias",-3.155,-8.4,2.27,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RPD",1.24,0.927,1.613,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.61,1.006,3.02,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","MEC",0.061,-0.055,0.479,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","CCC",0.063,-0.039,0.133,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RMSE",14.126,8.563,19.606,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","bias",5.55,0.218,11.173,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RPD",0.115,0.077,0.188,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.185,0.088,0.324,20
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","MEC",0.297,-0.002,0.606,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","CCC",0.532,0.136,0.728,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RMSE",15.488,11.905,18.924,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","bias",-2.51,-8.113,3.39,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RPD",1.163,0.936,1.423,29
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.51,1.014,2.604,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Grassland","MEC",0.217,-0.02,0.65,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Grassland","CCC",0.075,0.028,0.15,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RMSE",15.557,8.4,21.57,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Grassland","bias",10.012,5.29,15.58,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RPD",0.104,0.069,0.183,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RPIQ",0.168,0.085,0.312,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Peatland","MEC",0.531,0.211,0.814,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Peatland","CCC",0.649,0.394,0.818,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RMSE",15.621,10.304,21.599,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Peatland","bias",8.272,3.604,13.745,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RPD",1.153,0.858,1.677,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RPIQ",1.497,0.963,2.875,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Grassland","MEC",0.169,-0.051,0.57,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Grassland","CCC",0.116,0.004,0.189,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RMSE",10.853,6.939,14.877,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Grassland","bias",2.405,-2.117,7.051,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RPD",0.149,0.104,0.229,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RPIQ",0.241,0.117,0.391,20
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Peatland","MEC",0.251,-0.032,0.712,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Peatland","CCC",0.48,-0.005,0.8,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RMSE",15.429,9.009,23.084,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Peatland","bias",0.93,-4.372,7.58,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RPD",1.167,0.847,1.858,29
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RPIQ",1.516,0.97,3.129,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","MEC",0.21,-0.004,0.595,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","CCC",0.075,0.03,0.16,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RMSE",15.199,8.145,21.246,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","bias",9.845,5.247,15.238,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RPD",0.106,0.069,0.195,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.172,0.086,0.344,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","MEC",0.5,0.205,0.778,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","CCC",0.619,0.359,0.8,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RMSE",16.399,10.774,22.202,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","bias",9.1,4.532,14.709,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RPD",1.098,0.82,1.619,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.426,0.907,2.722,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","MEC",0.169,-0.051,0.57,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","CCC",0.116,0.005,0.189,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RMSE",10.842,6.926,14.871,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","bias",2.417,-2.094,7.062,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RPD",0.149,0.104,0.23,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.242,0.117,0.392,20
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","MEC",0.25,-0.032,0.712,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","CCC",0.48,-0.006,0.8,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RMSE",15.433,9.014,23.087,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","bias",0.924,-4.384,7.573,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RPD",1.167,0.846,1.858,29
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.516,0.97,3.128,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","MEC",0.232,-0.007,0.649,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","CCC",0.085,0.034,0.18,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RMSE",14.307,7.672,20.166,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","bias",8.883,4.352,14.245,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RPD",0.113,0.074,0.202,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RPIQ",0.183,0.094,0.345,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","MEC",0.38,0.066,0.762,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","CCC",0.583,0.282,0.803,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RMSE",17.084,10.622,23.167,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","bias",5.59,-0.335,11.626,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RPD",1.054,0.768,1.611,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RPIQ",1.369,0.831,2.786,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","MEC",0.161,-0.051,0.564,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","CCC",0.113,0,0.183,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RMSE",11.211,7.27,15.077,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","bias",0.045,-4.767,4.962,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RPD",0.144,0.101,0.219,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RPIQ",0.234,0.111,0.379,20
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","MEC",0.25,-0.032,0.712,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","CCC",0.488,-0.007,0.804,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RMSE",15.586,9.143,23.406,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","bias",0.468,-4.902,7.195,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RPD",1.156,0.836,1.828,29
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RPIQ",1.501,0.958,3.116,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","MEC",0.211,-0.002,0.599,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","CCC",0.086,0.035,0.201,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RMSE",13.556,7.011,19.399,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","bias",8.422,4.174,13.467,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RPD",0.119,0.076,0.225,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.193,0.097,0.391,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","MEC",0.339,0.047,0.722,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","CCC",0.553,0.25,0.784,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RMSE",17.609,10.865,23.759,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","bias",5.789,-0.247,12.101,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RPD",1.023,0.746,1.573,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.328,0.812,2.698,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","MEC",0.161,-0.052,0.564,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","CCC",0.113,0,0.184,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RMSE",11.193,7.258,15.059,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","bias",0.075,-4.724,4.984,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RPD",0.145,0.101,0.22,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.234,0.111,0.38,20
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","MEC",0.25,-0.032,0.712,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","CCC",0.488,-0.008,0.804,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RMSE",15.59,9.152,23.41,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","bias",0.468,-4.908,7.194,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RPD",1.155,0.836,1.828,29
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.5,0.958,3.116,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Grassland","MEC",0.245,0.005,0.528,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Grassland","CCC",0.014,0.003,0.027,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RMSE",42.318,36.574,46.569,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Grassland","bias",39.931,33.203,45.301,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RPD",0.038,0.027,0.049,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RPIQ",0.062,0.026,0.095,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Peatland","MEC",-0.027,-0.037,0.282,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Peatland","CCC",0.063,-0.322,0.305,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RMSE",18.798,15.04,22.644,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Peatland","bias",3.84,-3.067,10.99,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RPD",0.958,0.789,1.109,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RPIQ",1.244,0.9,2.02,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Grassland","MEC",-0.003,-0.055,0.36,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Grassland","CCC",-0.003,-0.01,0.004,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RMSE",37.517,34.416,40.599,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Grassland","bias",36.802,33.85,39.945,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RPD",0.043,0.032,0.052,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RPIQ",0.07,0.03,0.099,20
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Peatland","MEC",0.116,0.021,0.367,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Peatland","CCC",0.198,0.095,0.272,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RMSE",25.254,18.936,31.367,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Peatland","bias",18.584,12.602,25.474,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RPD",0.713,0.575,0.868,29
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RPIQ",0.926,0.62,1.527,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","MEC",0.044,-0.055,0.388,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","CCC",0.01,-0.003,0.027,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RMSE",41.954,34.009,48.38,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","bias",38.058,29.865,45.437,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RPD",0.039,0.027,0.052,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.062,0.025,0.101,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","MEC",0.052,-0.037,0.345,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","CCC",0.169,-0.098,0.38,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RMSE",17.358,14.336,20.299,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","bias",-3.753,-9.789,2.87,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RPD",1.038,0.816,1.198,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.347,0.89,2.281,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","MEC",0,-0.055,0.365,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","CCC",-0.003,-0.01,0.004,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RMSE",37.558,34.451,40.643,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","bias",36.841,33.896,39.969,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RPD",0.043,0.032,0.052,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.07,0.03,0.099,20
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","MEC",0.117,0.021,0.366,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","CCC",0.198,0.094,0.272,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RMSE",25.207,18.897,31.285,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","bias",18.558,12.603,25.421,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RPD",0.715,0.578,0.868,29
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RPIQ",0.928,0.623,1.527,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","MEC",0.196,-0.04,0.67,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","CCC",0.107,0.023,0.246,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RMSE",11.025,6.064,14.914,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","bias",6.12,2.361,10.224,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RPD",0.147,0.099,0.261,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RPIQ",0.238,0.12,0.438,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","MEC",0.25,-0.025,0.559,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","CCC",0.479,0.08,0.697,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RMSE",17.347,13.557,20.927,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","bias",5.633,-0.708,11.642,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RPD",1.038,0.786,1.335,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RPIQ",1.348,0.932,2.412,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","MEC",0.068,-0.055,0.617,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","CCC",0.055,-0.01,0.172,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RMSE",14.206,8.423,19.517,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","bias",9.079,4.626,14.079,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RPD",0.114,0.075,0.188,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RPIQ",0.184,0.083,0.325,20
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","MEC",0.33,0.032,0.64,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","CCC",0.562,0.143,0.748,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RMSE",14.903,11.129,19.083,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","bias",-1.476,-6.771,4.36,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RPD",1.209,1.009,1.446,29
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RPIQ",1.57,1.093,2.603,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","MEC",0.353,0.077,0.84,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","CCC",0.19,0.114,0.287,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RMSE",7.432,4.15,10.259,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","bias",4.291,1.951,6.965,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RPD",0.218,0.147,0.382,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.353,0.192,0.621,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","MEC",0.209,-0.027,0.509,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","CCC",0.464,0.051,0.681,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RMSE",17.073,13.42,20.38,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","bias",1.804,-4.81,7.929,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RPD",1.055,0.782,1.347,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.37,0.881,2.558,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","MEC",0.226,-0.036,0.58,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","CCC",0.101,0.027,0.172,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RMSE",11.391,7.794,15.182,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","bias",7.45,3.882,11.244,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RPD",0.142,0.099,0.206,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.23,0.113,0.367,20
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","MEC",0.254,-0.017,0.583,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","CCC",0.471,0.09,0.723,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RMSE",15.209,10.771,19.979,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","bias",0.632,-4.798,6.633,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RPD",1.184,0.941,1.557,29
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.538,1.04,2.738,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Grassland","MEC",0.136,-0.05,0.534,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Grassland","CCC",0.058,0.008,0.12,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RMSE",16.478,9.657,22.431,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Grassland","bias",11.067,6.244,16.764,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RPD",0.098,0.065,0.164,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RPIQ",0.159,0.077,0.291,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Peatland","MEC",0.422,0.083,0.76,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Peatland","CCC",0.598,0.28,0.809,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RMSE",16.148,10.198,22.876,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Peatland","bias",6.976,1.936,12.905,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RPD",1.115,0.829,1.694,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RPIQ",1.448,0.912,2.872,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Grassland","MEC",0.161,-0.052,0.564,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Grassland","CCC",0.089,0,0.156,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RMSE",12.031,8.126,16.108,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Grassland","bias",7.224,3.078,11.46,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RPD",0.135,0.094,0.199,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RPIQ",0.218,0.107,0.346,20
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Peatland","MEC",0.254,-0.031,0.713,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Peatland","CCC",0.46,-0.002,0.791,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RMSE",15.429,8.9,23.159,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Peatland","bias",2.84,-2.415,9.269,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RPD",1.167,0.844,1.877,29
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RPIQ",1.516,0.981,3.023,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","MEC",0.168,-0.022,0.513,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","CCC",0.078,0.03,0.16,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RMSE",13.261,6.79,18.906,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","bias",8.68,4.874,13.289,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RPD",0.122,0.078,0.233,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.198,0.099,0.415,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","MEC",0.481,0.205,0.751,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","CCC",0.651,0.399,0.821,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RMSE",14.625,9.386,19.799,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","bias",5.592,1.005,10.936,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RPD",1.231,0.917,1.817,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.599,1,3.135,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","MEC",0.162,-0.052,0.564,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","CCC",0.089,0.001,0.156,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RMSE",12.017,8.114,16.096,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","bias",7.219,3.085,11.445,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RPD",0.135,0.094,0.199,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.218,0.107,0.347,20
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","MEC",0.254,-0.032,0.713,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","CCC",0.46,-0.002,0.79,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RMSE",15.429,8.908,23.153,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","bias",2.817,-2.432,9.251,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RPD",1.167,0.844,1.876,29
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.516,0.981,3.025,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Grassland","MEC",0.514,0.222,0.826,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Grassland","CCC",0.217,0.138,0.361,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RMSE",7.679,3.892,10.848,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Grassland","bias",4.354,1.854,7.288,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RPD",0.211,0.142,0.388,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RPIQ",0.341,0.187,0.596,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Peatland","MEC",0.635,0.427,0.842,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Peatland","CCC",0.75,0.541,0.874,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RMSE",10.556,6.934,14.789,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Peatland","bias",0.919,-2.66,5.202,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RPD",1.706,1.296,2.455,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RPIQ",2.216,1.417,4.28,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Grassland","MEC",0.242,-0.037,0.609,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Grassland","CCC",0.109,0.029,0.176,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RMSE",11.286,7.702,15.077,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Grassland","bias",6.9,3.16,10.735,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RPD",0.143,0.101,0.207,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RPIQ",0.232,0.114,0.366,20
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Peatland","MEC",0.276,-0.012,0.648,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Peatland","CCC",0.493,0.109,0.753,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RMSE",15.119,9.989,21.383,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Peatland","bias",1.923,-3.47,8.062,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RPD",1.191,0.91,1.679,29
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RPIQ",1.547,1.003,2.937,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","MEC",0.469,0.172,0.78,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","CCC",0.208,0.13,0.358,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RMSE",7.738,3.909,10.947,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","bias",4.355,1.895,7.303,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RPD",0.209,0.14,0.385,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.339,0.181,0.607,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","MEC",0.629,0.427,0.831,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","CCC",0.745,0.544,0.869,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RMSE",10.637,7.085,14.686,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","bias",0.762,-2.851,5.118,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RPD",1.693,1.303,2.388,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RPIQ",2.199,1.418,4.154,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","MEC",0.24,-0.038,0.608,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","CCC",0.109,0.028,0.176,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RMSE",11.296,7.702,15.101,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","bias",6.896,3.128,10.742,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RPD",0.143,0.101,0.207,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.232,0.114,0.366,20
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","MEC",0.276,-0.012,0.65,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","CCC",0.492,0.106,0.755,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RMSE",15.121,9.954,21.419,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","bias",1.949,-3.433,8.117,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RPD",1.191,0.909,1.682,29
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.547,1.001,2.944,29
+"Total Carbon","SNV, no transfer","Cubist","Grassland","MEC",-0.049,-0.055,0.295,20
+"Total Carbon","SNV, no transfer","Cubist","Grassland","CCC",0.01,-0.033,0.077,20
+"Total Carbon","SNV, no transfer","Cubist","Grassland","RMSE",14.801,9.881,19.822,20
+"Total Carbon","SNV, no transfer","Cubist","Grassland","bias",11.83,8.278,16.081,20
+"Total Carbon","SNV, no transfer","Cubist","Grassland","RPD",0.109,0.068,0.18,20
+"Total Carbon","SNV, no transfer","Cubist","Grassland","RPIQ",0.177,0.068,0.326,20
+"Total Carbon","SNV, no transfer","Cubist","Peatland","MEC",0.154,-0.027,0.518,29
+"Total Carbon","SNV, no transfer","Cubist","Peatland","CCC",0.359,0.067,0.645,29
+"Total Carbon","SNV, no transfer","Cubist","Peatland","RMSE",19.599,12.862,27.079,29
+"Total Carbon","SNV, no transfer","Cubist","Peatland","bias",8.682,2.821,16,29
+"Total Carbon","SNV, no transfer","Cubist","Peatland","RPD",0.919,0.726,1.221,29
+"Total Carbon","SNV, no transfer","Cubist","Peatland","RPIQ",1.193,0.788,2.142,29
+"Total Carbon","SNV, no transfer","PLSR","Grassland","MEC",-0.023,-0.055,0.367,20
+"Total Carbon","SNV, no transfer","PLSR","Grassland","CCC",0.031,-0.053,0.132,20
+"Total Carbon","SNV, no transfer","PLSR","Grassland","RMSE",12.386,9.275,15.332,20
+"Total Carbon","SNV, no transfer","PLSR","Grassland","bias",8.522,4.364,12.265,20
+"Total Carbon","SNV, no transfer","PLSR","Grassland","RPD",0.131,0.092,0.181,20
+"Total Carbon","SNV, no transfer","PLSR","Grassland","RPIQ",0.212,0.092,0.33,20
+"Total Carbon","SNV, no transfer","PLSR","Peatland","MEC",-0.013,-0.037,0.275,29
+"Total Carbon","SNV, no transfer","PLSR","Peatland","CCC",0.142,-0.278,0.488,29
+"Total Carbon","SNV, no transfer","PLSR","Peatland","RMSE",22.213,15.641,30.778,29
+"Total Carbon","SNV, no transfer","PLSR","Peatland","bias",-4.181,-11.457,5.053,29
+"Total Carbon","SNV, no transfer","PLSR","Peatland","RPD",0.811,0.616,1.099,29
+"Total Carbon","SNV, no transfer","PLSR","Peatland","RPIQ",1.053,0.667,2.037,29
+"Total Nitrogen","1st derivative, no transfer","Cubist","Grassland","MEC",-0.047,-0.056,0.182,20
+"Total Nitrogen","1st derivative, no transfer","Cubist","Grassland","CCC",-0.035,-0.17,0.217,20
+"Total Nitrogen","1st derivative, no transfer","Cubist","Grassland","RMSE",0.362,0.18,0.515,20
+"Total Nitrogen","1st derivative, no transfer","Cubist","Grassland","bias",0.202,0.081,0.35,20
+"Total Nitrogen","1st derivative, no transfer","Cubist","Grassland","RPD",0.265,0.162,0.514,20
+"Total Nitrogen","1st derivative, no transfer","Cubist","Grassland","RPIQ",0.4,0.166,0.865,20
+"Total Nitrogen","1st derivative, no transfer","Cubist","Peatland","MEC",0.065,-0.036,0.4,29
+"Total Nitrogen","1st derivative, no transfer","Cubist","Peatland","CCC",0.247,-0.029,0.572,29
+"Total Nitrogen","1st derivative, no transfer","Cubist","Peatland","RMSE",0.848,0.553,1.128,29
+"Total Nitrogen","1st derivative, no transfer","Cubist","Peatland","bias",0.175,-0.1,0.509,29
+"Total Nitrogen","1st derivative, no transfer","Cubist","Peatland","RPD",1.018,0.814,1.31,29
+"Total Nitrogen","1st derivative, no transfer","Cubist","Peatland","RPIQ",1.615,0.722,2.228,29
+"Total Nitrogen","1st derivative, no transfer","PLSR","Grassland","MEC",-0.044,-0.056,0.369,20
+"Total Nitrogen","1st derivative, no transfer","PLSR","Grassland","CCC",0.009,-0.024,0.055,20
+"Total Nitrogen","1st derivative, no transfer","PLSR","Grassland","RMSE",1.002,0.789,1.196,20
+"Total Nitrogen","1st derivative, no transfer","PLSR","Grassland","bias",0.897,0.704,1.093,20
+"Total Nitrogen","1st derivative, no transfer","PLSR","Grassland","RPD",0.096,0.069,0.124,20
+"Total Nitrogen","1st derivative, no transfer","PLSR","Grassland","RPIQ",0.145,0.068,0.226,20
+"Total Nitrogen","1st derivative, no transfer","PLSR","Peatland","MEC",-0.032,-0.037,0.135,29
+"Total Nitrogen","1st derivative, no transfer","PLSR","Peatland","CCC",-0.059,-0.319,0.257,29
+"Total Nitrogen","1st derivative, no transfer","PLSR","Peatland","RMSE",1.041,0.775,1.335,29
+"Total Nitrogen","1st derivative, no transfer","PLSR","Peatland","bias",-0.013,-0.369,0.406,29
+"Total Nitrogen","1st derivative, no transfer","PLSR","Peatland","RPD",0.83,0.676,0.983,29
+"Total Nitrogen","1st derivative, no transfer","PLSR","Peatland","RPIQ",1.316,0.579,1.7,29
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Grassland","MEC",0.477,0.166,0.821,20
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Grassland","CCC",0.293,0.177,0.476,20
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Grassland","RMSE",0.304,0.141,0.434,20
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Grassland","bias",0.177,0.078,0.295,20
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Grassland","RPD",0.316,0.206,0.578,20
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Grassland","RPIQ",0.478,0.263,0.945,20
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Peatland","MEC",0.837,0.723,0.921,29
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Peatland","CCC",0.842,0.727,0.901,29
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Peatland","RMSE",0.375,0.273,0.471,29
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Peatland","bias",-0.008,-0.143,0.136,29
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Peatland","RPD",2.304,1.766,3.022,29
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","Peatland","RPIQ",3.654,1.642,4.93,29
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Grassland","MEC",0.316,-0.004,0.762,20
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Grassland","CCC",0.138,0.04,0.295,20
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Grassland","RMSE",0.572,0.354,0.762,20
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Grassland","bias",0.363,0.168,0.561,20
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Grassland","RPD",0.168,0.113,0.271,20
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Grassland","RPIQ",0.254,0.125,0.46,20
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Peatland","MEC",0.42,0.288,0.631,29
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Peatland","CCC",0.622,0.348,0.722,29
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Peatland","RMSE",0.673,0.531,0.804,29
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Peatland","bias",-0.155,-0.395,0.093,29
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Peatland","RPD",1.283,1.133,1.387,29
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","Peatland","RPIQ",2.035,0.99,2.516,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Grassland","MEC",0.44,0.141,0.803,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Grassland","CCC",0.272,0.162,0.462,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RMSE",0.324,0.143,0.47,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Grassland","bias",0.184,0.077,0.311,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RPD",0.297,0.19,0.593,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.448,0.246,0.936,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Peatland","MEC",0.834,0.721,0.919,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Peatland","CCC",0.832,0.716,0.896,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RMSE",0.386,0.281,0.48,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Peatland","bias",0.009,-0.128,0.159,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RPD",2.241,1.718,2.947,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RPIQ",3.553,1.576,4.854,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Grassland","MEC",0.316,-0.004,0.763,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Grassland","CCC",0.138,0.04,0.295,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RMSE",0.572,0.354,0.762,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Grassland","bias",0.363,0.168,0.561,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RPD",0.168,0.113,0.271,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.254,0.125,0.46,20
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Peatland","MEC",0.42,0.288,0.631,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Peatland","CCC",0.622,0.348,0.722,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RMSE",0.673,0.531,0.804,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Peatland","bias",-0.155,-0.395,0.093,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RPD",1.283,1.133,1.387,29
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RPIQ",2.035,0.99,2.516,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Grassland","MEC",0.37,0.152,0.763,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Grassland","CCC",0.202,0.117,0.417,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Grassland","RMSE",0.432,0.206,0.646,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Grassland","bias",0.231,0.089,0.396,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Grassland","RPD",0.222,0.135,0.471,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Grassland","RPIQ",0.336,0.181,0.779,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Peatland","MEC",0.409,0.098,0.748,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Peatland","CCC",0.597,0.314,0.775,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Peatland","RMSE",0.685,0.499,0.872,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Peatland","bias",-0.208,-0.444,0.054,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Peatland","RPD",1.26,0.974,1.655,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","Peatland","RPIQ",1.999,0.891,2.837,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Grassland","MEC",0.345,0.058,0.719,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Grassland","CCC",0.151,0.069,0.243,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Grassland","RMSE",0.615,0.439,0.765,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Grassland","bias",0.253,0.002,0.499,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Grassland","RPD",0.156,0.108,0.226,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Grassland","RPIQ",0.236,0.124,0.396,20
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Peatland","MEC",0.362,0.11,0.637,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Peatland","CCC",0.562,0.277,0.681,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Peatland","RMSE",0.783,0.609,0.937,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Peatland","bias",-0.3,-0.564,-0.02,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Peatland","RPD",1.104,0.972,1.212,29
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","Peatland","RPIQ",1.75,0.845,2.155,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","MEC",0.344,0.157,0.766,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","CCC",0.19,0.11,0.469,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RMSE",0.458,0.176,0.713,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","bias",0.223,0.077,0.412,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RPD",0.21,0.121,0.525,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.317,0.168,0.816,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","MEC",0.376,0.073,0.697,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","CCC",0.575,0.278,0.768,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RMSE",0.696,0.494,0.892,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","bias",-0.184,-0.43,0.071,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RPD",1.242,0.958,1.67,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.969,0.885,2.795,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","MEC",0.25,-0.012,0.612,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","CCC",0.127,0.051,0.225,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RMSE",0.639,0.409,0.872,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","bias",0.283,0.035,0.526,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RPD",0.15,0.098,0.242,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.227,0.12,0.42,20
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","MEC",0.331,0.064,0.612,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","CCC",0.554,0.245,0.71,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RMSE",0.747,0.593,0.893,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","bias",-0.193,-0.462,0.086,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RPD",1.157,0.971,1.327,29
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.835,0.859,2.327,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Grassland","MEC",0.469,0.148,0.783,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Grassland","CCC",0.128,0.059,0.217,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RMSE",0.606,0.448,0.738,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Grassland","bias",0.488,0.335,0.647,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RPD",0.158,0.113,0.216,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RPIQ",0.239,0.117,0.397,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Peatland","MEC",0.327,0.065,0.585,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Peatland","CCC",0.571,0.293,0.732,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RMSE",0.79,0.643,0.925,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Peatland","bias",0.031,-0.252,0.317,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RPD",1.094,0.815,1.423,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RPIQ",1.734,0.76,2.495,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Grassland","MEC",0.467,0.145,0.813,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Grassland","CCC",0.181,0.087,0.308,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RMSE",0.555,0.369,0.712,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Grassland","bias",0.277,0.067,0.493,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RPD",0.173,0.121,0.259,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RPIQ",0.261,0.142,0.429,20
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Peatland","MEC",0.349,0.129,0.625,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Peatland","CCC",0.577,0.244,0.727,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RMSE",0.718,0.54,0.909,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Peatland","bias",-0.119,-0.373,0.155,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RPD",1.203,1.034,1.366,29
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RPIQ",1.907,0.883,2.412,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","MEC",0.231,-0.015,0.599,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","CCC",0.103,0.028,0.216,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RMSE",0.609,0.424,0.762,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","bias",0.451,0.282,0.625,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RPD",0.158,0.106,0.239,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.238,0.111,0.435,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","MEC",0.243,0.021,0.543,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","CCC",0.494,0.219,0.706,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RMSE",0.892,0.671,1.101,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","bias",-0.131,-0.437,0.186,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RPD",0.968,0.706,1.347,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.535,0.682,2.356,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","MEC",0.468,0.145,0.813,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","CCC",0.181,0.087,0.308,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RMSE",0.555,0.369,0.712,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","bias",0.276,0.067,0.493,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RPD",0.173,0.121,0.259,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.261,0.142,0.43,20
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","MEC",0.349,0.13,0.626,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","CCC",0.577,0.244,0.727,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RMSE",0.718,0.54,0.909,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","bias",-0.119,-0.373,0.155,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RPD",1.203,1.034,1.366,29
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.908,0.883,2.412,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","MEC",0.487,0.158,0.792,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","CCC",0.154,0.076,0.249,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RMSE",0.522,0.376,0.649,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","bias",0.411,0.272,0.555,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RPD",0.184,0.131,0.253,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RPIQ",0.278,0.138,0.464,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","MEC",0.316,0.067,0.572,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","CCC",0.561,0.293,0.725,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RMSE",0.798,0.644,0.939,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","bias",-0.054,-0.33,0.232,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RPD",1.083,0.802,1.416,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RPIQ",1.717,0.758,2.532,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","MEC",0.46,0.137,0.812,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","CCC",0.199,0.101,0.315,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RMSE",0.532,0.365,0.679,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","bias",0.151,-0.071,0.381,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RPD",0.181,0.127,0.261,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RPIQ",0.273,0.144,0.45,20
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","MEC",0.347,0.128,0.625,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","CCC",0.572,0.254,0.707,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RMSE",0.745,0.557,0.932,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","bias",-0.18,-0.441,0.098,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RPD",1.16,1.013,1.294,29
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RPIQ",1.839,0.865,2.295,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","MEC",0.244,-0.007,0.622,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","CCC",0.128,0.04,0.261,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RMSE",0.497,0.332,0.636,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","bias",0.368,0.231,0.512,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RPD",0.193,0.127,0.303,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.292,0.135,0.547,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","MEC",0.258,0.043,0.537,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","CCC",0.501,0.244,0.694,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RMSE",0.868,0.661,1.06,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","bias",-0.206,-0.504,0.096,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RPD",0.995,0.736,1.318,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.578,0.721,2.376,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","MEC",0.461,0.137,0.812,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","CCC",0.199,0.101,0.315,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RMSE",0.531,0.365,0.68,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","bias",0.151,-0.071,0.381,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RPD",0.181,0.127,0.261,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.273,0.144,0.45,20
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","MEC",0.347,0.128,0.625,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","CCC",0.572,0.254,0.707,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RMSE",0.745,0.557,0.932,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","bias",-0.179,-0.441,0.098,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RPD",1.16,1.013,1.294,29
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.84,0.865,2.296,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Grassland","MEC",0.434,0.151,0.728,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Grassland","CCC",0.025,0.009,0.045,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RMSE",1.975,1.682,2.224,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Grassland","bias",1.839,1.508,2.14,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RPD",0.049,0.035,0.062,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RPIQ",0.073,0.035,0.115,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Peatland","MEC",0.2,-0.017,0.531,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Peatland","CCC",0.257,0.057,0.474,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RMSE",1.34,0.992,1.668,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Peatland","bias",1.047,0.75,1.368,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RPD",0.645,0.467,0.85,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RPIQ",1.022,0.414,1.433,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Grassland","MEC",0.088,-0.055,0.666,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Grassland","CCC",0.019,-0.002,0.043,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RMSE",1.16,0.984,1.351,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Grassland","bias",1.104,0.959,1.269,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RPD",0.083,0.059,0.104,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RPIQ",0.125,0.062,0.194,20
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Peatland","MEC",0.244,-0.015,0.521,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Peatland","CCC",0.39,0.057,0.636,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RMSE",0.808,0.598,1.014,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Peatland","bias",0.354,0.104,0.635,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RPD",1.069,0.81,1.4,29
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RPIQ",1.695,0.693,2.346,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","MEC",0.521,0.262,0.778,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","CCC",0.033,0.015,0.055,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RMSE",1.665,1.391,1.895,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","bias",1.543,1.255,1.804,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RPD",0.058,0.041,0.073,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.087,0.043,0.136,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","MEC",0.208,-0.002,0.545,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","CCC",0.371,0.123,0.599,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RMSE",1.075,0.736,1.392,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","bias",0.634,0.333,0.981,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RPD",0.804,0.572,1.14,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.275,0.508,1.939,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","MEC",0.087,-0.055,0.663,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","CCC",0.019,-0.002,0.043,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RMSE",1.16,0.984,1.351,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","bias",1.104,0.959,1.269,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RPD",0.083,0.059,0.104,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.125,0.062,0.194,20
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","MEC",0.245,-0.014,0.522,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","CCC",0.39,0.057,0.636,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RMSE",0.808,0.597,1.014,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","bias",0.354,0.104,0.635,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RPD",1.069,0.811,1.401,29
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.695,0.693,2.349,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","MEC",0.518,0.265,0.801,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","CCC",0.242,0.152,0.404,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RMSE",0.403,0.213,0.555,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","bias",0.226,0.09,0.371,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RPD",0.238,0.157,0.419,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RPIQ",0.36,0.205,0.659,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","MEC",0.552,0.343,0.751,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","CCC",0.717,0.531,0.833,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RMSE",0.595,0.441,0.748,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","bias",0.133,-0.088,0.359,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RPD",1.453,1.1,1.906,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RPIQ",2.304,0.952,3.234,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","MEC",0.408,0.07,0.809,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","CCC",0.141,0.052,0.265,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RMSE",0.602,0.393,0.771,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","bias",0.409,0.217,0.607,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RPD",0.159,0.11,0.239,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RPIQ",0.241,0.127,0.404,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","MEC",0.347,0.138,0.617,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","CCC",0.568,0.232,0.733,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RMSE",0.698,0.525,0.879,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","bias",-0.097,-0.345,0.174,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RPD",1.237,1.061,1.424,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RPIQ",1.962,0.906,2.491,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","MEC",0.497,0.279,0.827,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","CCC",0.251,0.153,0.464,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RMSE",0.379,0.184,0.551,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","bias",0.213,0.092,0.358,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RPD",0.253,0.158,0.496,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.383,0.214,0.784,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","MEC",0.513,0.278,0.735,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","CCC",0.683,0.46,0.817,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RMSE",0.584,0.432,0.741,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","bias",0.028,-0.186,0.263,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RPD",1.478,1.151,1.924,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RPIQ",2.344,0.993,3.203,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","MEC",0.433,0.089,0.822,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","CCC",0.147,0.056,0.269,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RMSE",0.598,0.398,0.76,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","bias",0.402,0.21,0.601,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RPD",0.161,0.112,0.237,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.243,0.128,0.401,20
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","MEC",0.35,0.157,0.61,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","CCC",0.567,0.236,0.725,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RMSE",0.696,0.536,0.863,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","bias",-0.108,-0.355,0.158,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RPD",1.241,1.077,1.406,29
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.967,0.921,2.468,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Grassland","MEC",0.348,0.064,0.707,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Grassland","CCC",0.123,0.047,0.235,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RMSE",0.563,0.411,0.687,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Grassland","bias",0.444,0.296,0.592,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RPD",0.171,0.117,0.245,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RPIQ",0.258,0.121,0.444,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Peatland","MEC",0.357,0.096,0.609,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Peatland","CCC",0.594,0.334,0.75,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RMSE",0.756,0.602,0.904,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Peatland","bias",-0.037,-0.302,0.23,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RPD",1.143,0.849,1.511,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RPIQ",1.812,0.799,2.614,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Grassland","MEC",0.456,0.132,0.811,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Grassland","CCC",0.149,0.067,0.26,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RMSE",0.593,0.397,0.755,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Grassland","bias",0.408,0.219,0.601,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RPD",0.162,0.113,0.237,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RPIQ",0.244,0.132,0.399,20
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Peatland","MEC",0.346,0.129,0.624,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Peatland","CCC",0.567,0.224,0.738,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RMSE",0.698,0.521,0.885,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Peatland","bias",-0.09,-0.342,0.182,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RPD",1.238,1.052,1.438,29
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RPIQ",1.963,0.908,2.503,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","MEC",0.217,-0.019,0.576,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","CCC",0.097,0.026,0.211,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RMSE",0.611,0.433,0.759,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","bias",0.468,0.305,0.635,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RPD",0.157,0.105,0.235,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.237,0.109,0.436,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","MEC",0.296,0.061,0.577,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","CCC",0.543,0.284,0.727,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RMSE",0.832,0.639,1.012,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","bias",-0.081,-0.375,0.223,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RPD",1.039,0.768,1.4,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.647,0.737,2.457,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","MEC",0.457,0.132,0.811,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","CCC",0.149,0.067,0.26,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RMSE",0.593,0.396,0.755,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","bias",0.407,0.219,0.601,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RPD",0.162,0.113,0.237,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.245,0.132,0.399,20
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","MEC",0.346,0.129,0.624,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","CCC",0.567,0.224,0.738,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RMSE",0.698,0.521,0.885,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","bias",-0.091,-0.343,0.181,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RPD",1.238,1.052,1.438,29
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.963,0.908,2.503,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Grassland","MEC",0.523,0.269,0.845,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Grassland","CCC",0.221,0.136,0.392,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RMSE",0.447,0.228,0.643,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Grassland","bias",0.255,0.112,0.422,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RPD",0.214,0.138,0.387,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RPIQ",0.324,0.184,0.617,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Peatland","MEC",0.503,0.265,0.776,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Peatland","CCC",0.645,0.378,0.823,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RMSE",0.59,0.391,0.8,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Peatland","bias",0.031,-0.181,0.266,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RPD",1.465,1.135,2.027,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RPIQ",2.323,1.009,3.313,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Grassland","MEC",0.415,0.083,0.8,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Grassland","CCC",0.146,0.059,0.271,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RMSE",0.594,0.388,0.766,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Grassland","bias",0.394,0.202,0.593,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RPD",0.161,0.111,0.247,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RPIQ",0.244,0.13,0.409,20
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Peatland","MEC",0.337,0.107,0.619,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Peatland","CCC",0.564,0.212,0.739,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RMSE",0.703,0.521,0.899,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Peatland","bias",-0.064,-0.318,0.21,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RPD",1.229,1.034,1.445,29
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RPIQ",1.949,0.896,2.518,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","MEC",0.528,0.288,0.872,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","CCC",0.228,0.141,0.406,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RMSE",0.433,0.218,0.631,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","bias",0.247,0.109,0.407,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RPD",0.222,0.14,0.407,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.335,0.187,0.643,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","MEC",0.502,0.231,0.781,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","CCC",0.645,0.365,0.829,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RMSE",0.59,0.38,0.819,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","bias",0.023,-0.192,0.268,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RPD",1.464,1.119,2.066,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RPIQ",2.322,1.034,3.357,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","MEC",0.415,0.084,0.8,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","CCC",0.146,0.059,0.271,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RMSE",0.594,0.388,0.766,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","bias",0.394,0.202,0.593,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RPD",0.162,0.112,0.247,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.244,0.13,0.409,20
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","MEC",0.337,0.107,0.619,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","CCC",0.564,0.213,0.739,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RMSE",0.703,0.521,0.899,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","bias",-0.064,-0.318,0.209,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RPD",1.229,1.034,1.445,29
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.949,0.896,2.518,29
+"Total Nitrogen","SNV, no transfer","Cubist","Grassland","MEC",-0.035,-0.055,0.181,20
+"Total Nitrogen","SNV, no transfer","Cubist","Grassland","CCC",-0.013,-0.051,0.02,20
+"Total Nitrogen","SNV, no transfer","Cubist","Grassland","RMSE",1.171,0.808,1.527,20
+"Total Nitrogen","SNV, no transfer","Cubist","Grassland","bias",0.949,0.662,1.279,20
+"Total Nitrogen","SNV, no transfer","Cubist","Grassland","RPD",0.082,0.052,0.128,20
+"Total Nitrogen","SNV, no transfer","Cubist","Grassland","RPIQ",0.124,0.053,0.232,20
+"Total Nitrogen","SNV, no transfer","Cubist","Peatland","MEC",0.045,-0.037,0.349,29
+"Total Nitrogen","SNV, no transfer","Cubist","Peatland","CCC",0.258,-0.105,0.545,29
+"Total Nitrogen","SNV, no transfer","Cubist","Peatland","RMSE",1.152,0.832,1.473,29
+"Total Nitrogen","SNV, no transfer","Cubist","Peatland","bias",0.273,-0.119,0.687,29
+"Total Nitrogen","SNV, no transfer","Cubist","Peatland","RPD",0.75,0.576,0.993,29
+"Total Nitrogen","SNV, no transfer","Cubist","Peatland","RPIQ",1.189,0.515,1.634,29
+"Total Nitrogen","SNV, no transfer","PLSR","Grassland","MEC",-0.001,-0.055,0.285,20
+"Total Nitrogen","SNV, no transfer","PLSR","Grassland","CCC",-0.026,-0.071,0.019,20
+"Total Nitrogen","SNV, no transfer","PLSR","Grassland","RMSE",0.902,0.702,1.09,20
+"Total Nitrogen","SNV, no transfer","PLSR","Grassland","bias",0.737,0.525,0.954,20
+"Total Nitrogen","SNV, no transfer","PLSR","Grassland","RPD",0.106,0.071,0.148,20
+"Total Nitrogen","SNV, no transfer","PLSR","Grassland","RPIQ",0.161,0.069,0.276,20
+"Total Nitrogen","SNV, no transfer","PLSR","Peatland","MEC",0.076,-0.037,0.378,29
+"Total Nitrogen","SNV, no transfer","PLSR","Peatland","CCC",0.209,-0.092,0.328,29
+"Total Nitrogen","SNV, no transfer","PLSR","Peatland","RMSE",1.901,1.325,2.542,29
+"Total Nitrogen","SNV, no transfer","PLSR","Peatland","bias",-0.868,-1.474,-0.292,29
+"Total Nitrogen","SNV, no transfer","PLSR","Peatland","RPD",0.455,0.338,0.631,29
+"Total Nitrogen","SNV, no transfer","PLSR","Peatland","RPIQ",0.721,0.3,1.065,29
+"pH (water)","1st derivative, no transfer","Cubist","Grassland","MEC",-0.034,-0.055,0.236,20
+"pH (water)","1st derivative, no transfer","Cubist","Grassland","CCC",-0.112,-0.434,0.076,20
+"pH (water)","1st derivative, no transfer","Cubist","Grassland","RMSE",0.885,0.465,1.25,20
+"pH (water)","1st derivative, no transfer","Cubist","Grassland","bias",-0.259,-0.645,0.086,20
+"pH (water)","1st derivative, no transfer","Cubist","Grassland","RPD",0.506,0.277,0.839,20
+"pH (water)","1st derivative, no transfer","Cubist","Grassland","RPIQ",0.557,0.247,1.032,20
+"pH (water)","1st derivative, no transfer","Cubist","Peatland","MEC",0.184,-0.006,0.503,29
+"pH (water)","1st derivative, no transfer","Cubist","Peatland","CCC",0.288,0.106,0.437,29
+"pH (water)","1st derivative, no transfer","Cubist","Peatland","RMSE",1.609,1.252,1.969,29
+"pH (water)","1st derivative, no transfer","Cubist","Peatland","bias",-0.781,-1.318,-0.276,29
+"pH (water)","1st derivative, no transfer","Cubist","Peatland","RPD",1.003,0.829,1.173,29
+"pH (water)","1st derivative, no transfer","Cubist","Peatland","RPIQ",2.014,0.953,2.314,29
+"pH (water)","1st derivative, no transfer","PLSR","Grassland","MEC",-0.054,-0.055,0.364,20
+"pH (water)","1st derivative, no transfer","PLSR","Grassland","CCC",-0.027,-0.468,0.271,20
+"pH (water)","1st derivative, no transfer","PLSR","Grassland","RMSE",0.688,0.531,0.83,20
+"pH (water)","1st derivative, no transfer","PLSR","Grassland","bias",0.374,0.101,0.619,20
+"pH (water)","1st derivative, no transfer","PLSR","Grassland","RPD",0.651,0.443,0.804,20
+"pH (water)","1st derivative, no transfer","PLSR","Grassland","RPIQ",0.716,0.373,1.018,20
+"pH (water)","1st derivative, no transfer","PLSR","Peatland","MEC",0.159,-0.029,0.519,29
+"pH (water)","1st derivative, no transfer","PLSR","Peatland","CCC",0.268,0.045,0.452,29
+"pH (water)","1st derivative, no transfer","PLSR","Peatland","RMSE",1.589,1.18,2.032,29
+"pH (water)","1st derivative, no transfer","PLSR","Peatland","bias",-0.696,-1.274,-0.205,29
+"pH (water)","1st derivative, no transfer","PLSR","Peatland","RPD",1.016,0.801,1.219,29
+"pH (water)","1st derivative, no transfer","PLSR","Peatland","RPIQ",2.039,0.985,2.427,29
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Grassland","MEC",0.239,-0.007,0.604,20
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Grassland","CCC",0.493,0.18,0.714,20
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Grassland","RMSE",0.424,0.288,0.56,20
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Grassland","bias",-0.085,-0.268,0.106,20
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Grassland","RPD",1.055,0.604,1.612,20
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Grassland","RPIQ",1.161,0.533,2.108,20
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Peatland","MEC",0.309,0.103,0.567,29
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Peatland","CCC",0.313,0.163,0.461,29
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Peatland","RMSE",1.463,1.133,1.807,29
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Peatland","bias",-0.58,-1.121,-0.122,29
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Peatland","RPD",1.103,0.91,1.262,29
+"pH (water)","ASD NIR (No pre-processing)","Cubist","Peatland","RPIQ",2.215,1.1,2.525,29
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Grassland","MEC",-0.027,-0.055,0.318,20
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Grassland","CCC",-0.143,-0.493,0.24,20
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Grassland","RMSE",0.599,0.395,0.78,20
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Grassland","bias",0.125,-0.153,0.385,20
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Grassland","RPD",0.747,0.543,0.891,20
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Grassland","RPIQ",0.822,0.422,1.251,20
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Peatland","MEC",-0.014,-0.037,0.138,29
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Peatland","CCC",0.082,-0.079,0.23,29
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Peatland","RMSE",1.711,1.381,2.062,29
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Peatland","bias",-0.599,-1.198,-0.045,29
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Peatland","RPD",0.943,0.811,1.044,29
+"pH (water)","ASD NIR (No pre-processing)","PLSR","Peatland","RPIQ",1.893,0.901,2.142,29
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Grassland","MEC",0.394,0.034,0.829,20
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Grassland","CCC",0.608,0.247,0.833,20
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RMSE",0.365,0.204,0.523,20
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Grassland","bias",-0.084,-0.249,0.072,20
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RPD",1.226,0.643,2.299,20
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Grassland","RPIQ",1.349,0.581,2.828,20
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Peatland","MEC",0.371,0.168,0.618,29
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Peatland","CCC",0.35,0.212,0.478,29
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RMSE",1.434,1.126,1.75,29
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Peatland","bias",-0.603,-1.119,-0.152,29
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RPD",1.125,0.935,1.271,29
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","Peatland","RPIQ",2.259,1.122,2.53,29
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Grassland","MEC",0.042,-0.055,0.477,20
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Grassland","CCC",-0.272,-0.645,0.209,20
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RMSE",0.662,0.414,0.911,20
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Grassland","bias",0.126,-0.194,0.4,20
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RPD",0.675,0.518,0.841,20
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.743,0.39,1.167,20
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Peatland","MEC",-0.002,-0.037,0.175,29
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Peatland","CCC",0.1,-0.058,0.242,29
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RMSE",1.711,1.367,2.065,29
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Peatland","bias",-0.644,-1.241,-0.094,29
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RPD",0.943,0.811,1.051,29
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.894,0.905,2.154,29
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Grassland","MEC",0.337,-0.042,0.7,20
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Grassland","CCC",0.559,0.018,0.765,20
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Grassland","RMSE",0.375,0.276,0.462,20
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Grassland","bias",0.094,-0.063,0.255,20
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Grassland","RPD",1.192,0.67,1.811,20
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Grassland","RPIQ",1.312,0.653,2.161,20
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Peatland","MEC",0.03,-0.037,0.305,29
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Peatland","CCC",0.144,-0.059,0.333,29
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Peatland","RMSE",1.606,1.262,1.967,29
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Peatland","bias",-0.453,-1.063,0.079,29
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Peatland","RPD",1.005,0.834,1.152,29
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","Peatland","RPIQ",2.017,0.958,2.278,29
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Grassland","MEC",0.004,-0.055,0.336,20
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Grassland","CCC",-0.205,-0.52,0.124,20
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Grassland","RMSE",0.64,0.461,0.805,20
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Grassland","bias",0.158,-0.134,0.424,20
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Grassland","RPD",0.7,0.504,0.828,20
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Grassland","RPIQ",0.77,0.408,1.128,20
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Peatland","MEC",0.002,-0.037,0.161,29
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Peatland","CCC",0.068,-0.029,0.17,29
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Peatland","RMSE",1.656,1.315,1.996,29
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Peatland","bias",-0.566,-1.16,-0.014,29
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Peatland","RPD",0.975,0.829,1.061,29
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","Peatland","RPIQ",1.957,0.968,2.179,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","MEC",0.228,-0.053,0.626,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","CCC",0.471,-0.081,0.7,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RMSE",0.388,0.299,0.47,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","bias",-0.025,-0.203,0.138,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RPD",1.155,0.667,1.626,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Grassland","RPIQ",1.271,0.637,1.983,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","MEC",0.029,-0.037,0.278,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","CCC",0.15,-0.03,0.315,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RMSE",1.622,1.315,1.928,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","bias",-0.483,-1.064,0.073,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RPD",0.995,0.863,1.096,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.997,0.944,2.199,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","MEC",-0.007,-0.055,0.288,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","CCC",-0.193,-0.496,0.152,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RMSE",0.639,0.452,0.808,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","bias",0.117,-0.178,0.386,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RPD",0.7,0.493,0.854,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.771,0.403,1.154,20
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","MEC",-0.007,-0.037,0.121,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","CCC",0.067,-0.029,0.174,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RMSE",1.675,1.347,2.007,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","bias",-0.592,-1.193,-0.036,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RPD",0.963,0.824,1.044,29
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.934,0.949,2.132,29
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Grassland","MEC",0.24,-0.049,0.662,20
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Grassland","CCC",0.348,0,0.593,20
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RMSE",0.872,0.682,1.048,20
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Grassland","bias",0.332,-0.018,0.677,20
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RPD",0.513,0.288,0.768,20
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Grassland","RPIQ",0.565,0.267,0.937,20
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Peatland","MEC",0.257,0.02,0.56,29
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Peatland","CCC",0.444,0.183,0.629,29
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RMSE",1.472,1.135,1.849,29
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Peatland","bias",-0.555,-1.084,-0.066,29
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RPD",1.096,0.882,1.36,29
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","Peatland","RPIQ",2.201,0.973,2.723,29
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Grassland","MEC",-0.018,-0.055,0.404,20
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Grassland","CCC",-0.137,-0.541,0.212,20
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RMSE",0.632,0.458,0.793,20
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Grassland","bias",0.262,-0.012,0.503,20
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RPD",0.708,0.521,0.812,20
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Grassland","RPIQ",0.779,0.413,1.1,20
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Peatland","MEC",0.003,-0.037,0.158,29
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Peatland","CCC",0.121,-0.045,0.276,29
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RMSE",1.693,1.353,2.031,29
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Peatland","bias",-0.576,-1.193,-0.018,29
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RPD",0.953,0.818,1.068,29
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","Peatland","RPIQ",1.914,0.893,2.179,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","MEC",0.1,-0.054,0.511,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","CCC",0.176,-0.024,0.401,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RMSE",1.434,1.094,1.746,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","bias",0.653,0.108,1.206,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RPD",0.312,0.176,0.481,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.343,0.163,0.577,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","MEC",0.212,0.005,0.527,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","CCC",0.415,0.17,0.605,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RMSE",1.531,1.21,1.847,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","bias",-0.555,-1.092,-0.032,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RPD",1.054,0.862,1.294,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","Peatland","RPIQ",2.117,0.903,2.598,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","MEC",-0.017,-0.055,0.407,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","CCC",-0.138,-0.541,0.21,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RMSE",0.632,0.457,0.791,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","bias",0.261,-0.012,0.502,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RPD",0.708,0.523,0.812,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.78,0.414,1.101,20
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","MEC",0.003,-0.037,0.157,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","CCC",0.121,-0.046,0.276,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RMSE",1.692,1.352,2.031,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","bias",-0.575,-1.192,-0.016,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RPD",0.954,0.818,1.068,29
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.915,0.894,2.179,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","MEC",0.138,-0.054,0.541,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","CCC",0.301,-0.059,0.566,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RMSE",0.879,0.664,1.077,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","bias",0.131,-0.242,0.51,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RPD",0.509,0.29,0.768,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Grassland","RPIQ",0.56,0.272,0.961,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","MEC",0.305,0.084,0.552,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","CCC",0.436,0.241,0.583,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RMSE",1.654,1.303,2.052,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","bias",-0.978,-1.5,-0.513,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RPD",0.975,0.796,1.183,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","Peatland","RPIQ",1.958,0.879,2.372,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","MEC",-0.018,-0.055,0.403,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","CCC",-0.136,-0.549,0.208,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RMSE",0.65,0.476,0.81,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","bias",0.278,-0.002,0.523,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RPD",0.688,0.5,0.795,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Grassland","RPIQ",0.757,0.398,1.074,20
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","MEC",0.004,-0.037,0.158,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","CCC",0.126,-0.047,0.284,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RMSE",1.71,1.362,2.056,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","bias",-0.603,-1.221,-0.033,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RPD",0.944,0.805,1.066,29
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","Peatland","RPIQ",1.895,0.876,2.167,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","MEC",0.157,-0.053,0.557,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","CCC",0.242,-0.02,0.48,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RMSE",1.107,0.877,1.342,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","bias",0.581,0.165,0.991,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RPD",0.404,0.227,0.605,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.445,0.212,0.742,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","MEC",0.292,0.048,0.613,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","CCC",0.475,0.242,0.638,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RMSE",1.41,1.121,1.696,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","bias",-0.488,-0.976,-0.006,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RPD",1.145,0.947,1.371,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","Peatland","RPIQ",2.299,0.99,2.76,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","MEC",-0.014,-0.055,0.383,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","CCC",-0.153,-0.57,0.22,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RMSE",0.746,0.527,0.952,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","bias",0.31,-0.016,0.598,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RPD",0.6,0.411,0.752,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.66,0.338,0.984,20
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","MEC",-0.014,-0.037,0.196,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","CCC",0.073,-0.092,0.251,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RMSE",1.712,1.31,2.129,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","bias",-0.632,-1.264,-0.073,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RPD",0.943,0.783,1.092,29
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.892,0.918,2.21,29
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Grassland","MEC",-0.03,-0.055,0.165,20
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Grassland","CCC",0.033,-0.02,0.114,20
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RMSE",1.881,1.499,2.201,20
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Grassland","bias",-1.63,-2.034,-1.21,20
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RPD",0.238,0.14,0.334,20
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Grassland","RPIQ",0.262,0.131,0.415,20
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Peatland","MEC",-0.021,-0.037,0.189,29
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Peatland","CCC",-0.035,-0.137,0.079,29
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RMSE",2.342,1.762,2.903,29
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Peatland","bias",-1.597,-2.275,-0.993,29
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RPD",0.689,0.563,0.807,29
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","Peatland","RPIQ",1.383,0.7,1.605,29
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Grassland","MEC",-0.015,-0.055,0.402,20
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Grassland","CCC",-0.146,-0.347,0.227,20
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RMSE",0.719,0.46,0.993,20
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Grassland","bias",-0.317,-0.627,-0.034,20
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RPD",0.622,0.421,0.871,20
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Grassland","RPIQ",0.685,0.338,1.175,20
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Peatland","MEC",-0.026,-0.037,0.149,29
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Peatland","CCC",0.042,-0.091,0.175,29
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RMSE",1.773,1.376,2.167,29
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Peatland","bias",-0.763,-1.371,-0.205,29
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RPD",0.91,0.769,1.034,29
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","Peatland","RPIQ",1.827,0.901,2.098,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","MEC",-0.055,-0.055,0.156,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","CCC",0.004,-0.045,0.062,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RMSE",2.375,1.895,2.797,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","bias",-2.122,-2.599,-1.635,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RPD",0.188,0.114,0.261,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.207,0.106,0.323,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","MEC",0.046,-0.036,0.363,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","CCC",-0.115,-0.282,0.074,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RMSE",2.525,1.792,3.201,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","bias",-1.622,-2.365,-0.958,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RPD",0.639,0.521,0.797,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.283,0.646,1.585,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","MEC",-0.015,-0.055,0.398,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","CCC",-0.146,-0.346,0.226,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RMSE",0.718,0.459,0.991,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","bias",-0.318,-0.628,-0.036,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RPD",0.623,0.422,0.871,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.686,0.339,1.179,20
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","MEC",-0.026,-0.037,0.151,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","CCC",0.041,-0.09,0.174,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RMSE",1.77,1.375,2.164,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","bias",-0.759,-1.367,-0.2,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RPD",0.911,0.771,1.034,29
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.83,0.902,2.101,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","MEC",-0.033,-0.055,0.177,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","CCC",0.124,-0.172,0.388,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RMSE",0.642,0.463,0.803,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","bias",-0.234,-0.502,0.019,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RPD",0.697,0.394,1.009,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Grassland","RPIQ",0.767,0.371,1.295,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","MEC",0.16,-0.023,0.46,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","CCC",0.162,0.034,0.288,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RMSE",1.691,1.327,2.012,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","bias",-0.864,-1.396,-0.348,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RPD",0.954,0.792,1.1,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","Peatland","RPIQ",1.916,0.981,2.216,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","MEC",-0.046,-0.056,0.13,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","CCC",-0.076,-0.306,0.084,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RMSE",0.516,0.385,0.637,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","bias",0.012,-0.214,0.239,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RPD",0.867,0.641,0.97,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Grassland","RPIQ",0.954,0.504,1.329,20
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","MEC",0.251,0.047,0.49,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","CCC",0.132,0.054,0.213,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RMSE",1.548,1.272,1.813,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","bias",-0.459,-1.021,0.069,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RPD",1.042,0.9,1.119,29
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","Peatland","RPIQ",2.093,1.025,2.278,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","MEC",-0.049,-0.056,0.194,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","CCC",0.074,-0.199,0.399,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RMSE",0.597,0.376,0.78,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","bias",-0.123,-0.391,0.137,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RPD",0.75,0.448,1.102,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.825,0.392,1.437,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","MEC",0.011,-0.037,0.209,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","CCC",0.101,-0.032,0.211,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RMSE",1.675,1.37,1.972,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","bias",-0.622,-1.201,-0.065,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RPD",0.964,0.829,1.062,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.934,0.929,2.153,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","MEC",-0.003,-0.055,0.311,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","CCC",-0.176,-0.45,0.165,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RMSE",0.559,0.371,0.72,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","bias",0.105,-0.15,0.35,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RPD",0.8,0.631,0.901,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.881,0.463,1.276,20
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","MEC",-0.034,-0.037,0.072,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","CCC",0.028,-0.081,0.137,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RMSE",1.703,1.426,1.99,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","bias",-0.501,-1.112,0.078,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RPD",0.947,0.83,1.013,29
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.902,0.895,2.092,29
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Grassland","MEC",0.22,-0.052,0.65,20
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Grassland","CCC",0.425,-0.016,0.693,20
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RMSE",0.637,0.449,0.811,20
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Grassland","bias",-0.012,-0.277,0.259,20
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RPD",0.702,0.402,1.115,20
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Grassland","RPIQ",0.773,0.38,1.398,20
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Peatland","MEC",0.209,-0.01,0.523,29
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Peatland","CCC",0.373,0.118,0.566,29
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RMSE",1.595,1.222,1.993,29
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Peatland","bias",-0.748,-1.278,-0.246,29
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RPD",1.012,0.828,1.225,29
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","Peatland","RPIQ",2.032,0.924,2.477,29
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Grassland","MEC",-0.025,-0.055,0.382,20
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Grassland","CCC",-0.137,-0.523,0.259,20
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RMSE",0.574,0.394,0.742,20
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Grassland","bias",0.138,-0.124,0.371,20
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RPD",0.779,0.601,0.909,20
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Grassland","RPIQ",0.858,0.461,1.251,20
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Peatland","MEC",0.004,-0.037,0.159,29
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Peatland","CCC",0.111,-0.039,0.253,29
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RMSE",1.706,1.364,2.057,29
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Peatland","bias",-0.649,-1.257,-0.096,29
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RPD",0.946,0.805,1.056,29
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","Peatland","RPIQ",1.899,0.898,2.148,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","MEC",0.066,-0.055,0.453,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","CCC",0.25,-0.064,0.577,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RMSE",0.873,0.567,1.119,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","bias",0.028,-0.35,0.402,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RPD",0.513,0.28,0.904,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.564,0.276,1.078,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","MEC",0.106,-0.035,0.478,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","CCC",0.262,0.019,0.453,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RMSE",1.756,1.377,2.17,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","bias",-0.881,-1.461,-0.327,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RPD",0.919,0.761,1.095,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","Peatland","RPIQ",1.845,0.837,2.208,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","MEC",-0.016,-0.055,0.381,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","CCC",-0.175,-0.566,0.283,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RMSE",0.646,0.417,0.877,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","bias",0.127,-0.177,0.391,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RPD",0.693,0.505,0.906,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.763,0.391,1.228,20
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","MEC",-0.014,-0.037,0.197,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","CCC",0.063,-0.078,0.217,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RMSE",1.731,1.319,2.14,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","bias",-0.705,-1.327,-0.149,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RPD",0.932,0.773,1.071,29
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.872,0.924,2.166,29
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Grassland","MEC",0.049,-0.055,0.527,20
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Grassland","CCC",0.277,-0.156,0.572,20
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RMSE",0.481,0.32,0.642,20
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Grassland","bias",-0.131,-0.342,0.075,20
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RPD",0.931,0.528,1.402,20
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Grassland","RPIQ",1.024,0.481,1.699,20
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Peatland","MEC",0.367,0.144,0.628,29
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Peatland","CCC",0.341,0.2,0.48,29
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RMSE",1.459,1.12,1.785,29
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Peatland","bias",-0.655,-1.168,-0.205,29
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RPD",1.106,0.921,1.261,29
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","Peatland","RPIQ",2.22,1.092,2.531,29
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Grassland","MEC",0.004,-0.055,0.414,20
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Grassland","CCC",-0.215,-0.588,0.256,20
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RMSE",0.645,0.403,0.885,20
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Grassland","bias",0.105,-0.203,0.37,20
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RPD",0.694,0.514,0.907,20
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Grassland","RPIQ",0.763,0.391,1.239,20
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Peatland","MEC",-0.02,-0.037,0.156,29
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Peatland","CCC",0.06,-0.087,0.216,29
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RMSE",1.724,1.337,2.118,29
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Peatland","bias",-0.654,-1.263,-0.093,29
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RPD",0.936,0.787,1.059,29
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","Peatland","RPIQ",1.879,0.918,2.164,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","MEC",-0.009,-0.055,0.316,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","CCC",0.187,-0.128,0.481,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RMSE",0.506,0.34,0.651,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","bias",-0.108,-0.332,0.113,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RPD",0.884,0.548,1.218,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Grassland","RPIQ",0.972,0.471,1.641,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","MEC",0.35,0.134,0.631,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","CCC",0.305,0.184,0.422,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RMSE",1.484,1.157,1.8,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","bias",-0.652,-1.177,-0.184,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RPD",1.088,0.914,1.222,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","Peatland","RPIQ",2.184,1.083,2.465,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","MEC",0.004,-0.055,0.414,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","CCC",-0.216,-0.588,0.255,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RMSE",0.646,0.404,0.886,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","bias",0.105,-0.204,0.371,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RPD",0.693,0.513,0.907,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Grassland","RPIQ",0.763,0.39,1.239,20
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","MEC",-0.02,-0.037,0.157,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","CCC",0.06,-0.086,0.216,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RMSE",1.724,1.337,2.118,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","bias",-0.655,-1.265,-0.095,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RPD",0.936,0.787,1.06,29
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","Peatland","RPIQ",1.879,0.919,2.164,29
+"pH (water)","SNV, no transfer","Cubist","Grassland","MEC",-0.002,-0.055,0.488,20
+"pH (water)","SNV, no transfer","Cubist","Grassland","CCC",0.169,-0.117,0.647,20
+"pH (water)","SNV, no transfer","Cubist","Grassland","RMSE",0.849,0.346,1.322,20
+"pH (water)","SNV, no transfer","Cubist","Grassland","bias",-0.267,-0.646,0.029,20
+"pH (water)","SNV, no transfer","Cubist","Grassland","RPD",0.527,0.25,1.372,20
+"pH (water)","SNV, no transfer","Cubist","Grassland","RPIQ",0.58,0.236,1.537,20
+"pH (water)","SNV, no transfer","Cubist","Peatland","MEC",0.402,0.072,0.724,29
+"pH (water)","SNV, no transfer","Cubist","Peatland","CCC",0.427,0.185,0.599,29
+"pH (water)","SNV, no transfer","Cubist","Peatland","RMSE",1.719,1.242,2.259,29
+"pH (water)","SNV, no transfer","Cubist","Peatland","bias",-1.224,-1.714,-0.814,29
+"pH (water)","SNV, no transfer","Cubist","Peatland","RPD",0.939,0.72,1.209,29
+"pH (water)","SNV, no transfer","Cubist","Peatland","RPIQ",1.885,0.896,2.396,29
+"pH (water)","SNV, no transfer","PLSR","Grassland","MEC",0.046,-0.055,0.352,20
+"pH (water)","SNV, no transfer","PLSR","Grassland","CCC",-0.232,-0.494,0.051,20
+"pH (water)","SNV, no transfer","PLSR","Grassland","RMSE",0.591,0.397,0.766,20
+"pH (water)","SNV, no transfer","PLSR","Grassland","bias",0.164,-0.097,0.405,20
+"pH (water)","SNV, no transfer","PLSR","Grassland","RPD",0.757,0.594,0.854,20
+"pH (water)","SNV, no transfer","PLSR","Grassland","RPIQ",0.833,0.45,1.219,20
+"pH (water)","SNV, no transfer","PLSR","Peatland","MEC",0.052,-0.037,0.427,29
+"pH (water)","SNV, no transfer","PLSR","Peatland","CCC",0.132,-0.058,0.298,29
+"pH (water)","SNV, no transfer","PLSR","Peatland","RMSE",1.616,1.21,2.043,29
+"pH (water)","SNV, no transfer","PLSR","Peatland","bias",-0.559,-1.165,-0.012,29
+"pH (water)","SNV, no transfer","PLSR","Peatland","RPD",0.999,0.807,1.156,29
+"pH (water)","SNV, no transfer","PLSR","Peatland","RPIQ",2.005,0.974,2.347,29

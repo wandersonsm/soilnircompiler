@@ -1,0 +1,7 @@
+"Rank","Index","Method","RMSE_baseline","RMSE_orig","RMSE_sg","RMSE_mean","Improvement_pct","Assessment"
+1,"Index 1","DS",0.0581,0.0168,0.0168,0.0168,71.1,"Good"
+2,"Index 5","Affine + PLS-DS",0.0581,0.0331,0.0323,0.0327,43.7,"Poor"
+3,"Index 4","Piecewise DS",0.0581,0.033,0.033,0.033,43.2,"Poor"
+4,"Index 6","RBR (novel)",0.0581,0.0331,0.0331,0.0331,43,"Poor"
+5,"Index 2","CF global",0.0581,0.039,0.039,0.039,33,"Poor"
+6,"Index 3","CF band-wise (LB)",0.0581,0.0606,0.0606,0.0606,-4.2,"Poor"

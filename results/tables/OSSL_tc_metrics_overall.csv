@@ -1,0 +1,6 @@
+"model","val_set","n_cal","n","MEC","CCC","RMSE","bias","RPD","RPIQ"
+"A: OSSL only","ASD full range",23925,49,0.864,0.856,9.598,-2.883,2.295,4.752
+"B: OSSL + local ASD","ASD full range",24129,49,0.943,0.947,5.361,-0.381,4.108,8.507
+"C: OSSL + local ASD","ASD NIR range",24129,49,0.877,0.891,9.282,5.363,2.373,4.914
+"C: OSSL + local ASD","NIRVascan into ASD | Index 1 (No pre-processing)",24129,49,0.739,0.829,11.213,1.971,1.964,4.067
+"C: OSSL + local ASD","NIRVascan into ASD | Index 5 (Savitzky-Golay)",24129,49,0.666,0.779,13.642,5.035,1.615,3.343

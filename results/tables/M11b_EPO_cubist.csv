@@ -1,0 +1,5 @@
+"property","method","n","MEC","CCC","RMSE","bias","RPD","RPIQ"
+"Total Carbon","EPO (k=2)",49,0.776,0.85,11.443,4.198,1.925,3.986
+"Total Nitrogen","EPO (k=2)",49,0.715,0.828,0.535,-0.03,1.894,3.029
+"pH (water)","EPO (k=2)",49,0.181,0.407,1.325,-0.431,0.955,1.154
+"Plant-available phosphorus","EPO (k=2)",49,0.082,0.193,2.702,-0.512,1.045,0.456

@@ -1,0 +1,3 @@
+ecosystem,n_profiles,n_samples,target_val,cal_profiles,val_profiles,cal_samples,val_samples
+Grassland,51,110,22,42,9,90,20
+Peatland,28,143,29,22,6,114,29

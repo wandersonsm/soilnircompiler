@@ -1,0 +1,865 @@
+"property","spectra","model","metric","estimate","lower","upper","n"
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","MEC",-0.016,-0.021,0.028,49
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","CCC",-0.063,-0.176,0.127,49
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","RMSE",3.719,2.36,5.007,49
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","bias",0.733,-0.293,1.758,49
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","RPD",0.759,0.4,0.993,49
+"Plant-available phosphorus","1st derivative, no transfer","Cubist","RPIQ",0.331,0.222,0.621,49
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","MEC",0.044,-0.021,0.278,49
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","CCC",0.147,-0.009,0.333,49
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","RMSE",2.751,1.643,3.826,49
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","bias",0.45,-0.371,1.142,49
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","RPD",1.026,0.738,1.148,49
+"Plant-available phosphorus","1st derivative, no transfer","PLSR","RPIQ",0.447,0.299,0.826,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","MEC",0.27,0.058,0.483,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","CCC",0.342,0.191,0.495,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","RMSE",2.406,1.233,3.363,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","bias",0.044,-0.664,0.643,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","RPD",1.174,0.939,1.282,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","Cubist","RPIQ",0.512,0.343,1.006,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","MEC",0.073,-0.02,0.355,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","CCC",0.215,0.022,0.462,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","RMSE",2.708,1.615,3.76,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","bias",0.345,-0.456,1.03,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","RPD",1.043,0.738,1.215,49
+"Plant-available phosphorus","ASD NIR (No pre-processing)","PLSR","RPIQ",0.455,0.301,0.842,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","MEC",0.205,0.048,0.465,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","CCC",0.274,0.142,0.486,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","RMSE",2.497,1.169,3.546,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","bias",-0.043,-0.784,0.58,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","RPD",1.131,0.976,1.279,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","Cubist","RPIQ",0.493,0.327,1.034,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","MEC",-0.009,-0.021,0.205,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","CCC",0.069,-0.119,0.334,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","RMSE",2.867,1.543,4.071,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","bias",0.169,-0.652,0.905,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","RPD",0.985,0.784,1.12,49
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)","PLSR","RPIQ",0.429,0.283,0.834,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","MEC",0.1,-0.011,0.359,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","CCC",0.203,0.059,0.476,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","RMSE",2.628,1.154,3.773,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","bias",-0.142,-0.92,0.513,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","RPD",1.074,0.939,1.219,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","Cubist","RPIQ",0.468,0.308,1.039,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","MEC",0.055,-0.021,0.345,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","CCC",0.201,-0.011,0.481,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","RMSE",2.748,1.578,3.873,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","bias",0.266,-0.548,0.976,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","RPD",1.027,0.744,1.217,49
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)","PLSR","RPIQ",0.448,0.294,0.855,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","MEC",0.168,0.002,0.39,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","CCC",0.255,0.091,0.453,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","RMSE",2.538,1.163,3.602,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","bias",-0.121,-0.89,0.508,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","RPD",1.112,0.944,1.211,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","Cubist","RPIQ",0.485,0.323,1.034,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","MEC",0.078,-0.017,0.339,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","CCC",0.227,0.041,0.469,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","RMSE",2.701,1.571,3.757,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","bias",0.306,-0.481,1.017,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","RPD",1.046,0.747,1.211,49
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)","PLSR","RPIQ",0.456,0.302,0.85,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","MEC",-0.008,-0.021,0.031,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","CCC",-0.102,-0.191,0.045,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","RMSE",4.592,3.126,5.956,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","bias",1.113,-0.125,2.395,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","RPD",0.615,0.294,0.883,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","Cubist","RPIQ",0.268,0.181,0.473,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","MEC",0.045,-0.021,0.318,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","CCC",0.185,-0.014,0.456,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","RMSE",2.763,1.588,3.884,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","bias",0.228,-0.587,0.938,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","RPD",1.022,0.759,1.196,49
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)","PLSR","RPIQ",0.445,0.293,0.854,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","MEC",0.058,-0.01,0.212,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","CCC",0.178,0.069,0.401,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","RMSE",2.737,1.238,3.882,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","bias",-0.454,-1.254,0.217,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","RPD",1.031,0.904,1.104,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","Cubist","RPIQ",0.45,0.298,0.965,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","MEC",-0.015,-0.021,0.188,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","CCC",0.05,-0.145,0.328,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","RMSE",2.923,1.579,4.147,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","bias",0.184,-0.663,0.938,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","RPD",0.966,0.764,1.101,49
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)","PLSR","RPIQ",0.421,0.277,0.812,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","MEC",-0.01,-0.021,0.03,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","CCC",-0.097,-0.183,0.049,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","RMSE",4.67,3.178,6.067,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","bias",1.153,-0.098,2.478,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","RPD",0.605,0.288,0.878,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","Cubist","RPIQ",0.264,0.179,0.47,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","MEC",-0.015,-0.021,0.19,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","CCC",0.05,-0.147,0.338,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","RMSE",2.919,1.518,4.166,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","bias",0.058,-0.792,0.811,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","RPD",0.967,0.792,1.109,49
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)","PLSR","RPIQ",0.422,0.276,0.831,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","MEC",0.137,0.011,0.324,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","CCC",0.248,0.122,0.451,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RMSE",2.59,1.157,3.67,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","bias",-0.325,-1.104,0.31,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RPD",1.09,0.953,1.176,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RPIQ",0.475,0.318,1.015,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","MEC",0.045,-0.021,0.321,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","CCC",0.186,-0.016,0.471,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RMSE",2.756,1.488,3.91,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","bias",0.048,-0.771,0.756,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RPD",1.025,0.798,1.211,49
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RPIQ",0.447,0.293,0.879,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","MEC",0.009,-0.021,0.227,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","CCC",0.07,-0.052,0.212,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","RMSE",5.207,4.592,5.793,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","bias",4.103,3.144,4.982,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","RPD",0.542,0.23,0.763,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","Cubist","RPIQ",0.236,0.165,0.395,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","MEC",-0.015,-0.021,0.187,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","CCC",0.047,-0.137,0.31,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","RMSE",2.909,1.587,4.121,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","bias",0.234,-0.617,0.984,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","RPD",0.971,0.76,1.097,49
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)","PLSR","RPIQ",0.423,0.279,0.813,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","MEC",0.084,-0.021,0.444,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","CCC",0.204,-0.026,0.464,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","RMSE",4.202,3.42,4.948,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","bias",2.798,1.88,3.675,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","RPD",0.672,0.301,0.938,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","Cubist","RPIQ",0.293,0.201,0.493,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","MEC",0.052,-0.021,0.306,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","CCC",0.183,0.01,0.419,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","RMSE",2.755,1.661,3.814,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","bias",0.419,-0.402,1.113,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","RPD",1.025,0.731,1.171,49
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)","PLSR","RPIQ",0.447,0.297,0.825,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","MEC",0.05,-0.021,0.305,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","CCC",0.147,0.002,0.381,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RMSE",2.699,1.303,3.83,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","bias",-0.023,-0.852,0.662,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RPD",1.046,0.902,1.178,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RPIQ",0.456,0.303,0.938,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","MEC",-0.015,-0.021,0.189,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","CCC",0.049,-0.138,0.315,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RMSE",2.907,1.572,4.123,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","bias",0.21,-0.64,0.963,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RPD",0.971,0.767,1.1,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RPIQ",0.423,0.279,0.818,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","MEC",0.123,0.017,0.32,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","CCC",0.202,0.102,0.393,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RMSE",2.599,1.238,3.699,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","bias",-0.027,-0.811,0.617,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RPD",1.086,0.945,1.169,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RPIQ",0.474,0.315,0.991,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","MEC",0.064,-0.019,0.312,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","CCC",0.199,0.03,0.426,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RMSE",2.725,1.638,3.769,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","bias",0.382,-0.428,1.07,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RPD",1.036,0.74,1.181,49
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RPIQ",0.452,0.301,0.833,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","MEC",-0.018,-0.021,0.121,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","CCC",0.05,-0.142,0.311,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","RMSE",3.2,2.068,4.317,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","bias",0.466,-0.435,1.3,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","RPD",0.882,0.535,1.041,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","Cubist","RPIQ",0.385,0.26,0.688,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","MEC",0.048,-0.021,0.315,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","CCC",0.18,-0.004,0.428,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","RMSE",2.764,1.658,3.831,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","bias",0.396,-0.419,1.1,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","RPD",1.021,0.731,1.178,49
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)","PLSR","RPIQ",0.445,0.294,0.829,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","MEC",0.145,0.021,0.332,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","CCC",0.271,0.145,0.447,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","RMSE",2.557,1.302,3.57,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","bias",0.007,-0.763,0.644,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","RPD",1.104,0.892,1.193,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","Cubist","RPIQ",0.481,0.322,0.955,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","MEC",0.048,-0.021,0.315,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","CCC",0.18,-0.004,0.428,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","RMSE",2.764,1.658,3.831,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","bias",0.396,-0.419,1.1,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","RPD",1.021,0.731,1.178,49
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)","PLSR","RPIQ",0.445,0.294,0.829,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","MEC",0.064,-0.019,0.287,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","CCC",0.152,0.021,0.393,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","RMSE",2.678,1.202,3.82,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","bias",-0.111,-0.914,0.565,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","RPD",1.054,0.926,1.163,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","Cubist","RPIQ",0.46,0.305,0.992,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","MEC",-0.015,-0.021,0.187,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","CCC",0.047,-0.139,0.314,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","RMSE",2.908,1.572,4.127,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","bias",0.207,-0.643,0.959,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","RPD",0.971,0.768,1.1,49
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)","PLSR","RPIQ",0.423,0.279,0.817,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","MEC",0.079,-0.012,0.316,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","CCC",0.167,0.045,0.381,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","RMSE",2.654,1.262,3.766,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","bias",-0.027,-0.835,0.643,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","RPD",1.064,0.926,1.175,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","Cubist","RPIQ",0.464,0.309,0.968,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","MEC",-0.015,-0.021,0.187,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","CCC",0.047,-0.139,0.314,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","RMSE",2.908,1.572,4.127,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","bias",0.207,-0.643,0.959,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","RPD",0.971,0.768,1.1,49
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)","PLSR","RPIQ",0.423,0.279,0.817,49
+"Plant-available phosphorus","SNV, no transfer","Cubist","MEC",-0.021,-0.021,0.072,49
+"Plant-available phosphorus","SNV, no transfer","Cubist","CCC",-0.01,-0.121,0.176,49
+"Plant-available phosphorus","SNV, no transfer","Cubist","RMSE",9.162,6.222,11.94,49
+"Plant-available phosphorus","SNV, no transfer","Cubist","bias",4.934,2.959,7.233,49
+"Plant-available phosphorus","SNV, no transfer","Cubist","RPD",0.308,0.13,0.518,49
+"Plant-available phosphorus","SNV, no transfer","Cubist","RPIQ",0.134,0.088,0.26,49
+"Plant-available phosphorus","SNV, no transfer","PLSR","MEC",0.229,-0.018,0.678,49
+"Plant-available phosphorus","SNV, no transfer","PLSR","CCC",0.383,0.026,0.694,49
+"Plant-available phosphorus","SNV, no transfer","PLSR","RMSE",2.429,1.33,3.418,49
+"Plant-available phosphorus","SNV, no transfer","PLSR","bias",-0.032,-0.775,0.573,49
+"Plant-available phosphorus","SNV, no transfer","PLSR","RPD",1.163,0.866,1.599,49
+"Plant-available phosphorus","SNV, no transfer","PLSR","RPIQ",0.507,0.34,0.916,49
+"Total Carbon","1st derivative, no transfer","Cubist","MEC",0.687,0.46,0.886,49
+"Total Carbon","1st derivative, no transfer","Cubist","CCC",0.789,0.614,0.913,49
+"Total Carbon","1st derivative, no transfer","Cubist","RMSE",13.63,8.063,18.931,49
+"Total Carbon","1st derivative, no transfer","Cubist","bias",5.598,2.443,9.281,49
+"Total Carbon","1st derivative, no transfer","Cubist","RPD",1.616,1.117,2.788,49
+"Total Carbon","1st derivative, no transfer","Cubist","RPIQ",3.346,1.88,5.687,49
+"Total Carbon","1st derivative, no transfer","PLSR","MEC",0.421,0.254,0.596,49
+"Total Carbon","1st derivative, no transfer","PLSR","CCC",0.615,0.453,0.729,49
+"Total Carbon","1st derivative, no transfer","PLSR","RMSE",17.017,13.808,20.32,49
+"Total Carbon","1st derivative, no transfer","PLSR","bias",3.596,-1.104,8.438,49
+"Total Carbon","1st derivative, no transfer","PLSR","RPD",1.294,1.051,1.548,49
+"Total Carbon","1st derivative, no transfer","PLSR","RPIQ",2.68,1.756,3.213,49
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","MEC",0.886,0.826,0.94,49
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","CCC",0.914,0.866,0.946,49
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","RMSE",7.74,5.54,9.592,49
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","bias",2.603,0.677,4.602,49
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","RPD",2.846,2.147,3.956,49
+"Total Carbon","ASD NIR (No pre-processing)","Cubist","RPIQ",5.893,3.484,8.116,49
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","MEC",0.727,0.609,0.832,49
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","CCC",0.812,0.723,0.875,49
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","RMSE",11.626,9.219,13.986,49
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","bias",2.653,-0.393,5.737,49
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","RPD",1.894,1.51,2.37,49
+"Total Carbon","ASD NIR (No pre-processing)","PLSR","RPIQ",3.923,2.469,4.88,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","MEC",0.88,0.811,0.939,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","CCC",0.91,0.857,0.947,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","RMSE",8.023,5.602,10.074,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","bias",2.916,0.994,4.991,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","RPD",2.745,2.042,3.962,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","Cubist","RPIQ",5.685,3.342,8.119,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","MEC",0.727,0.609,0.832,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","CCC",0.812,0.723,0.875,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","RMSE",11.626,9.219,13.985,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","bias",2.654,-0.393,5.737,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","RPD",1.895,1.51,2.37,49
+"Total Carbon","ASD NIR (Savitzky-Golay)","PLSR","RPIQ",3.923,2.469,4.88,49
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","MEC",0.709,0.547,0.847,49
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","CCC",0.802,0.699,0.876,49
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","RMSE",11.764,8.943,14.401,49
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","bias",-0.985,-4.054,2.379,49
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","RPD",1.872,1.497,2.399,49
+"Total Carbon","Index 1 – DS (No pre-processing)","Cubist","RPIQ",3.877,2.517,4.825,49
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","MEC",0.564,0.408,0.726,49
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","CCC",0.732,0.615,0.82,49
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","RMSE",14.415,11.579,17.153,49
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","bias",-0.394,-4.154,3.546,49
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","RPD",1.528,1.244,1.882,49
+"Total Carbon","Index 1 – DS (No pre-processing)","PLSR","RPIQ",3.164,2.041,3.834,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","MEC",0.662,0.524,0.797,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","CCC",0.787,0.691,0.864,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","RMSE",12.534,9.616,15.09,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","bias",-0.111,-3.501,3.49,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","RPD",1.757,1.454,2.195,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","Cubist","RPIQ",3.639,2.417,4.383,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","MEC",0.541,0.378,0.699,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","CCC",0.721,0.595,0.813,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","RMSE",14.947,11.911,17.847,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","bias",0.78,-3.18,4.924,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","RPD",1.474,1.196,1.815,49
+"Total Carbon","Index 1 – DS (Savitzky-Golay)","PLSR","RPIQ",3.051,1.971,3.742,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","MEC",0.701,0.535,0.849,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","CCC",0.763,0.634,0.861,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","RMSE",15.595,11.242,19.524,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","bias",8.982,5.616,12.382,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","RPD",1.412,1.081,1.962,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","Cubist","RPIQ",2.925,1.78,4.067,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","MEC",0.618,0.384,0.825,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","CCC",0.771,0.598,0.885,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","RMSE",13.746,9.229,18.608,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","bias",1.532,-2.046,5.532,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","RPD",1.602,1.146,2.375,49
+"Total Carbon","Index 2 – CF global (No pre-processing)","PLSR","RPIQ",3.318,1.924,4.865,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","MEC",0.7,0.543,0.84,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","CCC",0.757,0.629,0.858,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","RMSE",15.92,11.512,19.955,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","bias",9.404,5.874,12.925,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","RPD",1.384,1.062,1.951,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","Cubist","RPIQ",2.865,1.746,4.004,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","MEC",0.618,0.384,0.825,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","CCC",0.771,0.598,0.885,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","RMSE",13.745,9.227,18.61,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","bias",1.533,-2.044,5.527,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","RPD",1.602,1.146,2.376,49
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)","PLSR","RPIQ",3.318,1.924,4.866,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","MEC",0.621,0.387,0.83,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","CCC",0.741,0.58,0.857,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","RMSE",16.009,11.341,20.24,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","bias",6.934,2.822,10.98,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","RPD",1.376,1.048,1.931,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","Cubist","RPIQ",2.849,1.762,3.883,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","MEC",0.618,0.383,0.824,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","CCC",0.775,0.606,0.884,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","RMSE",13.967,9.414,18.862,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","bias",0.295,-3.333,4.381,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","RPD",1.577,1.125,2.312,49
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)","PLSR","RPIQ",3.266,1.898,4.76,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","MEC",0.615,0.384,0.819,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","CCC",0.738,0.582,0.857,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RMSE",16.079,11.163,20.418,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","bias",6.864,2.762,11.036,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RPD",1.37,1.038,1.953,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RPIQ",2.837,1.759,3.934,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","MEC",0.618,0.383,0.824,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","CCC",0.775,0.605,0.884,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RMSE",13.963,9.412,18.863,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","bias",0.308,-3.322,4.399,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RPD",1.577,1.125,2.315,49
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RPIQ",3.266,1.899,4.767,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","MEC",-0.021,-0.021,0.097,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","CCC",0,-0.142,0.15,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","RMSE",30.661,26.178,34.849,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","bias",18.571,11.861,25.349,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","RPD",0.718,0.579,0.854,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","Cubist","RPIQ",1.488,0.904,1.785,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","MEC",0.413,0.299,0.592,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","CCC",0.275,0.176,0.353,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","RMSE",30.853,26.803,34.608,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","bias",26.02,21.377,30.804,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","RPD",0.714,0.585,0.834,49
+"Total Carbon","Index 4 – PDS (No pre-processing)","PLSR","RPIQ",1.478,0.918,1.773,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","MEC",-0.003,-0.021,0.148,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","CCC",-0.091,-0.256,0.11,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","RMSE",29.946,24.471,35.216,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","bias",13.312,6.052,20.996,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","RPD",0.736,0.588,0.901,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","Cubist","RPIQ",1.523,0.931,1.885,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","MEC",0.414,0.299,0.592,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","CCC",0.275,0.176,0.353,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","RMSE",30.851,26.807,34.606,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","bias",26.02,21.372,30.776,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","RPD",0.714,0.586,0.834,49
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)","PLSR","RPIQ",1.478,0.918,1.773,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","MEC",0.624,0.472,0.771,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","CCC",0.752,0.64,0.837,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RMSE",15.09,12.108,17.865,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","bias",5.832,1.837,9.662,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RPD",1.46,1.169,1.853,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RPIQ",3.023,1.892,3.814,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","MEC",0.562,0.397,0.723,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","CCC",0.719,0.578,0.819,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RMSE",14.622,11.444,17.84,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","bias",2.832,-1,6.746,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RPD",1.506,1.193,1.905,49
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RPIQ",3.119,1.93,3.903,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","MEC",0.618,0.467,0.768,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","CCC",0.767,0.661,0.847,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RMSE",13.966,11.077,16.68,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","bias",2.819,-0.912,6.476,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RPD",1.577,1.305,1.962,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RPIQ",3.266,2.166,3.994,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","MEC",0.617,0.446,0.774,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","CCC",0.744,0.609,0.839,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RMSE",13.779,10.53,16.959,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","bias",3.415,-0.228,7.123,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RPD",1.598,1.263,2.043,49
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RPIQ",3.31,2.069,4.202,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","MEC",0.634,0.438,0.811,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","CCC",0.729,0.577,0.843,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","RMSE",16.284,11.78,20.653,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","bias",8.646,4.988,12.504,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","RPD",1.353,1.023,1.892,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","Cubist","RPIQ",2.801,1.681,3.895,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","MEC",0.62,0.385,0.824,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","CCC",0.746,0.565,0.867,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","RMSE",14.141,9.709,18.97,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","bias",4.63,1.193,8.516,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","RPD",1.558,1.117,2.272,49
+"Total Carbon","Index 6 – RBR (No pre-processing)","PLSR","RPIQ",3.225,1.864,4.696,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","MEC",0.699,0.549,0.839,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","CCC",0.784,0.666,0.877,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","RMSE",14.084,10.118,17.651,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","bias",6.852,3.515,10.143,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","RPD",1.564,1.203,2.205,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","Cubist","RPIQ",3.238,1.973,4.444,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","MEC",0.619,0.385,0.824,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","CCC",0.746,0.565,0.867,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","RMSE",14.137,9.704,18.967,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","bias",4.614,1.182,8.501,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","RPD",1.558,1.117,2.273,49
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)","PLSR","RPIQ",3.226,1.864,4.698,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","MEC",0.819,0.705,0.91,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","CCC",0.876,0.793,0.927,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","RMSE",9.487,6.768,12.358,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","bias",2.321,-0.047,4.979,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","RPD",2.322,1.733,3.248,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","Cubist","RPIQ",4.807,2.876,6.609,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","MEC",0.633,0.437,0.799,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","CCC",0.759,0.606,0.857,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","RMSE",13.685,10.081,17.588,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","bias",3.954,0.393,7.75,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","RPD",1.609,1.213,2.177,49
+"Total Carbon","NIRVascan NIR (No pre-processing)","PLSR","RPIQ",3.333,2.011,4.48,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","MEC",0.815,0.704,0.904,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","CCC",0.873,0.794,0.924,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","RMSE",9.561,6.962,12.314,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","bias",2.229,-0.21,4.912,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","RPD",2.304,1.737,3.161,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","Cubist","RPIQ",4.771,2.899,6.443,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","MEC",0.633,0.437,0.801,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","CCC",0.759,0.605,0.857,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","RMSE",13.689,10.063,17.619,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","bias",3.968,0.417,7.766,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","RPD",1.609,1.21,2.177,49
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)","PLSR","RPIQ",3.332,2.006,4.5,49
+"Total Carbon","SNV, no transfer","Cubist","MEC",0.561,0.331,0.775,49
+"Total Carbon","SNV, no transfer","Cubist","CCC",0.663,0.479,0.81,49
+"Total Carbon","SNV, no transfer","Cubist","RMSE",17.797,12.9,22.872,49
+"Total Carbon","SNV, no transfer","Cubist","bias",9.967,5.922,14.367,49
+"Total Carbon","SNV, no transfer","Cubist","RPD",1.238,0.927,1.749,49
+"Total Carbon","SNV, no transfer","Cubist","RPIQ",2.563,1.537,3.598,49
+"Total Carbon","SNV, no transfer","PLSR","MEC",0.295,0.064,0.568,49
+"Total Carbon","SNV, no transfer","PLSR","CCC",0.53,0.27,0.716,49
+"Total Carbon","SNV, no transfer","PLSR","RMSE",18.832,14.069,24.628,49
+"Total Carbon","SNV, no transfer","PLSR","bias",1.004,-4.039,6.612,49
+"Total Carbon","SNV, no transfer","PLSR","RPD",1.17,0.875,1.518,49
+"Total Carbon","SNV, no transfer","PLSR","RPIQ",2.422,1.463,3.158,49
+"Total Nitrogen","1st derivative, no transfer","Cubist","MEC",0.556,0.328,0.784,49
+"Total Nitrogen","1st derivative, no transfer","Cubist","CCC",0.712,0.523,0.854,49
+"Total Nitrogen","1st derivative, no transfer","Cubist","RMSE",0.693,0.473,0.9,49
+"Total Nitrogen","1st derivative, no transfer","Cubist","bias",0.186,0.014,0.383,49
+"Total Nitrogen","1st derivative, no transfer","Cubist","RPD",1.463,1.069,2.145,49
+"Total Nitrogen","1st derivative, no transfer","Cubist","RPIQ",2.339,1.508,3.914,49
+"Total Nitrogen","1st derivative, no transfer","PLSR","MEC",0.116,-0.006,0.344,49
+"Total Nitrogen","1st derivative, no transfer","PLSR","CCC",0.289,0.091,0.475,49
+"Total Nitrogen","1st derivative, no transfer","PLSR","RMSE",1.025,0.847,1.203,49
+"Total Nitrogen","1st derivative, no transfer","PLSR","bias",0.358,0.107,0.628,49
+"Total Nitrogen","1st derivative, no transfer","PLSR","RPD",0.988,0.792,1.201,49
+"Total Nitrogen","1st derivative, no transfer","PLSR","RPIQ",1.58,1.101,2.418,49
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","MEC",0.894,0.835,0.943,49
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","CCC",0.911,0.87,0.94,49
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","RMSE",0.348,0.264,0.419,49
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","bias",0.068,-0.027,0.163,49
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","RPD",2.914,2.272,3.783,49
+"Total Nitrogen","ASD NIR (No pre-processing)","Cubist","RPIQ",4.66,3.167,6.956,49
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","MEC",0.596,0.472,0.729,49
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","CCC",0.744,0.653,0.812,49
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","RMSE",0.634,0.517,0.741,49
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","bias",0.057,-0.121,0.226,49
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","RPD",1.598,1.305,1.9,49
+"Total Nitrogen","ASD NIR (No pre-processing)","PLSR","RPIQ",2.556,1.811,3.701,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","MEC",0.885,0.821,0.939,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","CCC",0.905,0.859,0.937,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","RMSE",0.362,0.276,0.439,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","bias",0.081,-0.016,0.182,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","RPD",2.802,2.187,3.651,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","Cubist","RPIQ",4.481,3.02,6.768,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","MEC",0.596,0.472,0.729,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","CCC",0.744,0.653,0.812,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","RMSE",0.634,0.517,0.741,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","bias",0.057,-0.121,0.226,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","RPD",1.598,1.305,1.9,49
+"Total Nitrogen","ASD NIR (Savitzky-Golay)","PLSR","RPIQ",2.556,1.811,3.701,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","MEC",0.641,0.456,0.805,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","CCC",0.769,0.647,0.856,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","RMSE",0.595,0.452,0.737,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","bias",-0.029,-0.185,0.137,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","RPD",1.702,1.343,2.205,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","Cubist","RPIQ",2.722,1.906,3.998,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","MEC",0.506,0.375,0.648,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","CCC",0.696,0.598,0.772,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","RMSE",0.719,0.599,0.829,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","bias",-0.074,-0.266,0.119,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","RPD",1.409,1.167,1.653,49
+"Total Nitrogen","Index 1 – DS (No pre-processing)","PLSR","RPIQ",2.253,1.603,3.243,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","MEC",0.622,0.427,0.799,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","CCC",0.76,0.623,0.857,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","RMSE",0.61,0.448,0.766,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","bias",-0.018,-0.178,0.156,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","RPD",1.66,1.306,2.184,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","Cubist","RPIQ",2.655,1.84,3.985,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","MEC",0.516,0.366,0.669,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","CCC",0.703,0.586,0.791,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","RMSE",0.705,0.573,0.831,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","bias",0.001,-0.194,0.195,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","RPD",1.437,1.165,1.725,49
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)","PLSR","RPIQ",2.299,1.613,3.333,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","MEC",0.548,0.377,0.706,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","CCC",0.71,0.584,0.799,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","RMSE",0.721,0.607,0.826,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","bias",0.217,0.03,0.407,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","RPD",1.406,1.156,1.708,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","Cubist","RPIQ",2.248,1.635,3.331,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","MEC",0.576,0.435,0.715,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","CCC",0.741,0.631,0.818,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","RMSE",0.656,0.528,0.785,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","bias",0.043,-0.134,0.217,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","RPD",1.543,1.24,1.872,49
+"Total Nitrogen","Index 2 – CF global (No pre-processing)","PLSR","RPIQ",2.468,1.716,3.658,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","MEC",0.438,0.24,0.638,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","CCC",0.65,0.476,0.773,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","RMSE",0.789,0.627,0.947,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","bias",0.106,-0.106,0.315,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","RPD",1.284,1.042,1.607,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","Cubist","RPIQ",2.053,1.487,3.012,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","MEC",0.576,0.435,0.715,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","CCC",0.741,0.631,0.818,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","RMSE",0.656,0.528,0.785,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","bias",0.042,-0.135,0.217,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","RPD",1.543,1.24,1.873,49
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)","PLSR","RPIQ",2.468,1.716,3.658,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","MEC",0.547,0.38,0.71,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","CCC",0.719,0.59,0.809,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","RMSE",0.698,0.579,0.813,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","bias",0.136,-0.049,0.325,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","RPD",1.451,1.2,1.766,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","Cubist","RPIQ",2.32,1.72,3.384,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","MEC",0.575,0.434,0.715,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","CCC",0.745,0.643,0.817,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","RMSE",0.666,0.536,0.79,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","bias",-0.045,-0.225,0.134,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","RPD",1.521,1.222,1.839,49
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)","PLSR","RPIQ",2.432,1.699,3.592,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","MEC",0.475,0.289,0.664,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","CCC",0.676,0.511,0.79,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RMSE",0.74,0.585,0.891,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","bias",0.029,-0.17,0.224,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RPD",1.37,1.134,1.695,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RPIQ",2.19,1.609,3.164,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","MEC",0.575,0.434,0.715,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","CCC",0.745,0.643,0.817,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RMSE",0.666,0.536,0.79,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","bias",-0.044,-0.224,0.134,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RPD",1.521,1.222,1.839,49
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RPIQ",2.432,1.7,3.592,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","MEC",0.302,0.135,0.475,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","CCC",0.266,0.148,0.39,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","RMSE",1.629,1.409,1.849,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","bias",1.37,1.129,1.628,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","RPD",0.622,0.488,0.759,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","Cubist","RPIQ",0.994,0.693,1.551,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","MEC",0.507,0.358,0.666,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","CCC",0.472,0.345,0.585,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","RMSE",0.968,0.825,1.114,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","bias",0.66,0.473,0.853,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","RPD",1.047,0.826,1.279,49
+"Total Nitrogen","Index 4 – PDS (No pre-processing)","PLSR","RPIQ",1.674,1.162,2.597,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","MEC",0.28,0.107,0.484,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","CCC",0.335,0.184,0.475,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","RMSE",1.347,1.129,1.544,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","bias",1.005,0.758,1.255,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","RPD",0.752,0.591,0.928,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","Cubist","RPIQ",1.202,0.839,1.865,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","MEC",0.507,0.358,0.666,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","CCC",0.472,0.345,0.585,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","RMSE",0.968,0.825,1.114,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","bias",0.66,0.474,0.853,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","RPD",1.047,0.826,1.279,49
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)","PLSR","RPIQ",1.674,1.162,2.598,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","MEC",0.759,0.644,0.857,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","CCC",0.844,0.76,0.901,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RMSE",0.525,0.406,0.637,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","bias",0.171,0.04,0.308,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RPD",1.93,1.486,2.555,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RPIQ",3.087,2.133,4.839,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","MEC",0.57,0.433,0.711,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","CCC",0.72,0.605,0.804,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RMSE",0.661,0.535,0.788,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","bias",0.11,-0.068,0.288,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RPD",1.533,1.237,1.843,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RPIQ",2.452,1.715,3.591,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","MEC",0.746,0.615,0.855,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","CCC",0.836,0.747,0.898,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RMSE",0.511,0.39,0.631,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","bias",0.103,-0.028,0.25,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RPD",1.983,1.524,2.601,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RPIQ",3.172,2.16,4.825,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","MEC",0.571,0.443,0.704,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","CCC",0.721,0.613,0.8,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RMSE",0.658,0.54,0.776,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","bias",0.1,-0.078,0.276,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RPD",1.54,1.254,1.827,49
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RPIQ",2.462,1.732,3.574,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","MEC",0.567,0.39,0.726,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","CCC",0.728,0.594,0.817,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","RMSE",0.684,0.566,0.797,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","bias",0.159,-0.023,0.344,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","RPD",1.482,1.22,1.819,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","Cubist","RPIQ",2.37,1.717,3.508,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","MEC",0.575,0.435,0.714,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","CCC",0.723,0.605,0.807,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","RMSE",0.657,0.529,0.782,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","bias",0.113,-0.064,0.288,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","RPD",1.541,1.241,1.861,49
+"Total Nitrogen","Index 6 – RBR (No pre-processing)","PLSR","RPIQ",2.465,1.718,3.616,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","MEC",0.489,0.293,0.678,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","CCC",0.682,0.522,0.787,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","RMSE",0.749,0.612,0.888,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","bias",0.143,-0.058,0.345,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","RPD",1.352,1.107,1.665,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","Cubist","RPIQ",2.161,1.563,3.196,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","MEC",0.575,0.434,0.714,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","CCC",0.723,0.605,0.807,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","RMSE",0.657,0.529,0.782,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","bias",0.113,-0.064,0.288,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","RPD",1.542,1.242,1.862,49
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)","PLSR","RPIQ",2.466,1.718,3.616,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","MEC",0.724,0.575,0.854,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","CCC",0.815,0.703,0.89,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","RMSE",0.536,0.391,0.687,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","bias",0.122,-0.011,0.275,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","RPD",1.889,1.418,2.561,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","Cubist","RPIQ",3.021,2.012,4.791,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","MEC",0.574,0.43,0.718,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","CCC",0.725,0.605,0.811,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","RMSE",0.661,0.529,0.793,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","bias",0.123,-0.053,0.299,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","RPD",1.533,1.223,1.874,49
+"Total Nitrogen","NIRVascan NIR (No pre-processing)","PLSR","RPIQ",2.452,1.698,3.649,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","MEC",0.727,0.563,0.86,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","CCC",0.817,0.699,0.894,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","RMSE",0.532,0.381,0.692,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","bias",0.114,-0.02,0.261,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","RPD",1.905,1.418,2.627,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","Cubist","RPIQ",3.047,2.022,4.848,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","MEC",0.574,0.43,0.718,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","CCC",0.726,0.605,0.811,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","RMSE",0.661,0.529,0.793,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","bias",0.123,-0.053,0.299,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","RPD",1.533,1.223,1.874,49
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)","PLSR","RPIQ",2.452,1.698,3.649,49
+"Total Nitrogen","SNV, no transfer","Cubist","MEC",0.204,0.014,0.458,49
+"Total Nitrogen","SNV, no transfer","Cubist","CCC",0.4,0.156,0.601,49
+"Total Nitrogen","SNV, no transfer","Cubist","RMSE",1.16,0.917,1.405,49
+"Total Nitrogen","SNV, no transfer","Cubist","bias",0.549,0.258,0.836,49
+"Total Nitrogen","SNV, no transfer","Cubist","RPD",0.873,0.672,1.127,49
+"Total Nitrogen","SNV, no transfer","Cubist","RPIQ",1.396,0.949,2.163,49
+"Total Nitrogen","SNV, no transfer","PLSR","MEC",0.016,-0.021,0.129,49
+"Total Nitrogen","SNV, no transfer","PLSR","CCC",0.174,-0.069,0.332,49
+"Total Nitrogen","SNV, no transfer","PLSR","RMSE",1.572,1.152,2.056,49
+"Total Nitrogen","SNV, no transfer","PLSR","bias",-0.213,-0.65,0.207,49
+"Total Nitrogen","SNV, no transfer","PLSR","RPD",0.644,0.476,0.889,49
+"Total Nitrogen","SNV, no transfer","PLSR","RPIQ",1.031,0.686,1.673,49
+"pH (water)","1st derivative, no transfer","Cubist","MEC",0.082,-0.013,0.262,49
+"pH (water)","1st derivative, no transfer","Cubist","CCC",0.237,0.06,0.386,49
+"pH (water)","1st derivative, no transfer","Cubist","RMSE",1.361,1.077,1.632,49
+"pH (water)","1st derivative, no transfer","Cubist","bias",-0.568,-0.935,-0.199,49
+"pH (water)","1st derivative, no transfer","Cubist","RPD",0.93,0.79,1.077,49
+"pH (water)","1st derivative, no transfer","Cubist","RPIQ",1.124,0.583,2.011,49
+"pH (water)","1st derivative, no transfer","PLSR","MEC",0.054,-0.021,0.242,49
+"pH (water)","1st derivative, no transfer","PLSR","CCC",0.227,-0.022,0.432,49
+"pH (water)","1st derivative, no transfer","PLSR","RMSE",1.299,1,1.622,49
+"pH (water)","1st derivative, no transfer","PLSR","bias",-0.26,-0.637,0.076,49
+"pH (water)","1st derivative, no transfer","PLSR","RPD",0.975,0.811,1.137,49
+"pH (water)","1st derivative, no transfer","PLSR","RPIQ",1.178,0.636,2.089,49
+"pH (water)","ASD NIR (No pre-processing)","Cubist","MEC",0.225,0.067,0.421,49
+"pH (water)","ASD NIR (No pre-processing)","Cubist","CCC",0.324,0.169,0.493,49
+"pH (water)","ASD NIR (No pre-processing)","Cubist","RMSE",1.158,0.874,1.417,49
+"pH (water)","ASD NIR (No pre-processing)","Cubist","bias",-0.378,-0.7,-0.077,49
+"pH (water)","ASD NIR (No pre-processing)","Cubist","RPD",1.093,0.94,1.262,49
+"pH (water)","ASD NIR (No pre-processing)","Cubist","RPIQ",1.322,0.723,2.283,49
+"pH (water)","ASD NIR (No pre-processing)","PLSR","MEC",-0.016,-0.021,0.071,49
+"pH (water)","ASD NIR (No pre-processing)","PLSR","CCC",0.052,-0.124,0.232,49
+"pH (water)","ASD NIR (No pre-processing)","PLSR","RMSE",1.371,1.068,1.651,49
+"pH (water)","ASD NIR (No pre-processing)","PLSR","bias",-0.304,-0.696,0.066,49
+"pH (water)","ASD NIR (No pre-processing)","PLSR","RPD",0.923,0.816,1.014,49
+"pH (water)","ASD NIR (No pre-processing)","PLSR","RPIQ",1.116,0.604,1.95,49
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","MEC",0.282,0.127,0.447,49
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","CCC",0.367,0.224,0.509,49
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","RMSE",1.128,0.853,1.373,49
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","bias",-0.391,-0.704,-0.092,49
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","RPD",1.122,0.972,1.272,49
+"pH (water)","ASD NIR (Savitzky-Golay)","Cubist","RPIQ",1.357,0.742,2.324,49
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","MEC",-0.015,-0.021,0.071,49
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","CCC",0.058,-0.121,0.238,49
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","RMSE",1.382,1.076,1.663,49
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","bias",-0.33,-0.726,0.043,49
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","RPD",0.916,0.807,1.01,49
+"pH (water)","ASD NIR (Savitzky-Golay)","PLSR","RPIQ",1.107,0.601,1.939,49
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","MEC",0.038,-0.021,0.233,49
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","CCC",0.167,-0.026,0.373,49
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","RMSE",1.259,0.962,1.531,49
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","bias",-0.229,-0.6,0.097,49
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","RPD",1.006,0.867,1.149,49
+"pH (water)","Index 1 – DS (No pre-processing)","Cubist","RPIQ",1.215,0.671,2.099,49
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","MEC",-0.019,-0.021,0.055,49
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","CCC",0.03,-0.105,0.186,49
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","RMSE",1.338,1.041,1.603,49
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","bias",-0.271,-0.655,0.087,49
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","RPD",0.946,0.842,1.027,49
+"pH (water)","Index 1 – DS (No pre-processing)","PLSR","RPIQ",1.144,0.618,1.956,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","MEC",0.039,-0.021,0.199,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","CCC",0.164,-0.002,0.332,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","RMSE",1.272,0.991,1.511,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","bias",-0.296,-0.66,0.039,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","RPD",0.995,0.896,1.095,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","Cubist","RPIQ",1.203,0.665,2.085,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","MEC",-0.019,-0.021,0.043,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","CCC",0.032,-0.093,0.175,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","RMSE",1.352,1.066,1.614,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","bias",-0.303,-0.688,0.065,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","RPD",0.936,0.836,1.012,49
+"pH (water)","Index 1 – DS (Savitzky-Golay)","PLSR","RPIQ",1.132,0.611,1.938,49
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","MEC",0.179,0.028,0.374,49
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","CCC",0.425,0.201,0.595,49
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","RMSE",1.262,1.026,1.518,49
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","bias",-0.193,-0.54,0.161,49
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","RPD",1.003,0.824,1.193,49
+"pH (water)","Index 2 – CF global (No pre-processing)","Cubist","RPIQ",1.212,0.651,2.29,49
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","MEC",-0.009,-0.021,0.088,49
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","CCC",0.086,-0.107,0.273,49
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","RMSE",1.363,1.075,1.631,49
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","bias",-0.234,-0.623,0.143,49
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","RPD",0.928,0.823,1.026,49
+"pH (water)","Index 2 – CF global (No pre-processing)","PLSR","RPIQ",1.122,0.597,1.966,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","MEC",0.1,-0.001,0.256,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","CCC",0.337,0.133,0.502,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","RMSE",1.492,1.27,1.724,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","bias",-0.062,-0.462,0.358,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","RPD",0.848,0.682,1.011,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","Cubist","RPIQ",1.025,0.528,1.963,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","MEC",-0.009,-0.021,0.088,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","CCC",0.086,-0.107,0.273,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","RMSE",1.363,1.075,1.631,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","bias",-0.233,-0.622,0.143,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","RPD",0.929,0.823,1.027,49
+"pH (water)","Index 2 – CF global (Savitzky-Golay)","PLSR","RPIQ",1.123,0.597,1.967,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","MEC",0.193,0.042,0.37,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","CCC",0.412,0.216,0.555,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","RMSE",1.391,1.126,1.668,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","bias",-0.525,-0.88,-0.159,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","RPD",0.91,0.76,1.064,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","Cubist","RPIQ",1.1,0.599,2.006,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","MEC",-0.009,-0.021,0.088,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","CCC",0.089,-0.11,0.277,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","RMSE",1.379,1.086,1.653,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","bias",-0.244,-0.637,0.136,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","RPD",0.918,0.81,1.02,49
+"pH (water)","Index 3 – CF band-wise (No pre-processing)","PLSR","RPIQ",1.109,0.589,1.949,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","MEC",0.166,0.033,0.337,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","CCC",0.418,0.219,0.57,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RMSE",1.295,1.098,1.498,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","bias",-0.052,-0.404,0.332,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RPD",0.978,0.806,1.139,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","Cubist","RPIQ",1.182,0.619,2.243,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","MEC",-0.02,-0.021,0.09,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","CCC",0.03,-0.169,0.256,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RMSE",1.401,1.076,1.711,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","bias",-0.248,-0.665,0.125,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RPD",0.904,0.779,1.027,49
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)","PLSR","RPIQ",1.092,0.579,1.911,49
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","MEC",-0.02,-0.021,0.036,49
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","CCC",-0.011,-0.088,0.066,49
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","RMSE",2.166,1.765,2.523,49
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","bias",-1.611,-2.026,-1.225,49
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","RPD",0.584,0.501,0.668,49
+"pH (water)","Index 4 – PDS (No pre-processing)","Cubist","RPIQ",0.706,0.359,1.274,49
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","MEC",-0.02,-0.021,0.067,49
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","CCC",0.017,-0.105,0.159,49
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","RMSE",1.439,1.097,1.748,49
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","bias",-0.581,-0.962,-0.217,49
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","RPD",0.879,0.761,0.989,49
+"pH (water)","Index 4 – PDS (No pre-processing)","PLSR","RPIQ",1.063,0.568,1.856,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","MEC",0.003,-0.021,0.171,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","CCC",-0.061,-0.171,0.053,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","RMSE",2.465,2.008,2.912,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","bias",-1.826,-2.304,-1.361,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","RPD",0.514,0.428,0.6,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","Cubist","RPIQ",0.621,0.31,1.166,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","MEC",-0.02,-0.021,0.068,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","CCC",0.017,-0.105,0.157,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","RMSE",1.437,1.097,1.747,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","bias",-0.579,-0.958,-0.214,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","RPD",0.881,0.762,0.99,49
+"pH (water)","Index 4 – PDS (Savitzky-Golay)","PLSR","RPIQ",1.065,0.569,1.858,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","MEC",0.049,-0.019,0.205,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","CCC",0.15,0.016,0.289,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RMSE",1.364,1.06,1.631,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","bias",-0.607,-0.957,-0.264,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RPD",0.928,0.792,1.059,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","Cubist","RPIQ",1.122,0.608,1.937,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","MEC",0.054,-0.018,0.206,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","CCC",0.111,0.019,0.204,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RMSE",1.236,0.992,1.453,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","bias",-0.267,-0.614,0.063,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RPD",1.024,0.923,1.091,49
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)","PLSR","RPIQ",1.238,0.684,2.114,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","MEC",0.001,-0.021,0.094,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","CCC",0.09,-0.031,0.21,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RMSE",1.344,1.08,1.586,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","bias",-0.418,-0.78,-0.052,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RPD",0.942,0.837,1.033,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","Cubist","RPIQ",1.139,0.612,1.992,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","MEC",-0.021,-0.021,0.057,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","CCC",0.001,-0.12,0.123,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RMSE",1.358,1.097,1.599,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","bias",-0.253,-0.633,0.125,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RPD",0.932,0.843,0.994,49
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)","PLSR","RPIQ",1.126,0.61,1.954,49
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","MEC",0.165,0.013,0.381,49
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","CCC",0.376,0.155,0.554,49
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","RMSE",1.293,1.01,1.57,49
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","bias",-0.447,-0.78,-0.105,49
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","RPD",0.979,0.824,1.164,49
+"pH (water)","Index 6 – RBR (No pre-processing)","Cubist","RPIQ",1.184,0.635,2.158,49
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","MEC",-0.008,-0.021,0.088,49
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","CCC",0.08,-0.095,0.255,49
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","RMSE",1.363,1.062,1.642,49
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","bias",-0.328,-0.714,0.041,49
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","RPD",0.929,0.819,1.031,49
+"pH (water)","Index 6 – RBR (No pre-processing)","PLSR","RPIQ",1.122,0.599,1.946,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","MEC",0.063,-0.018,0.25,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","CCC",0.252,0.044,0.436,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","RMSE",1.461,1.175,1.747,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","bias",-0.51,-0.888,-0.118,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","RPD",0.866,0.734,1.011,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","Cubist","RPIQ",1.047,0.549,1.909,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","MEC",-0.02,-0.021,0.089,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","CCC",0.026,-0.145,0.237,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","RMSE",1.394,1.055,1.71,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","bias",-0.366,-0.765,0,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","RPD",0.908,0.785,1.036,49
+"pH (water)","Index 6 – RBR (Savitzky-Golay)","PLSR","RPIQ",1.098,0.585,1.896,49
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","MEC",0.253,0.094,0.43,49
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","CCC",0.334,0.192,0.468,49
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","RMSE",1.164,0.89,1.41,49
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","bias",-0.441,-0.746,-0.141,49
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","RPD",1.088,0.95,1.222,49
+"pH (water)","NIRVascan NIR (No pre-processing)","Cubist","RPIQ",1.315,0.7,2.272,49
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","MEC",-0.02,-0.021,0.087,49
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","CCC",0.023,-0.142,0.223,49
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","RMSE",1.389,1.062,1.698,49
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","bias",-0.344,-0.739,0.024,49
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","RPD",0.911,0.793,1.028,49
+"pH (water)","NIRVascan NIR (No pre-processing)","PLSR","RPIQ",1.101,0.587,1.911,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","MEC",0.211,0.072,0.374,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","CCC",0.293,0.168,0.418,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","RMSE",1.186,0.913,1.434,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","bias",-0.43,-0.744,-0.118,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","RPD",1.067,0.939,1.187,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","Cubist","RPIQ",1.29,0.691,2.221,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","MEC",-0.02,-0.021,0.087,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","CCC",0.023,-0.142,0.223,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","RMSE",1.389,1.062,1.698,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","bias",-0.345,-0.74,0.024,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","RPD",0.911,0.793,1.028,49
+"pH (water)","NIRVascan NIR (Savitzky-Golay)","PLSR","RPIQ",1.101,0.587,1.911,49
+"pH (water)","SNV, no transfer","Cubist","MEC",0.245,0.036,0.499,49
+"pH (water)","SNV, no transfer","Cubist","CCC",0.396,0.17,0.586,49
+"pH (water)","SNV, no transfer","Cubist","RMSE",1.429,1.035,1.828,49
+"pH (water)","SNV, no transfer","Cubist","bias",-0.833,-1.183,-0.517,49
+"pH (water)","SNV, no transfer","Cubist","RPD",0.886,0.7,1.148,49
+"pH (water)","SNV, no transfer","Cubist","RPIQ",1.071,0.574,2.005,49
+"pH (water)","SNV, no transfer","PLSR","MEC",0.002,-0.021,0.189,49
+"pH (water)","SNV, no transfer","PLSR","CCC",0.095,-0.106,0.297,49
+"pH (water)","SNV, no transfer","PLSR","RMSE",1.299,0.99,1.608,49
+"pH (water)","SNV, no transfer","PLSR","bias",-0.264,-0.635,0.079,49
+"pH (water)","SNV, no transfer","PLSR","RPD",0.974,0.826,1.116,49
+"pH (water)","SNV, no transfer","PLSR","RPIQ",1.177,0.634,2.057,49

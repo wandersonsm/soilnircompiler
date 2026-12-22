@@ -1,0 +1,11 @@
+"model","val_set","ecosystem","n","MEC","CCC","RMSE","bias","RPD","RPIQ","mean_obs","MAE"
+"A: OSSL only","ASD full range","Grassland",20,0.517,0.382,3.047,2.465,0.531,0.86,1.876,2.465
+"A: OSSL only","ASD full range","Peatland",29,0.668,0.682,12.217,-6.571,1.474,1.915,36.455,9.832
+"B: OSSL + local ASD","ASD full range","Grassland",20,0.556,0.52,2.504,1.232,0.646,1.046,1.876,1.461
+"B: OSSL + local ASD","ASD full range","Peatland",29,0.864,0.889,6.652,-1.493,2.708,3.516,36.455,5.165
+"C: OSSL + local ASD","ASD NIR range","Grassland",20,0.369,0.177,8.105,4.851,0.2,0.323,1.876,4.851
+"C: OSSL + local ASD","ASD NIR range","Peatland",29,0.787,0.788,10.013,5.717,1.799,2.336,36.455,7.81
+"C: OSSL + local ASD","NIRVascan into ASD | Index 1 (No pre-processing)","Grassland",20,0.293,0.143,9.283,5.472,0.174,0.282,1.876,5.619
+"C: OSSL + local ASD","NIRVascan into ASD | Index 1 (No pre-processing)","Peatland",29,0.497,0.671,12.37,-0.444,1.456,1.891,36.455,9.762
+"C: OSSL + local ASD","NIRVascan into ASD | Index 5 (Savitzky-Golay)","Grassland",20,0.389,0.158,9.013,5.904,0.18,0.291,1.876,5.912
+"C: OSSL + local ASD","NIRVascan into ASD | Index 5 (Savitzky-Golay)","Peatland",29,0.273,0.496,16.075,4.435,1.12,1.455,36.455,13.194

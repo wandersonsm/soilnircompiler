@@ -4,7 +4,7 @@
 spectroradiometer for predicting soil properties**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21506455.svg)](https://doi.org/10.5281/zenodo.25522683)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25522683.svg)](https://doi.org/10.5281/zenodo.25522683)
 
 ## Overview
 
@@ -27,7 +27,7 @@ transfer NIRVascan spectra into the ASD spectral space:
 2. Calibration transfer via global correction factor (CF global)
 3. Band-wise / local correction factor (CF, "Lucky Bay" band-wise)
 4. Piecewise Direct Standardisation (PDS)
-5. Combined CF global + DS
+5. Band-wise affine correction followed by low-rank PLS standardisation (Affine + PLS-DS)
 6. **Regularised Band-wise Regression (RBR)** — a novel index introduced in
    this work
 
@@ -41,6 +41,22 @@ models were calibrated to predict:
 
 Model performance is reported using MEC (adjusted R²), CCC, RMSE, bias, RPD,
 and RPIQ, following standard soil spectroscopy validation practice.
+
+The current version of the pipeline (revision, December 2026) also includes:
+
+- a leave-profile-out calibration/validation split (cLHS on profile-mean PCA
+  scores, stratified by ecosystem; 204 calibration and 49 validation samples,
+  no profile shared between the sets);
+- 95% bootstrap confidence intervals and metrics per ecosystem
+  (grassland and peatland);
+- a model calibrated directly on NIRVascan spectra, as the alternative to
+  transfer;
+- SNV and first-derivative baselines without transfer, and external parameter
+  orthogonalisation (EPO);
+- PLSR components chosen with the one-standard-error rule, and P-DL modelled
+  on the square-root scale;
+- a total-carbon case study with the Open Soil Spectral Library (OSSL v1.3,
+  KSSL subset), downloaded by the script.
 
 ## Soil analysis methodology (reference/wet-chemistry data)
 
@@ -66,18 +82,17 @@ Ct/Nt, and Double Lactate extraction for plant-available P).
 ```
 soilnircompiler/
 ├── scripts/
-│   └── 01_calibration_pipeline_v3.R   # full pipeline: import, pre-processing,
-│                                       # cLHS cal/val split, spectral
-│                                       # standardisation (6 indices), PLSR &
-│                                       # Cubist modelling, metrics, figures
+│   └── 01_calibration_pipeline.R      # full pipeline: import, pre-processing,
+│                                      # leave-profile-out split, six transfer
+│                                      # indices, PLSR & Cubist, uncertainty,
+│                                      # baselines, OSSL case study, figures
 ├── data/
-│   └── README.md                      # raw data is archived on Zenodo, not in git
+│   └── README.md                      # data are archived on Zenodo, not in git
 ├── metadata/
-│   ├── NIRVascan_setup_info.xlsx        # sensor acquisition settings
-│   └── soil_analysis_methodology.md     # ZALF reference-method descriptions
+│   ├── NIRVascan_setup_info.xlsx      # sensor acquisition settings
+│   └── soil_analysis_methodology.md   # reference laboratory methods
 ├── results/
-│   ├── tables/
-│   │   └── nirv_sg_cubist_tc_tn_metrics.csv   # example output metrics
+│   ├── tables/                        # result tables reported in the article
 │   └── figs/                          # generated figures (not tracked in git)
 ├── models/                            # saved .rds models (not tracked in git)
 ├── LICENSE
@@ -87,27 +102,36 @@ soilnircompiler/
 
 ## Data availability
 
-Raw spectra and reference soil data are archived on Zenodo (see DOI badge
-above) rather than committed to this repository. See `data/README.md` for
-file descriptions and instructions on where to place them locally before
-running the pipeline.
+Spectra, reference soil data and profile assignments are archived on Zenodo:
+<https://doi.org/10.5281/zenodo.25522683>. See `data/README.md` for the file
+list and where to place the files before running the pipeline. OSSL data are
+not redistributed; the script downloads OSSL v1.3 itself.
 
 ## Requirements
 
-R (≥ 4.2) with: `dplyr`, `tidyr`, `readr`, `stringr`, `tibble`, `prospectr`,
-`pls`, `Cubist`, `caret`, `clhs`, `e1071`, `cowplot`, `gtable`, `ggplot2`,
-`patchwork`, `parallel`, `doParallel`, `purrr`, `ggdist`, `ggridges`.
+R with: `dplyr`, `tidyr`, `readr`, `stringr`, `tibble`, `prospectr`, `pls`,
+`Cubist` (>= 1.0.0), `caret`, `clhs`, `e1071`, `cowplot`, `gtable`, `ggplot2`,
+`patchwork`, `beepr`, `parallel`, `doParallel`, `purrr`, `gt`, `moments`,
+`xfun`, `data.table` and `R.utils`.
 
 The script installs any missing packages automatically on first run.
 
 ## Usage
 
 1. Clone this repository.
-2. Download the archived dataset from Zenodo and place the CSV files in
-   `data/` (see `data/README.md`).
-3. Open `scripts/01_calibration_pipeline_v3.R` in RStudio and run — the
-   script sets its own working directory relative to the project root and
-   creates all required output folders automatically.
+2. Download the dataset from Zenodo and place the five CSV files in `data/`
+   (see `data/README.md`).
+3. Run the pipeline, either by sourcing `scripts/01_calibration_pipeline.R` in
+   RStudio or from the command line:
+
+   ```
+   cd scripts
+   Rscript 01_calibration_pipeline.R
+   ```
+
+   Outputs are written to `results/tables`, `results/figs` and `models/`. The
+   OSSL case study (last section) downloads several GB on first run; set
+   `benchmark = TRUE` in `ossl_cfg` for a quick test.
 
 ## Project Team
 

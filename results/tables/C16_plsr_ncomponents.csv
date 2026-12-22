@@ -1,0 +1,73 @@
+"property","spectra","ncomp_oneSE"
+"Total Carbon","ASD NIR (No pre-processing)",4
+"Total Carbon","ASD NIR (Savitzky-Golay)",4
+"Total Carbon","NIRVascan NIR (No pre-processing)",4
+"Total Carbon","NIRVascan NIR (Savitzky-Golay)",4
+"Total Carbon","Index 1 – DS (No pre-processing)",4
+"Total Carbon","Index 1 – DS (Savitzky-Golay)",4
+"Total Carbon","Index 2 – CF global (No pre-processing)",4
+"Total Carbon","Index 2 – CF global (Savitzky-Golay)",4
+"Total Carbon","Index 3 – CF band-wise (No pre-processing)",4
+"Total Carbon","Index 3 – CF band-wise (Savitzky-Golay)",4
+"Total Carbon","Index 4 – PDS (No pre-processing)",4
+"Total Carbon","Index 4 – PDS (Savitzky-Golay)",4
+"Total Carbon","Index 5 – Affine+PLS-DS (No pre-processing)",4
+"Total Carbon","Index 5 – Affine+PLS-DS (Savitzky-Golay)",4
+"Total Carbon","Index 6 – RBR (No pre-processing)",4
+"Total Carbon","Index 6 – RBR (Savitzky-Golay)",4
+"Total Carbon","SNV, no transfer",3
+"Total Carbon","1st derivative, no transfer",3
+"Total Nitrogen","ASD NIR (No pre-processing)",3
+"Total Nitrogen","ASD NIR (Savitzky-Golay)",3
+"Total Nitrogen","NIRVascan NIR (No pre-processing)",3
+"Total Nitrogen","NIRVascan NIR (Savitzky-Golay)",3
+"Total Nitrogen","Index 1 – DS (No pre-processing)",3
+"Total Nitrogen","Index 1 – DS (Savitzky-Golay)",4
+"Total Nitrogen","Index 2 – CF global (No pre-processing)",3
+"Total Nitrogen","Index 2 – CF global (Savitzky-Golay)",3
+"Total Nitrogen","Index 3 – CF band-wise (No pre-processing)",3
+"Total Nitrogen","Index 3 – CF band-wise (Savitzky-Golay)",3
+"Total Nitrogen","Index 4 – PDS (No pre-processing)",3
+"Total Nitrogen","Index 4 – PDS (Savitzky-Golay)",3
+"Total Nitrogen","Index 5 – Affine+PLS-DS (No pre-processing)",4
+"Total Nitrogen","Index 5 – Affine+PLS-DS (Savitzky-Golay)",3
+"Total Nitrogen","Index 6 – RBR (No pre-processing)",3
+"Total Nitrogen","Index 6 – RBR (Savitzky-Golay)",3
+"Total Nitrogen","SNV, no transfer",7
+"Total Nitrogen","1st derivative, no transfer",8
+"pH (water)","ASD NIR (No pre-processing)",5
+"pH (water)","ASD NIR (Savitzky-Golay)",6
+"pH (water)","NIRVascan NIR (No pre-processing)",4
+"pH (water)","NIRVascan NIR (Savitzky-Golay)",4
+"pH (water)","Index 1 – DS (No pre-processing)",4
+"pH (water)","Index 1 – DS (Savitzky-Golay)",4
+"pH (water)","Index 2 – CF global (No pre-processing)",5
+"pH (water)","Index 2 – CF global (Savitzky-Golay)",5
+"pH (water)","Index 3 – CF band-wise (No pre-processing)",5
+"pH (water)","Index 3 – CF band-wise (Savitzky-Golay)",4
+"pH (water)","Index 4 – PDS (No pre-processing)",4
+"pH (water)","Index 4 – PDS (Savitzky-Golay)",4
+"pH (water)","Index 5 – Affine+PLS-DS (No pre-processing)",5
+"pH (water)","Index 5 – Affine+PLS-DS (Savitzky-Golay)",5
+"pH (water)","Index 6 – RBR (No pre-processing)",5
+"pH (water)","Index 6 – RBR (Savitzky-Golay)",4
+"pH (water)","SNV, no transfer",2
+"pH (water)","1st derivative, no transfer",5
+"Plant-available phosphorus","ASD NIR (No pre-processing)",2
+"Plant-available phosphorus","ASD NIR (Savitzky-Golay)",1
+"Plant-available phosphorus","NIRVascan NIR (No pre-processing)",1
+"Plant-available phosphorus","NIRVascan NIR (Savitzky-Golay)",1
+"Plant-available phosphorus","Index 1 – DS (No pre-processing)",2
+"Plant-available phosphorus","Index 1 – DS (Savitzky-Golay)",2
+"Plant-available phosphorus","Index 2 – CF global (No pre-processing)",2
+"Plant-available phosphorus","Index 2 – CF global (Savitzky-Golay)",1
+"Plant-available phosphorus","Index 3 – CF band-wise (No pre-processing)",1
+"Plant-available phosphorus","Index 3 – CF band-wise (Savitzky-Golay)",2
+"Plant-available phosphorus","Index 4 – PDS (No pre-processing)",1
+"Plant-available phosphorus","Index 4 – PDS (Savitzky-Golay)",2
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (No pre-processing)",1
+"Plant-available phosphorus","Index 5 – Affine+PLS-DS (Savitzky-Golay)",2
+"Plant-available phosphorus","Index 6 – RBR (No pre-processing)",2
+"Plant-available phosphorus","Index 6 – RBR (Savitzky-Golay)",2
+"Plant-available phosphorus","SNV, no transfer",3
+"Plant-available phosphorus","1st derivative, no transfer",1

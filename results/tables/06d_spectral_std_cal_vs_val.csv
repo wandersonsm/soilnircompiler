@@ -1,0 +1,7 @@
+"Rank","Index","Method","RMSE_cal","Delta_cal","RMSE_val","Delta_val","Generalisation","RMSE_increase_pct"
+2,"Index 5","Affine + PLS-DS",0.0327,43.7,0.0355,45.4,"Moderate",8.6
+3,"Index 4","Piecewise DS",0.033,43.2,0.0357,45,"Moderate",8.2
+4,"Index 6","RBR (novel)",0.0331,43,0.036,44.6,"Moderate",8.8
+5,"Index 2","CF global",0.039,33,0.0386,40.5,"Moderate",-1
+6,"Index 3","CF band-wise (LB)",0.0606,-4.2,0.0542,16.6,"Weak",-10.6
+1,"Index 1","DS",0.0168,71.1,0.0622,4.2,"Weak",270.2

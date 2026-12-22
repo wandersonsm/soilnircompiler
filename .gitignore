@@ -1,18 +1,21 @@
 # Data (archived on Zenodo instead — see data/README.md)
 data/*.csv
 data/*.rds
+data/ossl_v1.3/
 !data/README.md
 
 # R
 .Rhistory
 .RData
+*.RData
 .Rproj.user/
 *.Rproj
 
 # Generated outputs
 results/figs/*
 !results/figs/.gitkeep
-models/*.rds
+models/*
+!models/.gitkeep
 
 # OS
 .DS_Store

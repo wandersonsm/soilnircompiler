@@ -1,18 +1,20 @@
 # =============================================================================
-# Low-Cost NIR soil analysis pipeline for TC, TN, pH (H2O), and Available P
-# Script 1: Calibration Data Preparation and Modelling
+# Calibration transfer from a low-cost NIR sensor (NIRVascan, 900-1700 nm) to a
+# reference vis-NIR spectrometer (ASD FieldSpec 4, 350-2500 nm) for predicting
+# soil total carbon, total nitrogen, pH (H2O) and plant-available P (P-DL).
 #
-# Project: Developing a feasible and low-cost approach through machine learning,
-#          near-infrared sensor, and open-access dataset for environmentally
-#          sustainable analysis of soils in agriculture
+# Accompanies: Mendes et al., European Journal of Soil Science (revised 2026).
+# Data:        https://doi.org/10.5281/zenodo.25522683
 #
-# Instruments: ASD FieldSpec (350-2500 nm) and NIRVascan (900-1700 nm)
-# Targets:     Total Carbon (%), Total Nitrogen (%), Phosphorus (mg/100g), pH
-# Models:      PLSR and Cubist
-# Indices:     1=DS, 2=CF global, 3=CF band-wise (LB), 4=PDS,
-#              5=CF+DS, 6=RBR (novel - Regularised Band-wise Regression)
-#
-# Output:      Saved models (.rds), validation plots, metrics tables
+# Validation:  leave-profile-out split (cLHS on profile-mean PCA scores,
+#              stratified by ecosystem); no profile in both cal and val.
+# Indices:     1 = DS, 2 = CF global, 3 = CF band-wise (Lucky Bay), 4 = PDS,
+#              5 = band-wise affine + low-rank PLS-DS, 6 = RBR
+#              (Regularised Band-wise Regression)
+# Models:      PLSR (one-standard-error rule) and Cubist; P-DL on sqrt scale
+# Extras:      bootstrap CIs, per-ecosystem metrics, native NIRVascan model,
+#              SNV / first-derivative baselines, EPO, OSSL v1.3 case study (TC)
+# Outputs:     results/tables, results/figs, models/
 # =============================================================================
 
 
@@ -20,7 +22,12 @@
 # SECTION 0 - CONFIGURATION (edit this block only)
 # =============================================================================
 
-setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
+# Run from RStudio (the script's folder is detected automatically) or from the
+# command line inside the scripts/ folder:  cd scripts && Rscript 01_calibration_pipeline.R
+if (requireNamespace("rstudioapi", quietly = TRUE) && rstudioapi::isAvailable() &&
+    nzchar(rstudioapi::getActiveDocumentContext()$path)) {
+  setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
+}
 setwd("../")
 cat("Working directory set to:", getwd(), "\n\n")
 
@@ -57,7 +64,7 @@ for (d in c(cfg$dir_data, cfg$dir_results, cfg$dir_figs,
   if (!dir.exists(d)) dir.create(d, recursive = TRUE)
 }
 
-#load(file.path(cfg$dir_root, "scripts", "calibration_pipeline.RData"))
+#load(file.path(cfg$dir_root, "scripts", "calibration_pipeline_grouped.RData"))
 
 # =============================================================================
 # SECTION 1 - PACKAGES
@@ -66,8 +73,9 @@ for (d in c(cfg$dir_data, cfg$dir_results, cfg$dir_figs,
 pkgs <- c("dplyr", "tidyr", "readr", "stringr", "tibble",
           "prospectr", "pls", "Cubist", "caret",
           "clhs", "e1071", "cowplot", "gtable",
-          "ggplot2", "patchwork",
-          "parallel", "doParallel", "purrr")
+          "ggplot2", "patchwork", "beepr",
+          "parallel", "doParallel", "purrr", "gt", "moments",
+          "xfun")
 
 invisible(lapply(pkgs, function(p) {
   if (!requireNamespace(p, quietly = TRUE)) install.packages(p)
@@ -234,9 +242,44 @@ apply_pds <- function(source_mat, pds_obj) {
   sweep(res, 2, pds_obj$Intercept, "+")
 }
 
-## Index 5: CF global + DS
-apply_cf_then_ds <- function(source_mat, cf_obj, ds_obj) {
-  apply_ds(apply_cf_global(source_mat, cf_obj), ds_obj)
+## Index 5 (revised): Band-wise affine correction + low-rank PLS-DS
+# Stage 1 - per-band affine match (removes per-band offset AND gain):
+#   S_tilde[,j] = alpha_j + beta_j * S[,j], fit on the paired calibration set.
+# Stage 2 - DS fitted by PLS with k << p components (k from calibration CV),
+#   applied to the pre-corrected source. Unlike a full-rank OLS DS, a low-rank
+#   PLS-DS does NOT absorb the stage-1 correction, so the two stages do
+#   complementary work and the free parameters drop from ~p^2 to k*p.
+perform_bandwise_affine <- function(target_mat, source_mat) {
+  p <- ncol(source_mat); alpha <- numeric(p); beta <- numeric(p)
+  for (j in seq_len(p)) {
+    xc <- source_mat[, j] - mean(source_mat[, j])
+    yc <- target_mat[, j] - mean(target_mat[, j])
+    b  <- if (sum(xc^2) > 0) sum(xc * yc) / sum(xc^2) else 0
+    beta[j]  <- b
+    alpha[j] <- mean(target_mat[, j]) - b * mean(source_mat[, j])
+  }
+  list(alpha = alpha, beta = beta)
+}
+apply_bandwise_affine <- function(source_mat, aff)
+  sweep(sweep(source_mat, 2, aff$beta, "*"), 2, aff$alpha, "+")
+
+# Low-rank PLS direct standardisation (multivariate target). Components chosen by
+# a one-standard-error rule on the mean cross-validated PRESS across response
+# bands; falls back to the PRESS minimum.
+perform_pls_ds <- function(target_mat, source_corr, ncomp_max = 15) {
+  ncomp_max <- max(1L, min(ncomp_max, nrow(source_corr) - 2L, ncol(source_corr)))
+  m     <- pls::plsr(target_mat ~ source_corr, ncomp = ncomp_max,
+                     validation = "CV", scale = FALSE)
+  press <- m$validation$PRESS                 # [n_response x ncomp]
+  mp    <- colMeans(press); kmin <- which.min(mp)
+  se    <- sd(press[, kmin]) / sqrt(nrow(press))
+  k     <- suppressWarnings(min(which(mp <= mp[kmin] + se)))
+  if (!is.finite(k) || k < 1) k <- kmin
+  list(model = m, ncomp = as.integer(k))
+}
+apply_pls_ds <- function(source_corr, obj) {
+  pr <- stats::predict(obj$model, newdata = source_corr, ncomp = obj$ncomp)
+  matrix(as.numeric(pr), nrow = nrow(source_corr))
 }
 
 ## Index 6: Regularised Band-wise Regression (RBR) — novel method
@@ -340,8 +383,10 @@ fit_plsr <- function(x_cal, y_cal, ncomp = 15, n_cores = 1) {
   m   <- pls::plsr(y ~ ., ncomp = ncomp, data = df,
                    validation = "CV", scale = FALSE)
   parallel::stopCluster(cl)
-  press     <- m$validation$PRESS[1, ]
-  ncomp_opt <- which.min(press)
+  # C16: parsimonious one-standard-error component selection (fallback: min PRESS)
+  ncomp_opt <- tryCatch(pls::selectNcomp(m, method = "onesigma", validation = "CV"),
+                        error = function(e) NA_integer_)
+  if (is.na(ncomp_opt) || ncomp_opt < 1) ncomp_opt <- which.min(m$validation$PRESS[1, ])
   list(model = m, ncomp_opt = ncomp_opt)
 }
 predict_plsr <- function(fit_obj, x_new) {
@@ -353,11 +398,11 @@ fit_cubist <- function(x_cal, y_cal, folds = 10, repeats = 10) {
                               number = folds, repeats = repeats)
   grid <- expand.grid(committees = c(1, 5, 10, 20, 50, 100),
                       neighbors  = c(0, 1, 5, 9))
-  caret::train(x = x_cal, y = y_cal, method = "cubist",
+  caret::train(x = as.data.frame(x_cal), y = y_cal, method = "cubist",
                trControl = ctrl, tuneGrid = grid)
 }
 predict_cubist <- function(fit_obj, x_new) {
-  as.numeric(stats::predict(fit_obj, newdata = x_new))
+  as.numeric(stats::predict(fit_obj, newdata = as.data.frame(x_new)))
 }
 
 
@@ -370,6 +415,98 @@ soil <- read.csv(file.path(cfg$dir_data, "db_soil_analysis_all.csv"),
   dplyr::mutate(across(c(country, landuse), as.factor))
 message(sprintf("  Soil data: %d observations, %d variables", nrow(soil), ncol(soil)))
 
+summary(soil)
+
+# Exporting table for publication
+vars_to_summarise <- c("tc.perc", "tn.perc", "ph.water", "p.dl.mg_100g_ok")
+
+var_labels <- c(
+  tc.perc      = "Total carbon (%)",
+  tn.perc      = "Total nitrogen (%)",
+  ph.water     = "pH (H\u2082O)",
+  p.dl.mg_100g_ok = "Available P (mg 100 g\u207B\u00B9, DL)"
+)
+
+compute_stats <- function(x) {
+  x <- x[!is.na(x)]
+  n <- length(x)
+  # Shapiro-Wilk requires 3–5000 obs; guard against edge cases
+  sw_p <- if (n >= 3 && n <= 5000) shapiro.test(x)$p.value else NA_real_
+  tibble(
+    n        = n,
+    mean     = mean(x),
+    sd       = sd(x),
+    median   = median(x),
+    min      = min(x),
+    max      = max(x),
+    iqr      = IQR(x),
+    cv_pct   = 100 * sd(x) / mean(x),
+    skewness = moments::skewness(x),
+    kurtosis = moments::kurtosis(x),   # note: this is NOT excess kurtosis (normal = 3, not 0)
+    shapiro_p = sw_p
+  )
+}
+
+desc_stats <- soil %>%
+  select(landuse, all_of(vars_to_summarise)) %>%
+  pivot_longer(-landuse, names_to = "variable", values_to = "value") %>%
+  group_by(landuse, variable) %>%
+  summarise(compute_stats(value), .groups = "drop") %>%
+  mutate(variable = factor(variable, levels = vars_to_summarise, labels = var_labels[vars_to_summarise])) %>%
+  arrange(variable, landuse)
+
+overall_stats <- soil %>%
+  select(all_of(vars_to_summarise)) %>%
+  pivot_longer(everything(), names_to = "variable", values_to = "value") %>%
+  group_by(variable) %>%
+  summarise(compute_stats(value), .groups = "drop") %>%
+  mutate(
+    landuse  = "Overall",
+    variable = factor(variable, levels = vars_to_summarise, labels = var_labels[vars_to_summarise])
+  ) %>%
+  relocate(landuse, .before = variable)
+
+table_data <- bind_rows(desc_stats, overall_stats) %>%
+  arrange(variable, factor(landuse, levels = c("grasslands", "peatlands", "Overall")))
+
+# Build the gt table
+gt_table <- table_data %>%
+  group_by(variable) %>%
+  gt(rowname_col = "landuse") %>%
+  fmt_number(columns = c(mean, sd, median, min, max, iqr), decimals = 2) %>%
+  fmt_number(columns = c(cv_pct), decimals = 1) %>%
+  fmt_number(columns = c(skewness, kurtosis), decimals = 2) %>%
+  fmt(columns = shapiro_p, fns = function(x) ifelse(x < 0.001, "<0.001", sprintf("%.3f", x))) %>%
+  fmt_number(columns = n, decimals = 0) %>%
+  cols_label(
+    n         = "n",
+    mean      = "Mean",
+    sd        = "SD",
+    median    = "Median",
+    min       = "Min",
+    max       = "Max",
+    iqr       = "IQR",
+    cv_pct    = "CV (%)",
+    skewness  = "Skewness",
+    kurtosis  = "Kurtosis",
+    shapiro_p = "Shapiro-Wilk p"
+  ) %>%
+  cols_align(align = "center", columns = everything()) %>%
+  tab_stubhead(label = "Land use") %>%
+  tab_header(title = "Descriptive statistics of soil properties by land use") %>%
+  tab_source_note(
+    source_note = "TC = total carbon; TN = total nitrogen; P (DL) = plant-available phosphorus by Double Lactate extraction. IQR = interquartile range; CV = coefficient of variation. Kurtosis reported as the raw (Pearson) statistic, where 3 indicates a mesokurtic (normal-like) distribution. Shapiro-Wilk p < 0.05 indicates significant departure from normality. Reference analyses performed at the ZALF Central Laboratory, M\u00fcncheberg, Germany."
+  ) %>%
+  tab_options(table.font.size = px(11), heading.align = "center")
+
+gt_table
+
+class(gt_table)
+
+# Export to Word
+gtsave(gt_table, file.path(cfg$dir_tables, "soil_table.docx"))
+
+# End of this part
 asd_raw <- read.csv(file.path(cfg$dir_data, "asd_vnir_raw_all.csv"),
                     stringsAsFactors = FALSE)
 colnames(asd_raw)[1] <- "id"
@@ -404,6 +541,7 @@ asd_nir_sg   <- resample_spectra(asd_pp$sg, wl_sg_asd, wl_target)
 nirv_pp      <- preprocess_nirvascan(nirv_raw, sg_m = cfg$sg_m,
                                       sg_p = cfg$sg_p, sg_w = cfg$sg_w)
 nirv_nir_orig <- resample_spectra(nirv_pp$orig, nirv_wl, wl_target)
+lb_id <- min(nirv_nir_orig$id)   # Lucky Bay standard id — define once, used throughout
 wl_sg_nirv    <- as.numeric(gsub("X", "", colnames(nirv_pp$sg)[-1]))
 nirv_nir_sg   <- resample_spectra(nirv_pp$sg, wl_sg_nirv, wl_target)
 
@@ -627,18 +765,80 @@ message("  Fig2 spectral pre-processing saved.")
 # Define Lucky Bay ID once — used here and in Section 6
 lb_id <- min(nirv_nir_orig$id)   # id = 0 (standard, no lab measurements)
 
-# ---- cLHS on soil samples only (exclude Lucky Bay) -------------------------
+# ---- GROUPED split: leave-profile-out (cLHS at the PROFILE level) ----------
+# Whole profiles are assigned to calibration OR validation, so NO profile has
+# observations in both sets (addresses reviewer M5). cLHS is run on profile-mean
+# NIRVascan PC scores, so the calibration set stays representative while
+# respecting profile boundaries. Requires data/profile_map.csv (cols: id, profile).
+# The cLHS is STRATIFIED by ecosystem and the number of calibration profiles is
+# tuned so validation holds ~(1 - cal_frac) of each ecosystem's SAMPLES
+# (US grassland profiles = County + Treatment/Study plot, e.g. Hardee 'Control (1-3)').
 set.seed(cfg$random_seed)
 nirv_for_clhs <- nirv_nir_orig %>% filter(id != lb_id)   # 253 soil samples
-head(nirv_for_clhs[1:6], 5)
 nirv_mat   <- apply(as.matrix(nirv_for_clhs[, -1]), 2, as.numeric)
 pca_scores <- prcomp(nirv_mat, scale. = TRUE, center = TRUE)$x[, 1:10]
-n_cal      <- round(nrow(nirv_for_clhs) * cfg$cal_frac)
-idx        <- clhs::clhs(as.data.frame(pca_scores), size = n_cal,
-                         iter = cfg$clhs_iter, simple = TRUE, progress = FALSE)
-id_cal <- nirv_for_clhs$id[idx]
-id_val <- nirv_for_clhs$id[-idx]
-message(sprintf("  Calibration: %d | Validation: %d", length(id_cal), length(id_val)))
+
+pmap     <- read.csv(file.path(cfg$dir_data, "profile_map.csv"), stringsAsFactors = FALSE)
+prof_vec <- pmap$profile[match(nirv_for_clhs$id, pmap$id)]
+if (anyNA(prof_vec))
+  prof_vec[is.na(prof_vec)] <- paste0("solo_", nirv_for_clhs$id[is.na(prof_vec)])
+
+prof_df     <- aggregate(pca_scores, by = list(profile = prof_vec), FUN = mean)
+prof_size   <- as.integer(table(prof_vec)[prof_df$profile])        # samples per profile
+
+# Ecosystem of each profile (grassland profiles carry the "US_" prefix)
+pmap_full <- file.path(cfg$dir_data, "profile_map_full.csv")
+if (file.exists(pmap_full)) {
+  pf <- read.csv(pmap_full, stringsAsFactors = FALSE)
+  prof_eco <- pf$ecosystem[match(prof_df$profile, pf$profile)]
+} else prof_eco <- rep(NA_character_, nrow(prof_df))
+prof_eco[is.na(prof_eco)] <- ifelse(grepl("^US_", prof_df$profile[is.na(prof_eco)]),
+                                    "Grassland", "Peatland")
+
+# Stratified, sample-targeted profile cLHS:
+# within each ecosystem, cLHS picks k calibration profiles; k is chosen so that
+# the leftover (validation) profiles hold as close as possible to
+# (1 - cal_frac) of that ecosystem's SAMPLES (not profiles).
+cal_profiles <- character(0)
+split_log    <- list()
+for (eco in sort(unique(prof_eco))) {
+  ie      <- which(prof_eco == eco)
+  sc_e    <- as.data.frame(prof_df[ie, -1])
+  sz_e    <- prof_size[ie]
+  n_e     <- sum(sz_e)
+  tgt_val <- round(n_e * (1 - cfg$cal_frac))
+  k_hat   <- length(ie) - round(tgt_val / mean(sz_e))
+  k_try   <- unique(pmin(pmax(seq(k_hat - 6, k_hat + 6), 2), length(ie) - 1))
+  best <- NULL
+  for (k in k_try) {
+    set.seed(cfg$random_seed + k)
+    s     <- clhs::clhs(sc_e, size = k, iter = cfg$clhs_iter, simple = TRUE, progress = FALSE)
+    n_val <- n_e - sum(sz_e[s])
+    gap   <- abs(n_val - tgt_val)
+    if (is.null(best) || gap < best$gap || (gap == best$gap && n_val > best$n_val))
+      best <- list(sel = s, k = k, n_val = n_val, gap = gap)
+  }
+  cal_profiles <- c(cal_profiles, prof_df$profile[ie][best$sel])
+  split_log[[eco]] <- data.frame(ecosystem = eco, n_profiles = length(ie),
+                                 n_samples = n_e, target_val = tgt_val,
+                                 cal_profiles = best$k, val_profiles = length(ie) - best$k,
+                                 cal_samples = n_e - best$n_val, val_samples = best$n_val)
+  message(sprintf("    %s: %d/%d profiles to cal -> %d cal / %d val samples (target val %d)",
+                  eco, best$k, length(ie), n_e - best$n_val, best$n_val, tgt_val))
+}
+split_log <- do.call(rbind, split_log)
+write.csv(split_log, file.path(cfg$dir_tables, "grouped_split_by_ecosystem.csv"), row.names = FALSE)
+
+id_cal <- nirv_for_clhs$id[prof_vec %in% cal_profiles]
+id_val <- nirv_for_clhs$id[!(prof_vec %in% cal_profiles)]
+n_cal  <- length(id_cal)
+
+.pc <- prof_vec[nirv_for_clhs$id %in% id_cal]; .pv <- prof_vec[nirv_for_clhs$id %in% id_val]
+stopifnot(length(intersect(.pc, .pv)) == 0)   # guarantee: no profile straddles
+write.csv(data.frame(id = id_cal), file.path(cfg$dir_tables, "grouped_id_cal.csv"), row.names = FALSE)
+write.csv(data.frame(id = id_val), file.path(cfg$dir_tables, "grouped_id_val.csv"), row.names = FALSE)
+message(sprintf("  GROUPED split (stratified by ecosystem): %d cal / %d val across %d profiles (%d cal profiles, 0 straddling).",
+                length(id_cal), length(id_val), nrow(prof_df), length(cal_profiles)))
 
 # Variance explained — computed on same 253-sample matrix
 pca_var <- prcomp(nirv_mat, scale. = TRUE, center = TRUE)
@@ -771,16 +971,20 @@ idx4_orig <- perform_pds(target_orig_cal, source_orig_cal, MWsize = 2, Ncomp = 2
 message("    [4/6] Piecewise DS (PDS) - sg")
 idx4_sg   <- perform_pds(target_sg_cal,   source_sg_cal,   MWsize = 2, Ncomp = 2)
 
-message("    [5/6] CF global + DS - orig")
-idx5_cf_orig <- perform_cf_global(target_orig_cal, source_orig_cal, wl_target, cfg$lb_lambda)
-idx5_orig    <- list(cf = idx5_cf_orig,
-                     ds = perform_ds(target_orig_cal,
-                                     apply_cf_global(source_orig_cal, idx5_cf_orig)))
-message("    [5/6] CF global + DS - sg")
-idx5_cf_sg <- perform_cf_global(target_sg_cal, source_sg_cal, wl_target, cfg$lb_lambda)
-idx5_sg    <- list(cf = idx5_cf_sg,
-                   ds = perform_ds(target_sg_cal,
-                                   apply_cf_global(source_sg_cal, idx5_cf_sg)))
+message("    [5/6] Band-wise affine + low-rank PLS-DS - orig")
+idx5_aff_orig <- perform_bandwise_affine(target_orig_cal, source_orig_cal)
+idx5_orig     <- list(affine = idx5_aff_orig,
+                      plsds  = perform_pls_ds(target_orig_cal,
+                                 apply_bandwise_affine(source_orig_cal, idx5_aff_orig),
+                                 ncomp_max = cfg$pls_ncomp))
+message(sprintf("      orig: PLS-DS components retained = %d", idx5_orig$plsds$ncomp))
+message("    [5/6] Band-wise affine + low-rank PLS-DS - sg")
+idx5_aff_sg <- perform_bandwise_affine(target_sg_cal, source_sg_cal)
+idx5_sg     <- list(affine = idx5_aff_sg,
+                    plsds  = perform_pls_ds(target_sg_cal,
+                               apply_bandwise_affine(source_sg_cal, idx5_aff_sg),
+                               ncomp_max = cfg$pls_ncomp))
+message(sprintf("      sg: PLS-DS components retained = %d", idx5_sg$plsds$ncomp))
 
 message("    [6/6] Regularised Band-wise Regression (RBR) - orig  [slow: one Ridge CV per band]")
 idx6_orig <- perform_rbr(target_orig_cal, source_orig_cal, lambda = cfg$rbr_lambda)
@@ -820,8 +1024,8 @@ corrected_list <- list(
   idx3_sg   = apply_cf_lb(source_sg_cal,        std_models$idx3_sg),
   idx4_orig = apply_pds(source_orig_cal,        std_models$idx4_orig),
   idx4_sg   = apply_pds(source_sg_cal,          std_models$idx4_sg),
-  idx5_orig = apply_cf_then_ds(source_orig_cal, std_models$idx5_orig$cf, std_models$idx5_orig$ds),
-  idx5_sg   = apply_cf_then_ds(source_sg_cal,   std_models$idx5_sg$cf,   std_models$idx5_sg$ds),
+  idx5_orig = apply_pls_ds(apply_bandwise_affine(source_orig_cal, std_models$idx5_orig$affine), std_models$idx5_orig$plsds),
+  idx5_sg   = apply_pls_ds(apply_bandwise_affine(source_sg_cal,   std_models$idx5_sg$affine),   std_models$idx5_sg$plsds),
   idx6_orig = apply_rbr(source_orig_cal, std_models$idx6_orig),  # RBR
   idx6_sg   = apply_rbr(source_sg_cal,   std_models$idx6_sg)     # RBR
 )
@@ -834,7 +1038,7 @@ corrected_list <- lapply(corrected_list, function(m) {
 
 n_idx   <- 6   # total number of indices
 methods <- c("DS", "CF global", "CF band-wise (LB)",
-             "Piecewise DS", "CF global + DS", "RBR (novel)")
+             "Piecewise DS", "Affine + PLS-DS", "RBR (novel)")
 
 panel_lines <- purrr::map_dfr(c("orig", "sg"), function(pp) {
   pp_label <- if (pp == "orig") "No pre-processing" else "Savitzky-Golay"
@@ -977,8 +1181,8 @@ apply_all_std <- function(nirv_df, pp_label, std_models, wl) {
     idx3 = data.frame(id=ids, as.data.frame(apply_cf_lb(m, std_models[[paste0("idx3_",sfx)]]))),
     idx4 = data.frame(id=ids, as.data.frame(apply_pds(m, std_models[[paste0("idx4_",sfx)]]))),
     idx5 = data.frame(id=ids, as.data.frame(
-      apply_cf_then_ds(m, std_models[[paste0("idx5_",sfx)]]$cf,
-                           std_models[[paste0("idx5_",sfx)]]$ds))),
+      apply_pls_ds(apply_bandwise_affine(m, std_models[[paste0("idx5_",sfx)]]$affine),
+                   std_models[[paste0("idx5_",sfx)]]$plsds))),
     idx6 = data.frame(id=ids, as.data.frame(   # RBR
       apply_rbr(m, std_models[[paste0("idx6_",sfx)]])))
   )
@@ -1140,16 +1344,40 @@ message("\n  Section 6 complete. Best method based on validation: ",
 message("\n[7] Fitting PLSR and Cubist models...")
 summary(soil)
 # Soil properties to model
+# C15: Pdl is strongly right-skewed -> model it on a square-root scale and
+# back-transform predictions (identity for the other, roughly symmetric targets).
+.id <- function(z) z
 targets <- list(
-  tc   = list(col = "tc.perc", unit = "%", name = "Total Carbon"),
-  tn   = list(col = "tn.perc", unit = "%", name = "Total Nitrogen"),
-  ph   = list(col = "ph.water", unit = "adimensional", name = "pH (water)"),
-  p_dl = list(col = "p.dl.mg_100g_ok", unit = "mg/100g", name = "Plant-available phosphorus")
+  tc   = list(col = "tc.perc", unit = "%", name = "Total Carbon",
+              trans = .id, inv = .id, tlab = "none"),
+  tn   = list(col = "tn.perc", unit = "%", name = "Total Nitrogen",
+              trans = .id, inv = .id, tlab = "none"),
+  ph   = list(col = "ph.water", unit = "adimensional", name = "pH (water)",
+              trans = .id, inv = .id, tlab = "none"),
+  p_dl = list(col = "p.dl.mg_100g_ok", unit = "mg/100g", name = "Plant-available phosphorus",
+              trans = sqrt, inv = function(z) pmax(z, 0)^2, tlab = "sqrt")
 )
 
 # Spectral datasets for modelling
 # Calibration always uses ASD (the target instrument)
 # Validation uses the transferred NIRVascan spectra for index datasets
+# M9: scatter-correction baselines (SNV, 1st derivative) applied to BOTH
+# instruments, with NO transfer model -- the natural baseline the six transfer
+# methods should be judged against. cal = ASD, val = NIRVascan, same correction.
+snv_mat <- function(df) {
+  m <- apply(as.matrix(df[, -1]), 2, as.numeric)
+  m <- t(apply(m, 1, function(x) (x - mean(x)) / (sd(x) + 1e-8)))
+  out <- data.frame(id = df$id, as.data.frame(m)); colnames(out)[-1] <- colnames(df)[-1]; out
+}
+d1_mat <- function(df) {
+  m <- apply(as.matrix(df[, -1]), 2, as.numeric)
+  d <- prospectr::savitzkyGolay(m, m = 1, p = 2, w = 11)
+  data.frame(id = df$id, as.data.frame(d))
+}
+asd_snv  <- snv_mat(asd_nir_orig); nirv_snv <- snv_mat(nirv_nir_orig)
+asd_d1   <- d1_mat(asd_nir_orig);  nirv_d1  <- d1_mat(nirv_nir_orig)
+sub_id <- function(df, ids) df[df$id %in% ids, ]
+
 spec_datasets <- list(
   # --- Standard instrument comparisons ---
   asd_orig  = list(cal = spec$asd_orig$cal,  val = spec$asd_orig$val,
@@ -1185,11 +1413,11 @@ spec_datasets <- list(
   idx4_sg   = list(cal = spec$asd_sg$cal,   val = transferred$val_sg$idx4,
                    label = "Index 4 – PDS (Savitzky-Golay)"),
   
-  # --- Index 5: CF global + DS ---
+  # --- Index 5: Band-wise affine + low-rank PLS-DS ---
   idx5_orig = list(cal = spec$asd_orig$cal, val = transferred$val_orig$idx5,
-                   label = "Index 5 – CF+DS (No pre-processing)"),
+                   label = "Index 5 – Affine+PLS-DS (No pre-processing)"),
   idx5_sg   = list(cal = spec$asd_sg$cal,   val = transferred$val_sg$idx5,
-                   label = "Index 5 – CF+DS (Savitzky-Golay)"),
+                   label = "Index 5 – Affine+PLS-DS (Savitzky-Golay)"),
   
   # --- Index 6: Regularised Band-wise Regression (RBR) — novel ---
   idx6_orig = list(cal = spec$asd_orig$cal, val = transferred$val_orig$idx6,
@@ -1197,6 +1425,14 @@ spec_datasets <- list(
   idx6_sg   = list(cal = spec$asd_sg$cal,   val = transferred$val_sg$idx6,
                    label = "Index 6 – RBR (Savitzky-Golay)")
 )
+
+# M9 baselines appended: SNV / 1st-derivative, NO transfer (cal ASD, val NIRVascan)
+spec_datasets$snv_notransfer <- list(cal = sub_id(asd_snv, id_cal),
+                                     val = sub_id(nirv_snv, id_val),
+                                     label = "SNV, no transfer")
+spec_datasets$d1_notransfer  <- list(cal = sub_id(asd_d1, id_cal),
+                                     val = sub_id(nirv_d1, id_val),
+                                     label = "1st derivative, no transfer")
 
 # Storage
 all_models  <- list()
@@ -1219,10 +1455,11 @@ for (tgt_nm in names(targets)) {
       next
     }
     
-    y_cal <- cal_df[[tgt$col]]
+    y_cal_raw <- cal_df[[tgt$col]]
+    y_cal <- tgt$trans(y_cal_raw)                   # C15: fit on transformed scale
     x_cal <- apply(as.matrix(cal_df[, -(1:2)]), 2, as.numeric)
     
-    y_val <- val_df[[tgt$col]]
+    y_val <- val_df[[tgt$col]]                      # raw scale, for metrics
     x_val <- apply(as.matrix(val_df[, -(1:2)]), 2, as.numeric)
     
     model_key <- paste(tgt_nm, spec_nm, sep = ".")
@@ -1231,7 +1468,7 @@ for (tgt_nm in names(targets)) {
     message(sprintf("    PLSR: %s | %s", tgt$name, label))
     tryCatch({
       pls_fit  <- fit_plsr(x_cal, y_cal, ncomp = cfg$pls_ncomp, n_cores = n_cores)
-      pls_pred <- predict_plsr(pls_fit, x_val)
+      pls_pred <- tgt$inv(predict_plsr(pls_fit, x_val))   # back-transform (C15)
       all_models[[paste0(model_key, ".pls")]]  <- pls_fit
       all_preds[[paste0(model_key, ".pls")]]   <- data.frame(id = val_df$id,
                                                              obs = y_val,
@@ -1246,7 +1483,7 @@ for (tgt_nm in names(targets)) {
     tryCatch({
       cub_fit  <- fit_cubist(x_cal, y_cal,
                              folds = cfg$cub_folds, repeats = cfg$cub_repeats)
-      cub_pred <- predict_cubist(cub_fit, x_val)
+      cub_pred <- tgt$inv(predict_cubist(cub_fit, x_val)) # back-transform (C15)
       all_models[[paste0(model_key, ".cub")]]  <- cub_fit
       all_preds[[paste0(model_key, ".cub")]]   <- data.frame(id = val_df$id,
                                                              obs = y_val,
@@ -1260,7 +1497,7 @@ for (tgt_nm in names(targets)) {
 
 saveRDS(all_models, file.path(cfg$dir_models, "all_fitted_models.rds"))
 message("\n  All models saved to: ", cfg$dir_models)
-beepr::beep(6)
+beepr::beep(2)
 
 
 # =============================================================================
@@ -1731,687 +1968,603 @@ ggsave(file.path(cfg$dir_figs, "13_best_index_overall_ranking.jpeg"),
 
 message(sprintf("  Ranking figure saved. Use %s (%s) for the OSSL transfer step.",
                 best_index, best_pp))
+
 # =============================================================================
-# SECTION 10 - DESCRIPTIVE STATISTICS TABLE
+# SECTION 11 - REVISION ANALYSES on the grouped (leave-profile-out) run
+#   M2 main-text metrics table | M3 bootstrap CIs | M4 per-ecosystem |
+#   M6 effectiveness-criterion reconciliation | M5 split diagnostics.
+#   Uses the in-memory objects built above (all_preds, metrics_df, soil,
+#   comparison_table, prof_vec, id_cal/id_val). Outputs to results/.
 # =============================================================================
+message("\n[11] Revision analyses (M2/M3/M4/M6/M5) ...")
 
-message("\n[10] Descriptive statistics...")
-colnames(soil)
-desc_stats <- soil %>%
-  dplyr::select(country, landuse,
-                tc.perc, tn.perc, ph.water, p.dl.mg_100g_ok) %>%
-  dplyr::mutate(
-    tc.perc      = as.numeric(tc.perc),
-    tn.perc      = as.numeric(tn.perc),
-    ph.water     = as.numeric(ph.water),
-    p.dl.mg_100g_ok = as.numeric(p.dl.mg_100g_ok)
-  ) %>%
-  tidyr::pivot_longer(cols = -c(country, landuse),
-                      names_to = "property", values_to = "value") %>%
-  dplyr::group_by(country, landuse, property) %>%
-  dplyr::summarise(
-    n      = dplyr::n(),
-    min    = round(min(value,               na.rm = TRUE), 3),
-    q1     = round(quantile(value, 0.25,    na.rm = TRUE), 3),
-    median = round(median(value,            na.rm = TRUE), 3),
-    mean   = round(mean(value,              na.rm = TRUE), 3),
-    q3     = round(quantile(value, 0.75,    na.rm = TRUE), 3),
-    max    = round(max(value,               na.rm = TRUE), 3),
-    sd     = round(sd(value,                na.rm = TRUE), 3),
-    cv_pct = round(sd(value, na.rm = TRUE) /
-                     mean(value, na.rm = TRUE) * 100, 1),
-    skew   = round(e1071::skewness(value,   na.rm = TRUE), 3),
-    kurt   = round(e1071::kurtosis(value,   na.rm = TRUE), 3),
-    .groups = "drop"
-  )
+cfg_nboot <- 2000L; cfg_boot_seed <- 2026L
 
-write.csv(desc_stats,
-          file.path(cfg$dir_tables, "descriptive_statistics.csv"),
-          row.names = FALSE)
-message("  Descriptive statistics saved.")
+soil$ecosystem <- dplyr::case_when(
+  grepl("peat",  soil$landuse, ignore.case = TRUE) ~ "Peatland",
+  grepl("grass", soil$landuse, ignore.case = TRUE) ~ "Grassland",
+  TRUE ~ as.character(soil$landuse))
 
-if (!requireNamespace("ggdist", quietly = TRUE)) install.packages("ggdist")
-library(ggdist)
-if (!requireNamespace("ggridges", quietly = TRUE)) install.packages("ggridges")
-if (!requireNamespace("cowplot", quietly = TRUE))  install.packages("cowplot")
-library(ggridges)
-library(cowplot)
-
-# ---- n labels per group per property ---------------------------------------
-n_labels <- soil_long %>%
-  dplyr::group_by(property, group) %>%
-  dplyr::summarise(n = dplyr::n(), .groups = "drop") %>%
-  dplyr::mutate(label = paste0("n = ", n))
-
-# ---- Density panel function ------------------------------------------------
-make_density_panel <- function(prop_name, unit, tag = NULL) {
-  
-  df   <- soil_long %>% dplyr::filter(property == prop_name)
-  df_n <- n_labels  %>% dplyr::filter(property == prop_name)
-  
-  ggplot(df, aes(x = value, y = group, fill = group)) +
-    
-    ggridges::geom_density_ridges(
-      alpha     = 0.65,
-      scale     = 1.6,
-      linewidth = 0.4,
-      colour    = "white",
-      bandwidth = NULL
-    ) +
-    
-    # n = label inside each ridge at the far right
-    geom_text(
-      data        = df_n,
-      aes(x = Inf, y = group, label = label),
-      hjust       = 1.1,
-      vjust       = -0.8,
-      size        = 3,
-      colour      = "grey30",
-      fontface    = "italic",
-      inherit.aes = FALSE
-    ) +
-    
-    scale_fill_manual(
-      values = c("USA\n(grasslands)" = "#56B4E9",
-                 "GE\n(peatlands)"  = "#E69F00"),
-      name   = "Country (land use)",
-      labels = c("USA (grasslands)", "GE (peatlands)")
-    ) +
-    
-    scale_x_continuous(expand = expansion(mult = c(0.02, 0.12))) +
-    
-    labs(x = unit, y = NULL,
-         title = prop_name,
-         tag   = tag) +
-    
-    theme_bw(base_size = 10) +
-    theme(
-      panel.grid.minor  = element_blank(),
-      panel.grid.major  = element_line(colour = "grey92", linewidth = 0.3),
-      panel.border      = element_rect(colour = "grey40"),
-      axis.text         = element_text(colour = "black", size = 9),
-      axis.text.y       = element_text(face = "bold", size = 9),
-      axis.title.x      = element_text(colour = "black", size = 9),
-      plot.title        = element_text(face = "bold", size = 10, hjust = 0.5),
-      plot.tag          = element_text(face = "bold", size = 12),
-      legend.position   = "none"
-    )
+goof_n <- function(obs, pred) {
+  ok <- is.finite(obs) & is.finite(pred); o <- obs[ok]; p <- pred[ok]; n <- length(o)
+  if (n < 3) return(data.frame(n = n, MEC = NA_real_, CCC = NA_real_, RMSE = NA_real_,
+                               bias = NA_real_, RPD = NA_real_, RPIQ = NA_real_))
+  cbind(n = n, goof(o, p))
 }
 
-# ---- Build four panels -----------------------------------------------------
-d1 <- make_density_panel("Total Carbon (%)",             "%",            tag = "(a)")
-d2 <- make_density_panel("Total Nitrogen (%)",            "%",            tag = "(b)")
-d3 <- make_density_panel("pH in water (adimensional)",    "adimensional", tag = "(c)")
-d4 <- make_density_panel("Plant-available P (mg/100g)",   "mg/100g",      tag = "(d)")
+# per-sample predictions with ecosystem
+pred_long <- purrr::map_dfr(names(all_preds), function(key) {
+  parts <- strsplit(key, ".", fixed = TRUE)[[1]]
+  tgt_nm <- parts[1]; algo <- parts[length(parts)]
+  spec_nm <- paste(parts[-c(1, length(parts))], collapse = ".")
+  if (is.null(targets[[tgt_nm]]) || is.null(spec_datasets[[spec_nm]])) return(NULL)
+  d <- all_preds[[key]]
+  data.frame(property = targets[[tgt_nm]]$name, spectra = spec_datasets[[spec_nm]]$label,
+             model = ifelse(algo == "pls", "PLSR", "Cubist"),
+             id = d$id, obs = d$obs, pred = d$pred, stringsAsFactors = FALSE)
+}) %>% dplyr::left_join(soil[, c("id", "ecosystem")], by = "id")
 
-# ---- Shared legend ---------------------------------------------------------
-legend_grob <- cowplot::get_legend(
-  make_density_panel("Total Carbon (%)", "%") +
-    theme(legend.position  = "bottom",
-          legend.key.size  = unit(0.5, "cm"),
-          legend.text      = element_text(size = 9),
-          legend.title     = element_text(size = 9, face = "bold"))
-)
+# ---- M2: main-text metrics table -------------------------------------------
+metrics_overall <- pred_long %>%
+  dplyr::group_by(property, spectra, model) %>%
+  dplyr::group_modify(~ goof_n(.x$obs, .x$pred)) %>% dplyr::ungroup() %>%
+  dplyr::mutate(dplyr::across(c(MEC, CCC, RMSE, bias, RPD, RPIQ), ~ round(.x, 3)))
+write.csv(metrics_overall, file.path(cfg$dir_tables, "M2_metrics_overall_long.csv"), row.names = FALSE)
+make_wide <- function(df, m) df %>% dplyr::select(spectra, model, property, dplyr::all_of(m)) %>%
+  tidyr::pivot_wider(names_from = property, values_from = dplyr::all_of(m)) %>%
+  dplyr::mutate(metric = m, .before = 1)
+cub <- metrics_overall %>% dplyr::filter(model == "Cubist")
+wide_cub <- dplyr::bind_rows(lapply(c("RPIQ", "CCC", "RMSE", "MEC"), make_wide, df = cub))
+write.csv(wide_cub, file.path(cfg$dir_tables, "M2_maintext_table_cubist_wide.csv"), row.names = FALSE)
 
-# ---- Combine ---------------------------------------------------------------
-fig1 <- cowplot::plot_grid(
-  cowplot::plot_grid(d1, d2, d3, d4, ncol = 2,
-                     align = "hv", axis = "tblr"),
-  legend_grob,
-  ncol        = 1,
-  rel_heights = c(10, 0.7)
-)
+# ---- M4: per-ecosystem metrics + plots -------------------------------------
+metrics_eco <- pred_long %>%
+  dplyr::group_by(property, spectra, model, ecosystem) %>%
+  dplyr::group_modify(~ goof_n(.x$obs, .x$pred)) %>% dplyr::ungroup() %>%
+  dplyr::mutate(dplyr::across(c(MEC, CCC, RMSE, bias, RPD, RPIQ), ~ round(.x, 3)))
+write.csv(metrics_eco, file.path(cfg$dir_tables, "M4_metrics_per_ecosystem_long.csv"), row.names = FALSE)
+best_keys <- metrics_overall %>% dplyr::filter(model == "Cubist", grepl("^Index", spectra)) %>%
+  dplyr::group_by(property) %>% dplyr::slice_max(RPIQ, n = 1, with_ties = FALSE) %>% dplyr::ungroup()
+plot_df <- pred_long %>% dplyr::filter(model == "Cubist",
+  (spectra %in% best_keys$spectra) | grepl("^ASD NIR|^NIRVascan NIR", spectra)) %>%
+  dplyr::mutate(residual = pred - obs)
+ggsave(file.path(cfg$dir_figs, "M4_residuals_by_ecosystem.jpeg"),
+  ggplot(plot_df, aes(obs, residual, colour = ecosystem)) +
+    geom_hline(yintercept = 0, colour = "grey50", linewidth = 0.4) +
+    geom_point(size = 1.6, alpha = 0.7) + facet_wrap(~property, scales = "free") +
+    scale_colour_manual(values = c(Grassland = "#56B4E9", Peatland = "#E69F00"), name = NULL) +
+    labs(x = "Observed (lab)", y = "Residual (pred - obs)",
+         title = "M4 - Validation residuals by ecosystem (Cubist, grouped split)") +
+    theme_pub(10) + theme(legend.position = "bottom"), width = 10, height = 8, dpi = 300)
+ggsave(file.path(cfg$dir_figs, "M4_obs_pred_by_ecosystem.jpeg"),
+  ggplot(plot_df, aes(obs, pred, colour = ecosystem)) +
+    geom_abline(slope = 1, intercept = 0, colour = "black", linewidth = 0.5) +
+    geom_point(size = 1.6, alpha = 0.7) + facet_wrap(~property, scales = "free") +
+    scale_colour_manual(values = c(Grassland = "#56B4E9", Peatland = "#E69F00"), name = NULL) +
+    labs(x = "Observed (lab)", y = "Predicted",
+         title = "M4 - Observed vs predicted by ecosystem (Cubist, grouped split)") +
+    theme_pub(10) + theme(legend.position = "bottom"), width = 10, height = 8, dpi = 300)
 
-ggsave(file.path(cfg$dir_figs, "Fig1_soil_distribution.jpeg"),
-       fig1, width = 10, height = 10, dpi = 300, units = "in")
+# ---- M3: bootstrap confidence intervals ------------------------------------
+ci_one <- function(df) {
+  g <- goof_n(df$obs, df$pred); mets <- c("MEC","CCC","RMSE","bias","RPD","RPIQ")
+  if (nrow(df) >= 4) {
+    set.seed(cfg_boot_seed)
+    M <- replicate(cfg_nboot, {
+      s <- sample.int(nrow(df), nrow(df), replace = TRUE); gg <- goof_n(df$obs[s], df$pred[s])
+      c(MEC = gg$MEC, CCC = gg$CCC, RMSE = gg$RMSE, bias = gg$bias, RPD = gg$RPD, RPIQ = gg$RPIQ) })
+    lo <- apply(M, 1, quantile, 0.025, na.rm = TRUE); hi <- apply(M, 1, quantile, 0.975, na.rm = TRUE)
+  } else { lo <- hi <- setNames(rep(NA_real_, 6), mets) }
+  data.frame(metric = mets, estimate = as.numeric(g[mets]),
+             lower = as.numeric(lo[mets]), upper = as.numeric(hi[mets]), n = g$n)
+}
+ci_overall <- pred_long %>% dplyr::group_by(property, spectra, model) %>%
+  dplyr::group_modify(~ ci_one(.x)) %>% dplyr::ungroup() %>%
+  dplyr::mutate(dplyr::across(c(estimate, lower, upper), ~ round(.x, 3)))
+write.csv(ci_overall, file.path(cfg$dir_tables, "M3_bootstrap_CI_overall.csv"), row.names = FALSE)
+ci_eco <- pred_long %>% dplyr::group_by(property, spectra, model, ecosystem) %>%
+  dplyr::group_modify(~ ci_one(.x)) %>% dplyr::ungroup() %>%
+  dplyr::mutate(dplyr::across(c(estimate, lower, upper), ~ round(.x, 3)))
+write.csv(ci_eco, file.path(cfg$dir_tables, "M3_bootstrap_CI_per_ecosystem.csv"), row.names = FALSE)
+ci_plot_df <- ci_overall %>% dplyr::filter(model == "Cubist", metric == "RPIQ", grepl("^Index", spectra))
+ggsave(file.path(cfg$dir_figs, "M3_RPIQ_bootstrap_CI.jpeg"),
+  ggplot(ci_plot_df, aes(estimate, reorder(spectra, estimate))) +
+    geom_errorbarh(aes(xmin = lower, xmax = upper), height = 0.25, colour = "grey50") +
+    geom_point(size = 2.2, colour = "#0072B2") + facet_wrap(~property, scales = "free") +
+    labs(x = "RPIQ (validation) with 95% bootstrap CI", y = NULL,
+         title = "M3 - RPIQ uncertainty across transfer indices (Cubist, grouped split)",
+         subtitle = "Overlapping intervals = ranking difference not distinguishable from noise") +
+    theme_pub(10), width = 11, height = 8, dpi = 300)
+
+# ---- M6: cal-vs-val spectral reduction with Section-2.9 flags ---------------
+if (exists("comparison_table")) {
+  m6 <- comparison_table %>%
+    dplyr::transmute(Index, Method, RMSE_cal, Reduction_cal_pct = Delta_cal,
+                     RMSE_val, Reduction_val_pct = Delta_val,
+                     Effective_val_ge50 = Delta_val >= 50,
+                     Overfit_val_lt0 = Delta_val < 0,
+                     Cal_to_val_gap_pts = round(Delta_cal - Delta_val, 1))
+  write.csv(m6, file.path(cfg$dir_tables, "M6_spectral_reduction_cal_vs_val.csv"), row.names = FALSE)
+  cat(sprintf("\n  M6: %d of %d methods meet the >=50%% val criterion; min val reduction = %.1f%%.\n",
+              sum(m6$Effective_val_ge50), nrow(m6), min(m6$Reduction_val_pct)))
+}
+
+# ---- M5: split diagnostics (grouped = 0 straddling; random split for reference)
+prof_cal <- prof_vec[nirv_for_clhs$id %in% id_cal]
+val_eco  <- soil$ecosystem[match(id_val, soil$id)]; cal_eco <- soil$ecosystem[match(id_cal, soil$id)]
+grp <- data.frame(split = "grouped (leave-profile-out)",
+  n_cal = length(id_cal), n_val = length(id_val),
+  cal_grassland = sum(cal_eco == "Grassland"), cal_peat = sum(cal_eco == "Peatland"),
+  val_grassland = sum(val_eco == "Grassland"), val_peat = sum(val_eco == "Peatland"),
+  n_val_sharing_profile_with_cal = sum(prof_vec[nirv_for_clhs$id %in% id_val] %in% prof_cal))
+# reference: what the ORIGINAL random (sample-level) cLHS split would have shared
+set.seed(cfg$random_seed)
+rpca <- prcomp(nirv_mat, scale. = TRUE, center = TRUE)$x[, 1:10]
+ridx <- clhs::clhs(as.data.frame(rpca), size = round(nrow(nirv_for_clhs) * cfg$cal_frac),
+                   iter = cfg$clhs_iter, simple = TRUE, progress = FALSE)
+rid_cal <- nirv_for_clhs$id[ridx]; rid_val <- nirv_for_clhs$id[-ridx]
+rprof_cal <- prof_vec[nirv_for_clhs$id %in% rid_cal]
+ref <- data.frame(split = "random (sample-level cLHS)",
+  n_cal = length(rid_cal), n_val = length(rid_val),
+  cal_grassland = NA, cal_peat = NA, val_grassland = NA, val_peat = NA,
+  n_val_sharing_profile_with_cal = sum(prof_vec[nirv_for_clhs$id %in% rid_val] %in% rprof_cal))
+m5 <- rbind(grp, ref)
+write.csv(m5, file.path(cfg$dir_tables, "M5_split_diagnostics.csv"), row.names = FALSE)
+cat("\n--- M5: split diagnostics ---\n"); print(m5)
 
 
 # =============================================================================
-# OSSL CASE STUDY — Total Carbon prediction (OPTIMISED)
+# SECTION 12 - M7 (transfer vs local NIRVascan), M9 baseline comparison,
+#              C16 PLSR components, M11(b) EPO (non-DS-family method)
+# =============================================================================
+message("\n[12] M7 / M9 / C16 / M11(b) analyses ...")
+
+cub_m <- metrics_overall %>% dplyr::filter(model == "Cubist") %>%
+  dplyr::mutate(approach = dplyr::case_when(
+    grepl("no transfer", spectra)                 ~ "Scatter-correction (no transfer)",
+    grepl("^Index", spectra)                      ~ "Transfer (DS/CF family)",
+    grepl("^ASD NIR", spectra)                    ~ "ASD reference (upper bound)",
+    grepl("^NIRVascan NIR", spectra)              ~ "Native local NIRVascan",
+    TRUE ~ "other"))
+
+# ---- M7: transfer vs native local NIRVascan vs ASD (best per property) -----
+m7 <- cub_m %>%
+  dplyr::filter(approach %in% c("Native local NIRVascan", "Transfer (DS/CF family)",
+                                "ASD reference (upper bound)")) %>%
+  dplyr::group_by(property, approach) %>%
+  dplyr::slice_max(RPIQ, n = 1, with_ties = FALSE) %>% dplyr::ungroup() %>%
+  dplyr::select(property, approach, spectra, RMSE, RPIQ, CCC)
+write.csv(m7, file.path(cfg$dir_tables, "M7_transfer_vs_local_nirvascan.csv"), row.names = FALSE)
+m7_verdict <- m7 %>% dplyr::select(property, approach, RPIQ) %>%
+  tidyr::pivot_wider(names_from = approach, values_from = RPIQ) %>%
+  dplyr::mutate(transfer_beats_local =
+    `Transfer (DS/CF family)` > `Native local NIRVascan`)
+write.csv(m7_verdict, file.path(cfg$dir_tables, "M7_verdict.csv"), row.names = FALSE)
+cat("\n--- M7: does transfer beat a native local NIRVascan model? ---\n"); print(m7_verdict)
+
+# ---- M9: scatter-correction (no transfer) vs best transfer, per property ---
+m9 <- cub_m %>%
+  dplyr::filter(approach %in% c("Scatter-correction (no transfer)",
+                                "Transfer (DS/CF family)", "Native local NIRVascan")) %>%
+  dplyr::group_by(property, approach) %>%
+  dplyr::slice_max(RPIQ, n = 1, with_ties = FALSE) %>% dplyr::ungroup() %>%
+  dplyr::select(property, approach, spectra, RMSE, RPIQ, CCC)
+write.csv(m9, file.path(cfg$dir_tables, "M9_scatter_correction_vs_transfer.csv"), row.names = FALSE)
+cat("\n--- M9: can SNV / 1st-derivative (no transfer) rival the transfer methods? ---\n"); print(m9)
+
+# ---- C16: PLSR components selected per model (one-SE rule) ------------------
+pls_keys <- grep("\\.pls$", names(all_models), value = TRUE)
+c16 <- purrr::map_dfr(pls_keys, function(k) {
+  parts <- strsplit(k, ".", fixed = TRUE)[[1]]
+  sp <- paste(parts[-c(1, length(parts))], collapse = ".")
+  data.frame(property = targets[[parts[1]]]$name,
+             spectra = spec_datasets[[sp]]$label,
+             ncomp_oneSE = all_models[[k]]$ncomp_opt)
+})
+write.csv(c16, file.path(cfg$dir_tables, "C16_plsr_ncomponents.csv"), row.names = FALSE)
+cat(sprintf("\n  C16: PLSR components (one-SE) range %d-%d (median %d).\n",
+            min(c16$ncomp_oneSE), max(c16$ncomp_oneSE), as.integer(median(c16$ncomp_oneSE))))
+
+# ---- M11(b): EPO (External Parameter Orthogonalisation), a non-DS method ----
+# Removes the top-k instrument-difference directions estimated from the paired
+# calibration set, then models EPO-projected ASD cal -> EPO-projected NIRVascan val.
+epo_result <- tryCatch({
+  epo_fit <- function(target_cal, source_cal, k = 2) {
+    D  <- target_cal - source_cal
+    sv <- svd(D); P <- sv$v[, seq_len(k), drop = FALSE]
+    diag(ncol(D)) - P %*% t(P)
+  }
+  Q <- epo_fit(target_orig_cal, source_orig_cal, k = 2)   # from Section 6 objects
+  nirv_val_mat <- get_mat(spec$nirv_orig$val, spec$nirv_orig$val$id)
+  Xcal <- target_orig_cal %*% Q; colnames(Xcal) <- as.character(wl_target)
+  Xval <- nirv_val_mat    %*% Q; colnames(Xval) <- as.character(wl_target)
+  cal_ids <- intersect(spec$asd_orig$cal$id, spec$nirv_orig$cal$id)
+  val_ids <- spec$nirv_orig$val$id
+  purrr::map_dfr(names(targets), function(tn) {
+    tg <- targets[[tn]]
+    yc <- tg$trans(soil[[tg$col]][match(cal_ids, soil$id)])
+    yv <- soil[[tg$col]][match(val_ids, soil$id)]
+    ok <- is.finite(yc)
+    fit <- fit_cubist(Xcal[ok, , drop = FALSE], yc[ok],
+                      folds = cfg$cub_folds, repeats = cfg$cub_repeats)
+    pr <- tg$inv(predict_cubist(fit, Xval))
+    cbind(data.frame(property = tg$name, method = "EPO (k=2)"), goof_n(yv, pr))
+  })
+}, error = function(e) { message("   EPO skipped: ", e$message); NULL })
+if (!is.null(epo_result)) {
+  epo_result <- epo_result %>% dplyr::mutate(dplyr::across(c(MEC, CCC, RMSE, bias, RPD, RPIQ), ~ round(.x, 3)))
+  write.csv(epo_result, file.path(cfg$dir_tables, "M11b_EPO_cubist.csv"), row.names = FALSE)
+  cat("\n--- M11(b): EPO (non-DS family) vs the DS/CF transfer methods ---\n"); print(epo_result)
+}
+
+message("\nALL DONE. Grouped leave-profile-out results + revision analyses in: ",
+        normalizePath(cfg$dir_results, mustWork = FALSE))
+
+# ---- M3b: CCC and MEC bootstrap CIs (same layout as the RPIQ figure) --------
+plot_ci_metric <- function(ci_df, met, xlab, ref_line = NULL, file_tag) {
+  d <- ci_df %>%
+    dplyr::filter(model == "Cubist", metric == met, grepl("^Index", spectra)) %>%
+    dplyr::mutate(spectra = factor(spectra, levels = rev(sort(unique(spectra)))))
+  p <- ggplot(d, aes(estimate, spectra))
+  if (!is.null(ref_line))
+    p <- p + geom_vline(xintercept = ref_line, linetype = "dashed", colour = "grey60")
+  p <- p +
+    geom_errorbarh(aes(xmin = lower, xmax = upper), height = 0.25, colour = "grey50") +
+    geom_point(size = 2.2, colour = "#0072B2") +
+    facet_wrap(~property, scales = "free_x") +
+    labs(x = sprintf("%s (validation) with 95%% bootstrap CI", xlab), y = NULL,
+         title = sprintf("M3 - %s uncertainty across transfer indices (Cubist, grouped split)", met),
+         subtitle = "Overlapping intervals = ranking difference not distinguishable from noise") +
+    theme_pub(10)
+  ggsave(file.path(cfg$dir_figs, sprintf("M3_%s_bootstrap_CI.jpeg", file_tag)),
+         p, width = 11, height = 8, dpi = 300)
+  invisible(p)
+}
+
+plot_ci_metric(ci_overall, "CCC", "CCC", file_tag = "CCC")
+plot_ci_metric(ci_overall, "MEC", "MEC", ref_line = 0, file_tag = "MEC")
+message("  M3b: CCC and MEC bootstrap CI figures saved.")
+
+# =============================================================================
+# SECTION 13 - OSSL CASE STUDY (Total Carbon only) — OSSL v1.3, grouped split
 #
-# Speed fixes applied:
-#   1. Workers capped at 4 (ossl_cfg$n_workers)
-#   2. CV: folds=5, repeats=1 for benchmark; increase for final run
-#   3. Benchmark mode: 3000 OSSL samples (ossl_cfg$benchmark = TRUE)
-#   4. PCA compression: 20-30 scores replace 2051 collinear bands
-#   5. Single numeric matrix per dataset — no repeated apply(rbind())
-#   6. Model C fitted ONCE — NIRVascan sets projected into same PCA, no refit
-#
-# Models:
-#   A: OSSL only           (vis-NIR, PCA)  → val: ASD full range
-#   B: OSSL + local ASD    (vis-NIR, PCA)  → val: ASD full range
-#   C: OSSL + local ASD    (NIR, PCA)      → val: ASD NIR + top 2 NIRVascan
+# Same design as the v3 case study, re-run on the grouped (leave-profile-out)
+# split and on the updated OSSL release (v1.3, downloaded per dataset).
+#   A: OSSL only           (vis-NIR 400-2450 nm, PCA) -> val: local ASD full range
+#   B: OSSL + local ASD    (vis-NIR 400-2450 nm, PCA) -> val: local ASD full range
+#   C: OSSL + local ASD    (NIR 950-1650 nm, PCA)     -> val: local ASD NIR +
+#                                                        top-2 transferred NIRVascan
+# Extra for the revision:
+#   C18  - instrument / dataset composition of the OSSL subset actually used
+#   C14  - absolute errors per ecosystem (grassland vs peatland)
+# Needs: R.utils (for fread on .csv.gz). Downloads are cached in data/ossl_v1.3.
 # =============================================================================
+message("\n[13] OSSL case study (TC, OSSL v1.3) ...")
 
-# =============================================================================
-# CONFIGURATION — edit here only
-# =============================================================================
 ossl_cfg <- list(
-  benchmark   = FALSE,   # TRUE = fast test on n_bench samples only
-  n_bench     = 3000,    # samples used in benchmark mode
-  n_pca_full  = 30,      # PCA components, full vis-NIR
-  n_pca_nir   = 20,      # PCA components, NIR range
-  cub_folds   = 10,      # publication setting
-  cub_repeats = 5,       # publication setting
-  n_workers   = 4        # parallel workers — keep at 4-6 on 16 GB RAM
+  version     = "v1.3",
+  datasets    = c("KSSL"), # , "ICRAF_ISRIC", "LUCAS", "BESB", "Geocradle", "HSDOS", "LF_BRA"
+  asd_only    = FALSE,   # TRUE = keep only ASD-measured OSSL spectra (C18)
+  dir         = file.path(cfg$dir_data, "ossl_v1.3"),
+  benchmark   = FALSE,   # TRUE = quick test on n_bench OSSL samples
+  n_bench     = 3000,
+  n_pca_full  = 30,
+  n_pca_nir   = 20,
+  cub_folds   = 10,
+  cub_repeats = 5,
+  n_workers   = 4
 )
-
-message("Configuration:")
-message(sprintf("  Benchmark : %s (n=%d)", ossl_cfg$benchmark, ossl_cfg$n_bench))
-message(sprintf("  PCA       : %d (full) / %d (NIR) components",
-                ossl_cfg$n_pca_full, ossl_cfg$n_pca_nir))
-message(sprintf("  CV        : %d folds x %d repeats",
-                ossl_cfg$cub_folds, ossl_cfg$cub_repeats))
-message(sprintf("  Workers   : %d", ossl_cfg$n_workers))
-
-# Local Cubist fitter for this section — overrides global cfg
-fit_cubist_ossl <- function(x, y) {
-  ctrl <- caret::trainControl(
-    method        = "repeatedcv",
-    number        = ossl_cfg$cub_folds,
-    repeats       = ossl_cfg$cub_repeats,
-    allowParallel = TRUE
-  )
-  grid <- expand.grid(committees = c(1, 10, 50, 100),
-                      neighbors  = c(0, 1, 5, 9))
-  cl <- parallel::makeCluster(ossl_cfg$n_workers, type = "PSOCK")
-  doParallel::registerDoParallel(cl)
-  on.exit(parallel::stopCluster(cl), add = TRUE)
-  caret::train(x = as.data.frame(x), y = y,
-               method    = "cubist",
-               trControl = ctrl,
-               tuneGrid  = grid)
-}
-
-# ---- Top 2 indices for TC --------------------------------------------------
-best_tc_top2 <- metrics_idx_only %>%
-  dplyr::filter(property == "Total Carbon") %>%
-  dplyr::slice_max(RPIQ, n = 2, with_ties = FALSE) %>%
-  dplyr::mutate(
-    idx_key = paste0("idx", stringr::str_extract(index, "\\d+")),
-    pp_key  = dplyr::if_else(pp == "Savitzky-Golay", "sg", "orig")
-  )
-
-message("Top 2 TC indices:")
-print(best_tc_top2[, c("index", "pp", "RMSE", "CCC", "RPIQ", "idx_key", "pp_key")])
-
-
-# =============================================================================
-# STEP 1: Load OSSL (use data.table::fread — much faster than read.csv)
-# =============================================================================
-message("\n[OSSL 1] Loading OSSL...")
-
-ossl_soil <- data.table::fread(
-  file.path(cfg$dir_data, "ossl_soillab_L0_v1.2.csv"), data.table = FALSE)
-ossl_spec <- data.table::fread(
-  file.path(cfg$dir_data, "ossl_visnir_L0_v1.2.csv"),  data.table = FALSE)
-
-colnames(ossl_spec) <- gsub("scan_visnir\\.", "", colnames(ossl_spec))
-colnames(ossl_spec) <- gsub("_ref",           "", colnames(ossl_spec))
-
-ossl_merged <- ossl_soil %>%
-  dplyr::select(id.layer_uuid_txt, tc.perc = c.tot_usda.a622_w.pct) %>%
-  dplyr::filter(!is.na(tc.perc)) %>%
-  dplyr::inner_join(ossl_spec, by = "id.layer_uuid_txt") %>%
-  dplyr::filter(complete.cases(.))
-
-if (ossl_cfg$benchmark) {
-  set.seed(cfg$random_seed)
-  ossl_merged <- dplyr::slice_sample(ossl_merged, n = ossl_cfg$n_bench)
-  message(sprintf("  BENCHMARK: %d OSSL samples", nrow(ossl_merged)))
-} else {
-  message(sprintf("  OSSL full: %d samples", nrow(ossl_merged)))
-}
-
-spec_cols <- colnames(ossl_merged)[
-  suppressWarnings(!is.na(as.numeric(colnames(ossl_merged))))
-]
-wl_ossl <- as.numeric(spec_cols)
-y_ossl  <- ossl_merged$tc.perc
-
-message(sprintf("  Bands: %.0f-%.0f nm (%d total)",
-                min(wl_ossl), max(wl_ossl), length(wl_ossl)))
-
-
-# =============================================================================
-# STEP 2: Resample OSSL — ONE raw matrix extraction, two resamples
-# =============================================================================
-ossl_raw <- as.matrix(ossl_merged[, spec_cols])   # extract once
+dir.create(ossl_cfg$dir, recursive = TRUE, showWarnings = FALSE)
+if (!requireNamespace("R.utils", quietly = TRUE)) install.packages("R.utils")
+options(timeout = max(3600, getOption("timeout")))
 
 wl_asd_full <- 400:2450
 
-ossl_full_mat <- prospectr::resample(
-  ossl_raw[, wl_ossl >= 400 & wl_ossl <= 2450],
-  wl_ossl[wl_ossl >= 400 & wl_ossl <= 2450],
-  wl_asd_full, interpol = "spline")
-colnames(ossl_full_mat) <- as.character(wl_asd_full)
+# ---- 13.1 Download (cached) -------------------------------------------------
+ossl_get <- function(ds, type) {
+  f   <- file.path(ossl_cfg$dir, sprintf("%s_ossl_%s_%s.csv.gz", ds, type, ossl_cfg$version))
+  url <- sprintf("https://storage.googleapis.com/soilspec4gg-public/datasets/%s/ossl_%s_%s.csv.gz",
+                 ds, type, ossl_cfg$version)
+  if (!file.exists(f) || file.size(f) < 1000) {
+    message(sprintf("  downloading %s %s ...", ds, type))
+    ok <- tryCatch({ utils::download.file(url, f, mode = "wb", quiet = TRUE); TRUE },
+                   error = function(e) { message("    failed: ", e$message); FALSE })
+    if (!ok) { if (file.exists(f)) file.remove(f); return(NA_character_) }
+  }
+  f
+}
 
-ossl_nir_mat <- prospectr::resample(
-  ossl_raw[, wl_ossl >= 950 & wl_ossl <= 1650],
-  wl_ossl[wl_ossl >= 950 & wl_ossl <= 1650],
-  wl_target, interpol = "spline")
-colnames(ossl_nir_mat) <- as.character(wl_target)
+# resample one dataset's spectra to a target grid (only rows that cover the range)
+ossl_resample <- function(mat, wl, grid) {
+  inr <- wl >= min(grid) - 5 & wl <= max(grid) + 5
+  if (sum(inr) < 10 || min(wl) > min(grid) || max(wl) < max(grid)) return(NULL)
+  m  <- mat[, inr, drop = FALSE]; ok <- stats::complete.cases(m)
+  if (!any(ok)) return(NULL)
+  out <- matrix(NA_real_, nrow(mat), length(grid), dimnames = list(NULL, as.character(grid)))
+  out[ok, ] <- prospectr::resample(m[ok, , drop = FALSE], wl[inr], grid, interpol = "spline")
+  out
+}
 
-rm(ossl_raw); gc()
-message(sprintf("  Full: %dx%d | NIR: %dx%d",
-                nrow(ossl_full_mat), ncol(ossl_full_mat),
-                nrow(ossl_nir_mat),  ncol(ossl_nir_mat)))
+# ---- 13.2 Read, join, harmonise each dataset ---------------------------------
+ossl_parts <- list(); ossl_comp <- list()
+for (ds in ossl_cfg$datasets) {
+  f_lab <- ossl_get(ds, "soillab"); f_vn <- ossl_get(ds, "visnir")
+  if (is.na(f_lab) || is.na(f_vn)) next
+  lab <- data.table::fread(f_lab, data.table = FALSE, showProgress = FALSE)
+  # v1.3: per-dataset files keyed by id.layer_local_c (v1.2 used id.layer_uuid_txt)
+  vn_names <- names(data.table::fread(f_vn, nrows = 0))
+  key_cand <- intersect(grep("^id\\.layer|uuid", names(lab), value = TRUE),
+                        grep("^id\\.layer|uuid", vn_names,  value = TRUE))
+  key <- c(grep("layer", key_cand, value = TRUE), key_cand)[1]
+  if (is.na(key)) { message(sprintf("  %s: no shared layer ID column, skipped.", ds)); next }
+  tc_col <- if ("c.tot_usda.a622_w.pct" %in% names(lab)) "c.tot_usda.a622_w.pct" else
+    grep("^c\\.tot", names(lab), value = TRUE)[1]
+  if (is.na(tc_col)) { message(sprintf("  %s: no total-carbon column, skipped.", ds)); next }
+  lab <- data.frame(key = as.character(lab[[key]]), tc.perc = as.numeric(lab[[tc_col]]))
+  lab <- lab[is.finite(lab$tc.perc) & lab$tc.perc >= 0 & lab$tc.perc <= 100, ]
+  if (!nrow(lab)) { message(sprintf("  %s: no TC values, skipped.", ds)); next }
+  
+  vn <- data.table::fread(f_vn, data.table = FALSE, showProgress = FALSE)
+  sc <- grep("^scan_visnir\\.[0-9.]+_ref$", names(vn), value = TRUE)
+  if (!length(sc)) { message(sprintf("  %s: no visnir reflectance columns, skipped.", ds)); next }
+  inst_col <- c(grep("model|instrument", names(vn), value = TRUE, ignore.case = TRUE),
+                grep("optics", names(vn), value = TRUE, ignore.case = TRUE))[1]
+  inst <- if (!is.na(inst_col)) as.character(vn[[inst_col]]) else NA_character_
+  vn <- data.frame(key = as.character(vn[[key]]),
+                   instrument = if (length(inst) == nrow(vn)) inst else NA_character_,
+                   vn[, sc], check.names = FALSE)
+  # several scans per layer -> average them (one spectrum per layer)
+  if (anyDuplicated(vn$key)) {
+    vdt  <- data.table::as.data.table(vn)
+    inst <- vdt[, .(instrument = instrument[1]), by = key]
+    vdt  <- vdt[, lapply(.SD, mean, na.rm = TRUE), by = key, .SDcols = sc]
+    vn   <- merge(as.data.frame(inst), as.data.frame(vdt), by = "key")
+    rm(vdt, inst)
+  }
+  lab <- lab[!duplicated(lab$key), ]
+  d <- merge(lab, vn, by = "key")
+  rm(lab, vn); gc()
+  if (!nrow(d)) next
+  
+  wl  <- as.numeric(gsub("^scan_visnir\\.|_ref$", "", sc))
+  raw <- as.matrix(d[, sc]); storage.mode(raw) <- "double"
+  if (stats::median(raw, na.rm = TRUE) > 1.5) raw <- raw / 100     # % -> 0-1 reflectance
+  full <- ossl_resample(raw, wl, wl_asd_full)
+  nir  <- ossl_resample(raw, wl, wl_target)
+  rm(raw); gc()
+  
+  ossl_parts[[ds]] <- list(dataset = ds, instrument = d$instrument, y = d$tc.perc,
+                           full = full, nir = nir)
+  ossl_comp[[ds]] <- d %>% dplyr::mutate(instrument = dplyr::coalesce(instrument, "not reported")) %>%
+    dplyr::count(instrument, name = "n_with_TC") %>%
+    dplyr::mutate(dataset = ds, covers_400_2450 = !is.null(full), covers_950_1650 = !is.null(nir))
+  message(sprintf("  %s: %d samples with TC + vis-NIR (%s)", ds, nrow(d), tc_col))
+}
+ossl_comp <- dplyr::bind_rows(ossl_comp) %>% dplyr::relocate(dataset)
+print(ossl_comp)
 
+# lab <- data.table::fread(file.path(ossl_cfg$dir, "KSSL_ossl_soillab_v1.3.csv.gz"),
+#                          data.table = FALSE, nrows = 5)
+# vn  <- data.table::fread(file.path(ossl_cfg$dir, "KSSL_ossl_visnir_v1.3.csv.gz"),
+#                          data.table = FALSE, nrows = 5)
+# grep("id|uuid|code", names(lab), value = TRUE, ignore.case = TRUE)
+# grep("id|uuid|code", names(vn),  value = TRUE, ignore.case = TRUE)
+# grep("c\\.tot|carbon", names(lab), value = TRUE, ignore.case = TRUE)
+# head(grep("scan", names(vn), value = TRUE)); tail(names(vn), 3)
 
-# =============================================================================
-# STEP 3: Local ASD datasets — extract ONCE, store as numeric matrix
-# =============================================================================
-# ---- 3a: Full vis-NIR (400-2450 nm) ----------------------------------------
-wl_cols_asd <- colnames(asd_pp$orig)[
-  suppressWarnings(!is.na(as.numeric(gsub("X", "", colnames(asd_pp$orig)))))]
+# for (ds in ossl_cfg$datasets) {
+#   f  <- file.path(ossl_cfg$dir, sprintf("%s_ossl_soillab_v1.3.csv.gz", ds))
+#   nm <- names(data.table::fread(f, nrows = 0))
+#   cat(ds, ":", paste(grep("^c\\.|^oc|carbon", nm, value = TRUE, ignore.case = TRUE),
+#                      collapse = ", "), "\n")
+# }
+
+# ---- 13.3 Stack datasets (optionally ASD only) -------------------------------
+stack_part <- function(key) {
+  rows <- purrr::map(ossl_parts, function(p) {
+    m <- p[[key]]; if (is.null(m)) return(NULL)
+    keep <- stats::complete.cases(m)
+    if (ossl_cfg$asd_only) {
+      is_asd <- if (all(is.na(p$instrument))) rep(p$dataset %in% c("KSSL", "ICRAF_ISRIC"), length(p$y))
+                else grepl("ASD|FieldSpec|LabSpec", p$instrument, ignore.case = TRUE)
+      keep <- keep & is_asd
+    }
+    list(x = m[keep, , drop = FALSE], y = p$y[keep],
+         ds = rep(p$dataset, sum(keep)), inst = p$instrument[keep])
+  }) %>% purrr::compact()
+  list(x = do.call(rbind, purrr::map(rows, "x")), y = unlist(purrr::map(rows, "y")),
+       ds = unlist(purrr::map(rows, "ds")), inst = unlist(purrr::map(rows, "inst")))
+}
+ossl_full <- stack_part("full"); ossl_nir <- stack_part("nir")
+rm(ossl_parts); gc()
+
+if (ossl_cfg$benchmark) {
+  set.seed(cfg$random_seed)
+  sb <- function(s) { i <- sample.int(length(s$y), min(ossl_cfg$n_bench, length(s$y)))
+                      list(x = s$x[i, ], y = s$y[i], ds = s$ds[i], inst = s$inst[i]) }
+  ossl_full <- sb(ossl_full); ossl_nir <- sb(ossl_nir)
+}
+message(sprintf("  OSSL used: full range n = %d | NIR range n = %d (asd_only = %s)",
+                length(ossl_full$y), length(ossl_nir$y), ossl_cfg$asd_only))
+
+# C18: what the OSSL training set actually is
+ossl_used <- dplyr::bind_rows(
+  data.frame(range = "400-2450 nm (Models A, B)", dataset = ossl_full$ds,
+             instrument = dplyr::coalesce(ossl_full$inst, "not reported")),
+  data.frame(range = "950-1650 nm (Model C)", dataset = ossl_nir$ds,
+             instrument = dplyr::coalesce(ossl_nir$inst, "not reported"))) %>%
+  dplyr::count(range, dataset, instrument, name = "n")
+write.csv(ossl_used, file.path(cfg$dir_tables, "OSSL_C18_training_composition.csv"), row.names = FALSE)
+print(ossl_used)
+
+# ---- 13.4 Top-2 TC transfer indices from the grouped results ---------------
+best_tc_top2 <- metrics_idx_only %>%
+  dplyr::filter(property == "Total Carbon") %>%
+  dplyr::group_by(index) %>% dplyr::slice_max(RPIQ, n = 1, with_ties = FALSE) %>%
+  dplyr::ungroup() %>% dplyr::slice_max(RPIQ, n = 2, with_ties = FALSE) %>%
+  dplyr::mutate(idx_key = paste0("idx", stringr::str_extract(index, "\\d+")),
+                pp_key  = dplyr::if_else(pp == "Savitzky-Golay", "sg", "orig"))
+message("  Top-2 TC indices (grouped split):")
+print(best_tc_top2[, c("index", "pp", "RMSE", "CCC", "RPIQ")])
+
+# ---- 13.5 Local ASD data on the grouped split ---------------------------------
+strip_x <- function(df) { colnames(df) <- sub("^X", "", colnames(df)); df }
+mk_num_mat <- function(df, cols)
+  matrix(as.numeric(as.matrix(df[, cols])), nrow = nrow(df), dimnames = list(NULL, cols))
+
+wl_cols_asd <- colnames(asd_pp$orig)[suppressWarnings(!is.na(as.numeric(gsub("X", "", colnames(asd_pp$orig)))))]
 wl_asd_num  <- as.numeric(gsub("X", "", wl_cols_asd))
-wl_keep     <- wl_cols_asd[wl_asd_num >= 400 & wl_asd_num <= 2450]
-wl_keep_nm  <- as.character(wl_asd_num[wl_asd_num >= 400 & wl_asd_num <= 2450])
+keep_full   <- wl_asd_num >= 400 & wl_asd_num <= 2450
+asd_full_df <- asd_pp$orig %>% dplyr::filter(!is.na(id), id != lb_id) %>%
+  dplyr::select(id, dplyr::all_of(wl_cols_asd[keep_full]))
+colnames(asd_full_df)[-1] <- as.character(wl_asd_num[keep_full])
 
-asd_full_df <- asd_pp$orig %>%
-  dplyr::filter(!is.na(id), id != lb_id) %>%
-  dplyr::select(id, dplyr::all_of(wl_keep))
-colnames(asd_full_df)[-1] <- wl_keep_nm
+loc_full_cal <- merge(soil[, c("id", "tc.perc")], asd_full_df[asd_full_df$id %in% id_cal, ], by = "id")
+loc_full_val <- merge(soil[, c("id", "tc.perc")], asd_full_df[asd_full_df$id %in% id_val, ], by = "id")
+loc_nir_cal  <- merge(soil[, c("id", "tc.perc")], strip_x(spec$asd_orig$cal), by = "id")
+loc_nir_val  <- merge(soil[, c("id", "tc.perc")], strip_x(spec$asd_orig$val), by = "id")
 
-mk_num_mat <- function(df, cols) {
-  matrix(as.numeric(as.matrix(df[, cols])),
-         nrow = nrow(df), dimnames = list(NULL, cols))
+shared_full <- intersect(colnames(ossl_full$x), colnames(loc_full_cal)[-(1:2)])
+shared_nir  <- intersect(colnames(ossl_nir$x),  colnames(loc_nir_cal)[-(1:2)])
+message(sprintf("  Local ASD: cal %d / val %d | bands full %d, NIR %d",
+                nrow(loc_full_cal), nrow(loc_full_val), length(shared_full), length(shared_nir)))
+
+# ---- 13.6 PCA compression ----------------------------------------------------
+pca_pick <- function(p, nmax) min(nmax, which(cumsum(p$sdev^2) / sum(p$sdev^2) >= 0.999)[1])
+
+x_full_cal <- mk_num_mat(loc_full_cal, shared_full); x_full_val <- mk_num_mat(loc_full_val, shared_full)
+pca_full   <- prcomp(rbind(ossl_full$x[, shared_full], x_full_cal), center = TRUE, scale. = FALSE)
+n_pc_full  <- pca_pick(pca_full, ossl_cfg$n_pca_full)
+sc_A       <- predict(pca_full, ossl_full$x[, shared_full])[, 1:n_pc_full]
+sc_full_cal <- predict(pca_full, x_full_cal)[, 1:n_pc_full]
+sc_full_val <- predict(pca_full, x_full_val)[, 1:n_pc_full]
+
+x_nir_cal <- mk_num_mat(loc_nir_cal, shared_nir); x_nir_val <- mk_num_mat(loc_nir_val, shared_nir)
+pca_nir   <- prcomp(rbind(ossl_nir$x[, shared_nir], x_nir_cal), center = TRUE, scale. = FALSE)
+n_pc_nir  <- pca_pick(pca_nir, ossl_cfg$n_pca_nir)
+sc_ossl_nir <- predict(pca_nir, ossl_nir$x[, shared_nir])[, 1:n_pc_nir]
+sc_nir_cal  <- predict(pca_nir, x_nir_cal)[, 1:n_pc_nir]
+sc_nir_val  <- predict(pca_nir, x_nir_val)[, 1:n_pc_nir]
+message(sprintf("  PCA: full %d PCs | NIR %d PCs", n_pc_full, n_pc_nir))
+
+# ---- 13.7 Cubist fitter (own cluster; resets foreach to sequential after) ---
+fit_cubist_ossl <- function(x, y) {
+  ctrl <- caret::trainControl(method = "repeatedcv", number = ossl_cfg$cub_folds,
+                              repeats = ossl_cfg$cub_repeats, allowParallel = TRUE)
+  grid <- expand.grid(committees = c(1, 10, 50, 100), neighbors = c(0, 1, 5, 9))
+  cl <- parallel::makeCluster(ossl_cfg$n_workers, type = "PSOCK")
+  doParallel::registerDoParallel(cl)
+  on.exit({ parallel::stopCluster(cl); foreach::registerDoSEQ() }, add = TRUE)
+  caret::train(x = as.data.frame(x), y = y, method = "cubist", trControl = ctrl, tuneGrid = grid)
 }
+pred_df <- function(m, sc) as.numeric(predict(m, newdata = as.data.frame(sc)))
 
-local_full_cal_df <- merge(soil[, c("id","tc.perc")],
-                           asd_full_df[asd_full_df$id %in% id_cal, ],
-                           by = "id") %>% dplyr::filter(!is.na(tc.perc))
-local_full_val_df <- merge(soil[, c("id","tc.perc")],
-                           asd_full_df[asd_full_df$id %in% id_val, ],
-                           by = "id") %>% dplyr::filter(!is.na(tc.perc))
-y_local_full_cal  <- local_full_cal_df$tc.perc
-y_local_full_val  <- local_full_val_df$tc.perc
+# ---- 13.8 Models A, B, C ----------------------------------------------------
+cub_A  <- fit_cubist_ossl(sc_A, ossl_full$y)
+pred_A <- pred_df(cub_A, sc_full_val)
+cub_B  <- fit_cubist_ossl(rbind(sc_A, sc_full_cal), c(ossl_full$y, loc_full_cal$tc.perc))
+pred_B <- pred_df(cub_B, sc_full_val)
+cub_C  <- fit_cubist_ossl(rbind(sc_ossl_nir, sc_nir_cal), c(ossl_nir$y, loc_nir_cal$tc.perc))
+pred_C_asd <- pred_df(cub_C, sc_nir_val)
 
-shared_full <- intersect(colnames(ossl_full_mat),
-                         colnames(local_full_cal_df)[-(1:2)])
-x_ossl_full      <- ossl_full_mat[, shared_full]
-x_local_full_cal <- mk_num_mat(local_full_cal_df, shared_full)
-x_local_full_val <- mk_num_mat(local_full_val_df, shared_full)
-
-message(sprintf("  Full — cal: %d | val: %d | bands: %d",
-                nrow(x_local_full_cal), nrow(x_local_full_val),
-                length(shared_full)))
-
-# ---- 3b: NIR (950-1650 nm, 5 nm) -------------------------------------------
-local_nir_cal_df <- merge(soil[, c("id","tc.perc")],
-                          spec$asd_orig$cal, by = "id") %>%
-  dplyr::filter(!is.na(tc.perc))
-local_nir_val_df <- merge(soil[, c("id","tc.perc")],
-                          spec$asd_orig$val, by = "id") %>%
-  dplyr::filter(!is.na(tc.perc))
-y_local_nir_cal  <- local_nir_cal_df$tc.perc
-y_local_nir_val  <- local_nir_val_df$tc.perc
-
-shared_nir <- intersect(colnames(ossl_nir_mat),
-                        colnames(local_nir_cal_df)[-(1:2)])
-x_ossl_nir      <- ossl_nir_mat[, shared_nir]
-x_local_nir_cal <- mk_num_mat(local_nir_cal_df, shared_nir)
-x_local_nir_val <- mk_num_mat(local_nir_val_df, shared_nir)
-
-message(sprintf("  NIR  — cal: %d | val: %d | bands: %d",
-                nrow(x_local_nir_cal), nrow(x_local_nir_val),
-                length(shared_nir)))
-
-
-# =============================================================================
-# STEP 4: PCA compression — biggest single speed improvement
-#         Replaces 2051 collinear bands with 20-30 orthogonal scores
-# =============================================================================
-pca_var_kept <- function(pca, n) {
-  round(cumsum(pca$sdev^2)[n] / sum(pca$sdev^2) * 100, 1)
-}
-
-# ---- Full PCA (fit on combined training data) ------------------------------
-x_AB_combined <- rbind(x_ossl_full, x_local_full_cal)
-y_AB_combined <- c(y_ossl, y_local_full_cal)
-
-pca_full  <- prcomp(x_AB_combined, center = TRUE, scale. = FALSE)
-n_pc_full <- min(ossl_cfg$n_pca_full,
-                 which(cumsum(pca_full$sdev^2)/sum(pca_full$sdev^2) >= 0.999)[1])
-
-sc_ossl_full_A  <- predict(pca_full, x_ossl_full)[,      1:n_pc_full]
-sc_local_full_cal <- predict(pca_full, x_local_full_cal)[, 1:n_pc_full]
-sc_local_full_val <- predict(pca_full, x_local_full_val)[, 1:n_pc_full]
-sc_AB_cal         <- rbind(sc_ossl_full_A, sc_local_full_cal)
-
-message(sprintf("  Full PCA: %d PCs = %.1f%% variance",
-                n_pc_full, pca_var_kept(pca_full, n_pc_full)))
-
-rm(x_ossl_full, x_local_full_cal, x_AB_combined); gc()
-
-# ---- NIR PCA ---------------------------------------------------------------
-x_C_combined <- rbind(x_ossl_nir, x_local_nir_cal)
-y_C_combined <- c(y_ossl, y_local_nir_cal)
-
-pca_nir  <- prcomp(x_C_combined, center = TRUE, scale. = FALSE)
-n_pc_nir <- min(ossl_cfg$n_pca_nir,
-                which(cumsum(pca_nir$sdev^2)/sum(pca_nir$sdev^2) >= 0.999)[1])
-
-sc_ossl_nir_C   <- predict(pca_nir, x_ossl_nir)[,      1:n_pc_nir]
-sc_local_nir_cal <- predict(pca_nir, x_local_nir_cal)[, 1:n_pc_nir]
-sc_local_nir_val <- predict(pca_nir, x_local_nir_val)[, 1:n_pc_nir]
-sc_C_cal         <- rbind(sc_ossl_nir_C, sc_local_nir_cal)
-y_C_cal          <- y_C_combined
-
-message(sprintf("  NIR  PCA: %d PCs = %.1f%% variance",
-                n_pc_nir, pca_var_kept(pca_nir, n_pc_nir)))
-message(sprintf("  Training: A=%d x %d | B=%d x %d | C=%d x %d",
-                nrow(sc_ossl_full_A), ncol(sc_ossl_full_A),
-                nrow(sc_AB_cal),      ncol(sc_AB_cal),
-                nrow(sc_C_cal),       ncol(sc_C_cal)))
-
-rm(x_ossl_nir, x_local_nir_cal, x_C_combined); gc()
-
-
-# =============================================================================
-# STEP 5: MODEL A — OSSL only (full vis-NIR, PCA) → ASD full val
-# =============================================================================
-t_A <- system.time({
-  cub_A  <- fit_cubist_ossl(sc_ossl_full_A, y_ossl)
-  pred_A <- predict(cub_A, as.data.frame(sc_local_full_val))
-  met_A  <- goof(observed = y_local_full_val, predicted = pred_A)
-})
-message(sprintf("  RMSE=%.3f CCC=%.3f RPIQ=%.3f [%.1f min]",
-                met_A$RMSE, met_A$CCC, met_A$RPIQ, t_A["elapsed"]/60))
-
-
-# =============================================================================
-# STEP 6: MODEL B — OSSL + local ASD (full vis-NIR, PCA) → ASD full val
-# =============================================================================
-t_B <- system.time({
-  cub_B  <- fit_cubist_ossl(sc_AB_cal, y_AB_combined)
-  pred_B <- predict(cub_B, as.data.frame(sc_local_full_val))
-  met_B  <- goof(observed = y_local_full_val, predicted = pred_B)
-})
-message(sprintf("  RMSE=%.3f CCC=%.3f RPIQ=%.3f [%.1f min]",
-                met_B$RMSE, met_B$CCC, met_B$RPIQ, t_B["elapsed"]/60))
-
-rm(sc_ossl_full_A, sc_AB_cal); gc()
-
-
-# =============================================================================
-# STEP 7: MODEL C — OSSL + local ASD (NIR, PCA) — fit ONCE
-#         Validate on multiple sets by projecting into pca_nir — no refit
-# =============================================================================
-t_C <- system.time({
-  cub_C <- fit_cubist_ossl(sc_C_cal, y_C_cal)
-})
-message(sprintf("  Fitted [%.1f min]", t_C["elapsed"]/60))
-
-# ---- C-i: ASD NIR val ------------------------------------------------------
-pred_C_asd <- predict(cub_C, as.data.frame(sc_local_nir_val))
-met_C_asd  <- goof(observed = y_local_nir_val, predicted = pred_C_asd)
-message(sprintf("  -> ASD NIR val  RMSE=%.3f CCC=%.3f RPIQ=%.3f",
-                met_C_asd$RMSE, met_C_asd$CCC, met_C_asd$RPIQ))
-
-# ---- C-ii: top 2 transferred NIRVascan — project into pca_nir, no refit ---
 nirv_results <- purrr::map(seq_len(nrow(best_tc_top2)), function(i) {
-  
-  idx_key <- best_tc_top2$idx_key[i]
-  pp_key  <- best_tc_top2$pp_key[i]
-  label   <- sprintf("%s (%s)", best_tc_top2$index[i], best_tc_top2$pp[i])
-  
-  trans_val <- transferred[[paste0("val_", pp_key)]][[idx_key]]
-  
-  val_tc <- merge(soil[, c("id","tc.perc")], trans_val, by = "id") %>%
-    dplyr::filter(!is.na(tc.perc))
-  
-  x_val_aligned <- mk_num_mat(val_tc, shared_nir)
-  sc_nirv        <- predict(pca_nir, x_val_aligned)[, 1:n_pc_nir]
-  
-  pred <- predict(cub_C, as.data.frame(sc_nirv))  # no refit
-  met  <- goof(observed = val_tc$tc.perc, predicted = pred)
-  
-  message(sprintf("  -> %s  RMSE=%.3f CCC=%.3f RPIQ=%.3f",
-                  label, met$RMSE, met$CCC, met$RPIQ))
-  
-  list(label = label, idx_key = idx_key, pp_key = pp_key,
-       pred = pred, obs = val_tc$tc.perc, met = met, n_val = nrow(val_tc))
+  lab   <- sprintf("%s (%s)", best_tc_top2$index[i], best_tc_top2$pp[i])
+  tv    <- strip_x(transferred[[paste0("val_", best_tc_top2$pp_key[i])]][[best_tc_top2$idx_key[i]]])
+  v     <- merge(soil[, c("id", "tc.perc")], tv, by = "id")
+  sc    <- predict(pca_nir, mk_num_mat(v, shared_nir))[, 1:n_pc_nir]
+  list(label = lab, id = v$id, obs = v$tc.perc, pred = pred_df(cub_C, sc))
 })
 
+# ---- 13.9 Metrics: overall + per ecosystem (C14) ------------------------------
+ossl_runs <- c(
+  list(list(model = "A: OSSL only",        val_set = "ASD full range", n_cal = length(ossl_full$y),
+            id = loc_full_val$id, obs = loc_full_val$tc.perc, pred = pred_A),
+       list(model = "B: OSSL + local ASD", val_set = "ASD full range",
+            n_cal = length(ossl_full$y) + nrow(loc_full_cal),
+            id = loc_full_val$id, obs = loc_full_val$tc.perc, pred = pred_B),
+       list(model = "C: OSSL + local ASD", val_set = "ASD NIR range",
+            n_cal = length(ossl_nir$y) + nrow(loc_nir_cal),
+            id = loc_nir_val$id, obs = loc_nir_val$tc.perc, pred = pred_C_asd)),
+  purrr::map(nirv_results, function(r)
+    list(model = "C: OSSL + local ASD", val_set = paste("NIRVascan into ASD |", r$label),
+         n_cal = length(ossl_nir$y) + nrow(loc_nir_cal), id = r$id, obs = r$obs, pred = r$pred)))
 
-# =============================================================================
-# STEP 8: Compile metrics
-# =============================================================================
-metrics_all <- dplyr::bind_rows(
-  data.frame(model   = "OSSL only",
-             val_set = "ASD full range",
-             n_cal   = length(y_ossl),
-             n_val   = length(y_local_full_val), met_A),
-  data.frame(model   = "OSSL + local ASD",
-             val_set = "ASD full range",
-             n_cal   = length(y_AB_combined),
-             n_val   = length(y_local_full_val), met_B),
-  data.frame(model   = "OSSL + local ASD",
-             val_set = "ASD NIR range",
-             n_cal   = length(y_C_cal),
-             n_val   = length(y_local_nir_val), met_C_asd),
-  purrr::map_dfr(nirv_results, function(r)
-    data.frame(model   = "OSSL + local ASD",
-               val_set = sprintf("NIRVascan into ASD | %s", r$label),
-               n_cal   = length(y_C_cal),
-               n_val   = r$n_val, r$met))
-) %>%
-  dplyr::select(model, val_set, n_cal, n_val, RMSE, MEC, CCC, RPIQ, bias) %>%
-  dplyr::mutate(across(where(is.numeric), ~ round(.x, 3)))
+ossl_pred_long <- purrr::map_dfr(ossl_runs, function(r)
+  data.frame(model = r$model, val_set = r$val_set, n_cal = r$n_cal,
+             id = r$id, obs = r$obs, pred = r$pred)) %>%
+  dplyr::left_join(soil[, c("id", "ecosystem")], by = "id")
 
-print(metrics_all)
-write.csv(metrics_all,
-          file.path(cfg$dir_tables, "15c_ossl_tc_all_metrics.csv"),
-          row.names = FALSE)
+ossl_metrics <- ossl_pred_long %>%
+  dplyr::group_by(model, val_set, n_cal) %>%
+  dplyr::group_modify(~ goof_n(.x$obs, .x$pred)) %>% dplyr::ungroup() %>%
+  dplyr::mutate(dplyr::across(where(is.numeric) & !c(n_cal, n), ~ round(.x, 3)))
+ossl_metrics_eco <- ossl_pred_long %>%
+  dplyr::group_by(model, val_set, ecosystem) %>%
+  dplyr::group_modify(~ cbind(goof_n(.x$obs, .x$pred),
+                              mean_obs = mean(.x$obs), MAE = mean(abs(.x$obs - .x$pred)))) %>%
+  dplyr::ungroup() %>% dplyr::mutate(dplyr::across(where(is.numeric) & !n, ~ round(.x, 3)))
 
+write.csv(ossl_metrics,     file.path(cfg$dir_tables, "OSSL_tc_metrics_overall.csv"),       row.names = FALSE)
+write.csv(ossl_metrics_eco, file.path(cfg$dir_tables, "OSSL_C14_tc_metrics_per_ecosystem.csv"), row.names = FALSE)
+write.csv(ossl_pred_long,   file.path(cfg$dir_tables, "OSSL_tc_predictions.csv"),           row.names = FALSE)
+print(ossl_metrics); print(ossl_metrics_eco)
 
-# =============================================================================
-# STEP 9: Figures
-# =============================================================================
-# ---- 15a: OSSL NIR spectral overview ----------------------------------------
-ossl_spec_summ <- as.data.frame(ossl_nir_mat) %>%
-  dplyr::slice_sample(n = min(500, nrow(ossl_nir_mat))) %>%
-  dplyr::mutate(rid = dplyr::row_number()) %>%
-  tidyr::pivot_longer(-rid, names_to = "wl", values_to = "ref") %>%
-  dplyr::mutate(wl = as.numeric(wl)) %>%
-  dplyr::filter(!is.na(ref)) %>%
-  dplyr::group_by(wl) %>%
-  dplyr::summarise(mn = mean(ref, na.rm = TRUE),
-                   lo = min(ref,  na.rm = TRUE),
-                   hi = max(ref,  na.rm = TRUE), .groups = "drop") %>%
-  dplyr::filter(is.finite(mn))
+# ---- 13.10 Figures -------------------------------------------------------------
+ax <- c(0, max(60, ceiling(max(ossl_pred_long$obs, ossl_pred_long$pred, na.rm = TRUE))))
+op_panels <- purrr::map(ossl_runs, function(r) {
+  g <- goof(observed = r$obs, predicted = r$pred)
+  obs_pred_plot(r$pred, r$obs, unit = "%", axis_lim = ax,
+                title = sprintf("%s\n%s | RPIQ = %.2f", r$model, r$val_set, g$RPIQ))
+})
+ggsave(file.path(cfg$dir_figs, "OSSL_tc_obs_pred_all.jpeg"),
+       patchwork::wrap_plots(op_panels, ncol = 3) +
+         patchwork::plot_annotation(
+           title = sprintf("Total Carbon - OSSL %s case study (grouped split, val n = %d)",
+                           ossl_cfg$version, nrow(loc_full_val))),
+       width = 14, height = 4.8 * ceiling(length(op_panels) / 3), dpi = 300)
 
-p15a <- ggplot(ossl_spec_summ, aes(x = wl)) +
-  geom_ribbon(aes(ymin = lo, ymax = hi), fill = "grey60",
-              alpha = 0.2, na.rm = TRUE) +
-  geom_line(aes(y = mn), colour = "#0072B2",
-            linewidth = 0.6, na.rm = TRUE) +
-  scale_x_continuous(breaks = seq(950, 1650, 100),
-                     expand = expansion(mult = 0.01)) +
-  labs(x = "Wavelength (nm)", y = "Reflectance Factor",
-       title    = "OSSL spectra resampled to NIR range (950\u20131650 nm, 5 nm)",
-       subtitle = sprintf("Mean \u00b1 full range | n = %d samples",
-                          nrow(ossl_nir_mat))) +
-  theme_pub(11)
-
-ggsave(file.path(cfg$dir_figs, "15a_ossl_spectra_overview.jpeg"),
-       p15a, width = 8, height = 4, dpi = 300)
-
-# ---- 15b: Models A and B obs vs pred ----------------------------------------
-p_A <- obs_pred_plot(pred_A, y_local_full_val,
-                     title = sprintf("A: OSSL only (PCA)\ncal = %d | RPIQ = %.2f",
-                                     length(y_ossl), met_A$RPIQ),
-                     unit = "%", axis_lim = c(0, 60))
-p_B <- obs_pred_plot(pred_B, y_local_full_val,
-                     title = sprintf("B: OSSL + local ASD (PCA)\ncal = %d | RPIQ = %.2f",
-                                     length(y_AB_combined), met_B$RPIQ),
-                     unit = "%", axis_lim = c(0, 60))
-
-fig_15b <- p_A + p_B +
-  patchwork::plot_annotation(
-    title    = "Total Carbon \u2014 Models A and B | full vis-NIR PCA | ASD validation",
-    subtitle = sprintf("Validation: local ASD holdout set | val. = %d",
-                       length(y_local_full_val)),
-    theme    = theme(plot.title    = element_text(face = "bold", size = 11),
-                     plot.subtitle = element_text(colour = "grey40", size = 9)))
-
-ggsave(file.path(cfg$dir_figs, "15b_ossl_models_AB.jpeg"),
-       fig_15b, width = 10, height = 5, dpi = 300)
-
-# ---- 15c: Model C all validation sets ---------------------------------------
-p_C_asd <- obs_pred_plot(pred_C_asd, y_local_nir_val,
-                         title    = "ASD NIR val",
-                         unit     = "%",
-                         axis_lim = c(0, 60))
-
-panels_nirv <- purrr::map(nirv_results, function(r)
-  obs_pred_plot(r$pred, r$obs,
-                title    = r$label,       # label only — no RPIQ, no n_val
-                unit     = "%",
-                axis_lim = c(0, 60)))
-
-fig_15c <- patchwork::wrap_plots(c(list(p_C_asd), panels_nirv), ncol = 3) +
-  patchwork::plot_annotation(
-    title    = sprintf("Total Carbon \u2014 Model C | OSSL + local ASD (NIR PCA) | cal = %d",
-                       length(y_C_cal)),
-    subtitle = "Left: ASD NIR val | Centre/Right: NIRVascan transferred val (same fitted model, no refit)",
-    theme    = theme(plot.title    = element_text(face = "bold", size = 11),
-                     plot.subtitle = element_text(colour = "grey40", size = 9)))
-
-ggsave(file.path(cfg$dir_figs, "15c_ossl_model_C.jpeg"),
-       fig_15c, width = 14, height = 5, dpi = 300)
-
-# ---- 15d: All models RPIQ/CCC/RMSE comparison bar chart --------------------
-fig_15d <- metrics_all %>%
-  dplyr::mutate(run = stringr::str_wrap(paste0(model, ": ", val_set), 35)) %>%
-  tidyr::pivot_longer(cols = c(RPIQ, CCC, RMSE),
-                      names_to = "metric", values_to = "value") %>%
-  dplyr::mutate(metric = factor(metric, levels = c("RPIQ", "CCC", "RMSE"))) %>%
-  ggplot(aes(x = reorder(run, value), y = value, fill = metric)) +
-  geom_col(width = 0.65, alpha = 0.85) +
-  geom_text(aes(label = sprintf("%.2f", value)),
-            hjust = -0.15, size = 2.8, colour = "grey30") +
-  facet_wrap(~metric, scales = "free_x", ncol = 3) +
-  scale_fill_manual(
-    values = c(RPIQ = "#009E73", CCC = "#0072B2", RMSE = "#E69F00"),
-    guide  = "none") +
-  coord_flip() +
-  scale_y_continuous(expand = expansion(mult = c(0, 0.25))) +
-  labs(x = NULL, y = NULL,
-       title    = "Total Carbon: all OSSL model configurations",
-       subtitle = "RPIQ and CCC: higher = better | RMSE: lower = better") +
-  theme_pub(10) +
-  theme(panel.grid.major.y = element_blank(),
-        panel.grid.major.x = element_line(colour = "grey92", linewidth = 0.3),
-        strip.text         = element_text(face = "bold"),
-        axis.text.y        = element_text(size = 8))
-
-ggsave(file.path(cfg$dir_figs, "15d_ossl_all_models_comparison.jpeg"),
-       fig_15d, width = 14, height = 7, dpi = 300)
-
-# ---- 15e: PCA coverage — OSSL (calibration) vs local ASD val ---------------
-# Project both sets into the shared pca_nir space already fitted
-scores_ossl_plot <- as.data.frame(sc_ossl_nir_C[, 1:3]) %>%
-  dplyr::mutate(set = "OSSL (calibration)")
-
-scores_val_plot <- as.data.frame(sc_local_nir_val[, 1:3]) %>%
-  dplyr::mutate(set = "Local ASD (validation)")
-
-pca_df_ossl <- dplyr::bind_rows(scores_ossl_plot, scores_val_plot) %>%
-  dplyr::mutate(set = factor(set, levels = c("OSSL (calibration)",
-                                             "Local ASD (validation)")))
+ggsave(file.path(cfg$dir_figs, "OSSL_C14_obs_pred_by_ecosystem.jpeg"),
+  ggplot(dplyr::mutate(ossl_pred_long, panel = paste(model, val_set, sep = "\n")),
+         aes(obs, pred, colour = ecosystem)) +
+    geom_abline(linetype = "dashed", colour = "grey50") + geom_point(size = 1.8, alpha = 0.8) +
+    facet_grid(ecosystem ~ panel, scales = "free") +
+    scale_colour_manual(values = c(Grassland = "#E69F00", Peatland = "#0072B2"), guide = "none") +
+    labs(x = "Observed TC (%)", y = "Predicted TC (%)",
+         title = "OSSL case study - TC predictions within each ecosystem") +
+    theme_pub(10), width = 16, height = 7, dpi = 300)
 
 var_exp_nir <- round(summary(pca_nir)$importance[2, 1:3] * 100, 1)
-
-pca_ossl_panel <- function(df, x, y, var_exp) {
-  xi <- as.integer(gsub("PC", "", x))
-  yi <- as.integer(gsub("PC", "", y))
-  
-  df_ossl <- df %>% dplyr::filter(set == "OSSL (calibration)")
-  df_val  <- df %>% dplyr::filter(set == "Local ASD (validation)")
-  
-  ggplot(df, aes(.data[[x]], .data[[y]])) +
-    
-    # OSSL: small, transparent, background
-    geom_point(data    = df_ossl,
-               aes(colour = set, shape = set),
-               size = 0.9, alpha = 0.2) +
-    stat_ellipse(data      = df_ossl,
-                 aes(colour = set, group = set),
-                 linewidth = 0.5, linetype = "dashed") +
-    
-    # Local ASD val: larger, solid, foreground
-    geom_point(data    = df_val,
-               aes(colour = set, shape = set),
-               size = 2.2, alpha = 0.9) +
-    stat_ellipse(data      = df_val,
-                 aes(colour = set, group = set),
-                 linewidth = 0.7, linetype = "dashed") +
-    
-    scale_colour_manual(
-      values = c("OSSL (calibration)"     = "#0072B2",
-                 "Local ASD (validation)" = "#C0392B"),
-      name = NULL) +
-    scale_shape_manual(
-      values = c("OSSL (calibration)"     = 16,
-                 "Local ASD (validation)" = 17),
-      name = NULL) +
-    labs(x = sprintf("PC%d (%.1f%%)", xi, var_exp[xi]),
-         y = sprintf("PC%d (%.1f%%)", yi, var_exp[yi])) +
-    theme_pub(11) +
-    theme(legend.position  = "bottom",
-          legend.key.size  = unit(0.4, "cm"),
-          panel.grid.major = element_line(colour = "grey92", linewidth = 0.3))
+pc_df <- dplyr::bind_rows(
+  data.frame(sc_ossl_nir[, 1:3], set = "OSSL (calibration)"),
+  data.frame(sc_nir_val[, 1:3],  set = "Local ASD (validation)"))
+pc_panel <- function(a, b) {
+  ggplot(pc_df, aes(.data[[a]], .data[[b]], colour = set)) +
+    geom_point(data = subset(pc_df, set == "OSSL (calibration)"), size = 0.6, alpha = 0.15) +
+    geom_point(data = subset(pc_df, set != "OSSL (calibration)"), size = 2, alpha = 0.9, shape = 17) +
+    stat_ellipse(linetype = "dashed") +
+    scale_colour_manual(values = c("OSSL (calibration)" = "#0072B2", "Local ASD (validation)" = "#C0392B"),
+                        name = NULL) +
+    labs(x = sprintf("%s (%.1f%%)", a, var_exp_nir[as.integer(sub("PC", "", a))]),
+         y = sprintf("%s (%.1f%%)", b, var_exp_nir[as.integer(sub("PC", "", b))])) +
+    theme_pub(11) + theme(legend.position = "bottom")
 }
+ggsave(file.path(cfg$dir_figs, "OSSL_pca_coverage_nir.jpeg"),
+       (pc_panel("PC1", "PC2") + pc_panel("PC1", "PC3")) +
+         patchwork::plot_layout(guides = "collect") +
+         patchwork::plot_annotation(
+           title = sprintf("OSSL %s coverage vs local ASD validation (NIR 950-1650 nm, PCA)", ossl_cfg$version),
+           subtitle = sprintf("OSSL n = %d | local val n = %d", nrow(sc_ossl_nir), nrow(sc_nir_val))) &
+         theme(legend.position = "bottom"),
+       width = 11, height = 5.5, dpi = 300)
 
-p_pc12 <- pca_ossl_panel(pca_df_ossl, "PC1", "PC2", var_exp_nir)
-p_pc13 <- pca_ossl_panel(pca_df_ossl, "PC1", "PC3", var_exp_nir)
+# ---- 13.11 Save models ----------------------------------------------------------
+saveRDS(list(model = cub_A, pca = pca_full, n_pc = n_pc_full, bands = shared_full),
+        file.path(cfg$dir_models, "OSSL_tc_modelA_ossl_only.rds"))
+saveRDS(list(model = cub_B, pca = pca_full, n_pc = n_pc_full, bands = shared_full),
+        file.path(cfg$dir_models, "OSSL_tc_modelB_ossl_local_full.rds"))
+saveRDS(list(model = cub_C, pca = pca_nir, n_pc = n_pc_nir, bands = shared_nir),
+        file.path(cfg$dir_models, "OSSL_tc_modelC_ossl_local_nir.rds"))
+message("  OSSL case study done: tables OSSL_*.csv, figures OSSL_*.jpeg")
 
-fig_15e <- (p_pc12 + p_pc13) +
-  patchwork::plot_layout(guides = "collect") +
-  patchwork::plot_annotation(
-    title    = "OSSL spectral coverage vs. local ASD validation set (NIR 950\u20131650 nm, PCA)",
-    subtitle = sprintf(
-      "OSSL: n = %d | Local ASD val: n = %d | Ellipse overlap = OSSL covers local spectral range",
-      nrow(scores_ossl_plot), nrow(scores_val_plot)),
-    theme = theme(
-      plot.title    = element_text(face = "bold", size = 11),
-      plot.subtitle = element_text(colour = "grey40", size = 9))
-  ) &
-  theme(legend.position = "bottom")
-
-ggsave(file.path(cfg$dir_figs, "15e_ossl_pca_coverage.jpeg"),
-       fig_15e, width = 11, height = 5.5, dpi = 300)
-
-
-# =============================================================================
-# STEP 10: Save models (include PCA object for future prediction)
-# =============================================================================
-saveRDS(list(model=cub_A, pca=pca_full, n_pc=n_pc_full, shared_bands=shared_full),
-        file.path(cfg$dir_models, "tc_modelA_ossl_only.rds"))
-saveRDS(list(model=cub_B, pca=pca_full, n_pc=n_pc_full, shared_bands=shared_full),
-        file.path(cfg$dir_models, "tc_modelB_ossl_local_full.rds"))
-saveRDS(list(model=cub_C, pca=pca_nir,  n_pc=n_pc_nir,  shared_bands=shared_nir),
-        file.path(cfg$dir_models, "tc_modelC_ossl_local_nir.rds"))
-
-message(sprintf("  Model A  RPIQ=%.3f  [OSSL only, full PCA, n_cal=%d]",
-                met_A$RPIQ, length(y_ossl)))
-message(sprintf("  Model B  RPIQ=%.3f  [OSSL+local ASD, full PCA, n_cal=%d]",
-                met_B$RPIQ, length(y_AB_combined)))
-message(sprintf("  Model C  RPIQ=%.3f  [OSSL+local ASD, NIR PCA, ASD val]",
-                met_C_asd$RPIQ))
-purrr::walk(nirv_results, function(r)
-  message(sprintf("  Model C  RPIQ=%.3f  [NIRVascan \u2192 %s]",
-                  r$met$RPIQ, r$label)))
-message(sprintf("\n  CV: %d folds x %d repeats (publication settings)",
-                ossl_cfg$cub_folds, ossl_cfg$cub_repeats))
-message("  Figures: 15a-15e saved to ", cfg$dir_figs)
-message("  Tables:  15c_ossl_tc_all_metrics.csv saved to ", cfg$dir_tables)
-message("  Models:  tc_modelA/B/C_*.rds saved to ", cfg$dir_models)
-
-# =============================================================================
-# SECTION 11 - SAVE WORKSPACE SNAPSHOT
-# =============================================================================
+# save the whole workspace (grouped / revision run)
 save.image(file.path(cfg$dir_root, "scripts", "calibration_pipeline.RData"))
-message("\n Pipeline complete. All outputs in: ", cfg$dir_root)

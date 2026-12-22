@@ -2,11 +2,11 @@ cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below."
 type: software
 title: "soilnircompiler: Calibration transfer from low-cost NIR to a reference vis-NIR spectrometer for estimating soil C, N, P, and pH"
-version: 0.1.0
-date-released: "2026-07-22"
+version: 1.0.0
+date-released: "2026-12-22"
 authors:
-  - family-names: "de Sousa Mendes"
-    given-names: "Wanderson"
+  - family-names: "Mendes"
+    given-names: "Wanderson de Sousa"
     affiliation: "Food and Agriculture Organization of the United Nations (FAO)"
     orcid: "https://orcid.org/0000-0003-1271-031X"
   - family-names: "Vieira-Filho"
@@ -26,7 +26,7 @@ authors:
     orcid: "https://orcid.org/0000-0003-3673-6063"
 license: CC-BY-4.0
 repository-code: "https://github.com/wandersonsm/soilnircompiler"
-doi: "10.5281/zenodo.21506455"  
+doi: "10.5281/zenodo.25522683"
 keywords:
   - soil spectroscopy
   - near-infrared spectroscopy
@@ -40,11 +40,13 @@ keywords:
   - chemometrics
 abstract: >
   An R pipeline for spectral calibration transfer between a low-cost portable
-  NIR sensor (NIRVascan NIR-S-G1) and a research-grade ASD FieldSpec
-  spectroradiometer, benchmarking six standardisation methods (including a
-  novel Regularised Band-wise Regression, RBR) to predict soil total carbon,
-  total nitrogen, pH, and plant-available phosphorus using PLSR and Cubist
-  models.
+  NIR sensor (NIRVascan) and a reference ASD FieldSpec spectroradiometer. Six
+  standardisation methods (including Regularised Band-wise Regression, RBR,
+  and a band-wise affine plus low-rank PLS standardisation) are compared for
+  predicting soil total carbon, total nitrogen, pH and plant-available
+  phosphorus with PLSR and Cubist, using a leave-profile-out validation,
+  bootstrap uncertainty, per-ecosystem metrics and an Open Soil Spectral
+  Library case study.
 preferred-citation:
   type: article
   title: "Calibration transfer from low-cost NIR to a reference vis-NIR spectrometer for estimating soil C, N, P, and pH"
@@ -67,5 +69,6 @@ preferred-citation:
     - family-names: "Sommer"
       given-names: "Michael"
       orcid: "https://orcid.org/0000-0003-3673-6063"
-  notes: "Manuscript submitted for peer review (July 2026); update with journal/DOI once accepted."
+  journal: "European Journal of Soil Science"
+  notes: "Revised manuscript submitted December 2026; update with volume, pages and DOI once published."
 

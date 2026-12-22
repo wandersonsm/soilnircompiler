@@ -1,39 +1,22 @@
 {
-  "title": "soilnircompiler: Calibration transfer between a low-cost NIR sensor and a research-grade spectroradiometer for soil property prediction",
-  "description": "An R pipeline for spectral calibration transfer between a low-cost portable NIR sensor (NIRVascan NIR-S-G1, 900-1700 nm) and a research-grade ASD FieldSpec spectroradiometer (350-2500 nm). Six standardisation methods are benchmarked -- Direct Standardisation (DS), global and band-wise Correction Factor (CF), Piecewise Direct Standardisation (PDS), combined CF+DS, and a novel Regularised Band-wise Regression (RBR) -- to transfer low-cost sensor spectra into the reference instrument's spectral space. PLSR and Cubist models are then calibrated to predict soil total carbon, total nitrogen, pH (H2O), and plant-available phosphorus (Double Lactate extraction). Reference soil analyses were performed at the ZALF Central Laboratory (Muencheberg, Germany).",
+  "title": "soilnircompiler: calibration transfer between a low-cost NIR sensor and a reference vis-NIR spectrometer for soil property prediction",
+  "description": "R pipeline for spectral calibration transfer between a low-cost portable NIR sensor (NIRVascan, 900-1700 nm) and a reference ASD FieldSpec 4 spectroradiometer (350-2500 nm). Six standardisation methods are compared: direct standardisation (DS), global and Lucky Bay band-wise correction factors, piecewise direct standardisation (PDS), band-wise affine correction followed by low-rank PLS standardisation, and Regularised Band-wise Regression (RBR). PLSR and Cubist models predict soil total carbon, total nitrogen, pH (H2O) and plant-available phosphorus (double lactate), with a leave-profile-out validation, bootstrap confidence intervals, per-ecosystem metrics, scatter-correction and EPO baselines, and an Open Soil Spectral Library case study. The data are archived separately at https://doi.org/10.5281/zenodo.25522683.",
   "upload_type": "software",
   "access_right": "open",
   "license": "CC-BY-4.0",
   "creators": [
-    {
-      "name": "de Sousa Mendes, Wanderson",
-      "affiliation": "Food and Agriculture Organization of the United Nations (FAO)",
-      "orcid": "0000-0000-0000-0000"
-    }
+    {"name": "Mendes, Wanderson de Sousa", "affiliation": "Food and Agriculture Organization of the United Nations (FAO)", "orcid": "0000-0003-1271-031X"},
+    {"name": "Vieira-Filho, Leandro Otavio", "affiliation": "Louisiana State University Agricultural Center", "orcid": "0000-0002-0024-3673"},
+    {"name": "Yau, Payton T.O.", "affiliation": "Scotland's Rural College (SRUC)", "orcid": "0000-0002-3283-0370"},
+    {"name": "Elliott, Kirsty", "affiliation": "Independent Research", "orcid": "0000-0001-7760-891X"},
+    {"name": "Silveira, Maria Lucia", "affiliation": "Noble Research Institute", "orcid": "0000-0003-2166-3156"},
+    {"name": "Sommer, Michael", "affiliation": "Leibniz Centre for Agricultural Landscape Research (ZALF)", "orcid": "0000-0003-3673-6063"}
   ],
-  "keywords": [
-    "soil spectroscopy",
-    "near-infrared spectroscopy",
-    "NIR sensor",
-    "calibration transfer",
-    "spectral standardisation",
-    "digital soil mapping",
-    "soil organic carbon",
-    "soil total nitrogen",
-    "chemometrics",
-    "Cubist",
-    "PLSR",
-    "ASD FieldSpec",
-    "NIRVascan"
-  ],
+  "keywords": ["soil spectroscopy", "near-infrared spectroscopy", "calibration transfer", "spectral standardisation", "low-cost NIR", "soil carbon", "soil nitrogen", "Cubist", "PLSR", "ASD FieldSpec", "NIRVascan", "Open Soil Spectral Library"],
   "related_identifiers": [
-    {
-      "identifier": "TODO-add-related-manuscript-DOI-or-preprint-if-any",
-      "relation": "isSupplementTo",
-      "resource_type": "publication-article"
-    }
+    {"identifier": "10.5281/zenodo.25522683", "relation": "isSupplementedBy", "resource_type": "dataset", "scheme": "doi"},
+    {"identifier": "10.1371/journal.pone.0296545", "relation": "references", "resource_type": "publication-article", "scheme": "doi"}
   ],
-  "communities": [],
   "grants": [],
-  "notes": "Metadata placeholders (ORCID, related manuscript DOI) should be completed before the first Zenodo deposit is finalised."
+  "notes": "Funding: British Society of Soil Science, Early Career Interdisciplinary Grant. Add the article DOI (isSupplementTo) once published."
 }
